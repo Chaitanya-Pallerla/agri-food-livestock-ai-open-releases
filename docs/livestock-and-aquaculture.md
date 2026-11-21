@@ -1,10 +1,13 @@
 # Livestock and aquaculture: AI studies with open code, data or model weights
 
-24 studies, newest first. Last updated 2026-11-19. [Back to overview](../README.md)
+27 studies, newest first. Last updated 2026-11-21. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Cattle posture recognition in complex farm environments with real-time edge deployment.](https://doi.org/10.1371/journal.pone.0357974) | Ju S | Computer vision, Machine learning and deep learning, Quantization and edge deployment |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.21776172) | auto |
+| 2026 | [Comparison of the Unrest Index with Tracker-Derived Travel Distance and Optical Flow in Broiler Videos](https://doi.org/10.3390/ani16223653) | Igor Cristian Hubner | Computer vision | ✅ |  |  | [GitHub](https://github.com/siriani/unrest-index-hausdorff-percentile) | auto |
 | 2026 | [UAV-Based Computer Vision for Cattle Detection and Feed Bunk Spatial Analysis](https://doi.org/10.48550/arxiv.2611.08928) | Pedro Oliveira Torrente | Robotics, Computer vision | ✅ | ✅ |  | [GitHub](https://github.com/EvertonTetila/NelloreBeefCattleDataset) ★2 | auto |
+| 2026 | [Genomic signatures distinguish isolates of  Salmonella  Typhimurium from humans and livestock](https://doi.org/10.64898/2026.11.05.764597) | Merici G | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/GiovanniMerici/Typhimurium_Human_vs_Animal)<br>[GitHub](https://github.com/tseemann/snippy) ★603 | auto |
 | 2026 | [A muzzle-based self-enhancing cow recognition method using YOLO and LLM](https://doi.org/10.11591/ijict.v15i4.pp1861-1870) | Rifat Sarker Aoyon | Large language models, Computer vision | ✅ | ✅ |  | [GitHub](https://github.com/JiaUddinPhD/Cow-Muzzle-Dataset) | auto |
 | 2026 | [Toward AI-assisted poultry coccidiosis diagnosis: Evaluating Gemini and BiomedParse on Eimeria microscopy images](https://doi.org/10.48550/arXiv.2609.31679) | Alsalama | Large language models, Vision-language models | ✅ |  |  | not linked in paper | ✔ verified |
 | 2026 | [Text-to-video multi-moment retrieval via adaptive virtual token alignment for pig behavior analysis in surveillance videos](https://doi.org/10.1016/j.compag.2026.112532) | Yang | Video generation | ✅ |  |  | [GitHub](https://github.com/Kevinyang2/PigBDMR) | ✔ verified |

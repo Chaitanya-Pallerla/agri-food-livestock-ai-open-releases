@@ -5907,5 +5907,722 @@
   ],
   "checked": "2026-11-20",
   "status": "auto-detected"
+ },
+ {
+  "key": "10.3390/rs15122980",
+  "doi": "10.3390/rs15122980",
+  "arxiv": null,
+  "title": "AgriSen-COG, a Multicountry, Multitemporal Large-Scale Sentinel-2 Benchmark Dataset for Crop Mapping Using Deep Learning",
+  "date": "2023-6-7",
+  "abstract": "With the increasing volume of collected Earth observation (EO) data, artificial intelligence (AI) methods have become state-of-the-art in processing and analyzing them. However, there is still a lack of high-quality, large-scale EO datasets for training robust networks. This paper presents AgriSen-COG, a large-scale benchmark dataset for crop type mapping based on Sentinel-2 data. AgriSen-COG deals with the challenges of remote sensing (RS) datasets. First, it includes data from five different European countries (Austria, Belgium, Spain, Denmark, and the Netherlands), targeting the problem of domain adaptation. Second, it is multitemporal and multiyear (2019–2020), therefore enabling analysis based on the growth of crops in time and yearly variability. Third, AgriSen-COG includes an anomaly detection preprocessing step, which reduces the amount of mislabeled information. AgriSen-COG comprises 6,972,485 parcels, making it the most extensive available dataset for crop type mapping. It includes two types of data: pixel-level data and parcel aggregated information. By carrying this out, we target two computer vision (CV) problems: semantic segmentation and classification. To establish the validity of the proposed dataset, we conducted several experiments using state-of-the-art deep-learning models for temporal semantic segmentation with pixel-level data (U-Net and ConvStar networks) and time-series classification with parcel aggregated information (LSTM, Transformer, TempCNN netw",
+  "authors": [
+   "Teodora Selea"
+  ],
+  "venue": "Remote Sensing",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.3390/rs15122980"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/tselea/agrisen-cog",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 8,
+    "license": "MIT",
+    "updated": "2024-03-11"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.3390/rs14020286",
+  "doi": "10.3390/rs14020286",
+  "arxiv": null,
+  "title": "Classification of Daily Crop Phenology in PhenoCams Using Deep Learning and Hidden Markov Models",
+  "date": "2022-1-9",
+  "abstract": "Near-surface cameras, such as those in the PhenoCam network, are a common source of ground truth data in modelling and remote sensing studies. Despite having locations across numerous agricultural sites, few studies have used near-surface cameras to track the unique phenology of croplands. Due to management activities, crops do not have a natural vegetation cycle which many phenological extraction methods are based on. For example, a field may experience abrupt changes due to harvesting and tillage throughout the year. A single camera can also record several different plants due to crop rotations, fallow fields, and cover crops. Current methods to estimate phenology metrics from image time series compress all image information into a relative greenness metric, which discards a large amount of contextual information. This can include the type of crop present, whether snow or water is present on the field, the crop phenology, or whether a field lacking green plants consists of bare soil, fully senesced plants, or plant residue. Here, we developed a modelling workflow to create a daily time series of crop type and phenology, while also accounting for other factors such as obstructed images and snow covered fields. We used a mainstream deep learning image classification model, VGG16. Deep learning classification models do not have a temporal component, so to account for temporal correlation among images, our workflow incorporates a hidden Markov model in the post-processing. The ",
+  "authors": [
+   "Shawn D. Taylor",
+   "Dawn M. Browning"
+  ],
+  "venue": "Remote Sensing",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.3390/rs14020286"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/sdtaylor/PhenocamCNN2",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 1,
+    "license": "NOASSERTION",
+    "updated": "2022-01-24"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1002/rob.22473",
+  "doi": "10.1002/rob.22473",
+  "arxiv": null,
+  "title": "Digital Twin/MARS‐CycleGAN: Enhancing Sim‐to‐Real Crop/Row Detection for MARS Phenotyping Robot Using Synthetic Images",
+  "date": "2024-12-10",
+  "abstract": "ABSTRACT \n                   \n                    Robotic crop phenotyping has emerged as a key technology for assessing crops' phenotypic traits at scale, which is essential for developing new crop varieties with the aim of increasing productivity and adapting to the changing climate. However, developing and deploying crop phenotyping robots faces many challenges, such as complex and variable crop shapes that complicate robotic object detection, dynamic and unstructured environments that confound robotic control, and real‐time computing and managing big data that challenge robotic hardware/software. This work specifically addresses the first challenge by proposing a novel Digital Twin(DT)/MARS‐CycleGAN model for image augmentation to improve our Modular Agricultural Robotic System (MARS)'s crop object detection from complex and variable backgrounds. The core idea is that in addition to the cycle consistency losses in the CycleGAN model, we designed and enforced a new DT/MARS loss in the deep learning model to penalize the inconsistency between real crop images captured by MARS and synthesized images generated by DT/MARS‐CycleGAN. Therefore, the synthesized crop images closely mimic real images in terms of realism, and they are employed to fine‐tune object detectors such as YOLOv8. Extensive experiments demonstrate that the new DT/MARS‐CycleGAN framework significantly boosts crop/row detection performance for MARS, contributing to the field of robotic crop phenotyping. We rel",
+  "authors": [
+   "David Liu",
+   "Zhengkun Li",
+   "Zihao Wu",
+   "Changying Li"
+  ],
+  "venue": "Journal of Field Robotics",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.1002/rob.22473"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/UGA-BSAIL/DT-MARS-CycleGAN",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 4,
+    "license": "MIT",
+    "updated": "2024-12-28"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.3390/rs15215124",
+  "doi": "10.3390/rs15215124",
+  "arxiv": null,
+  "title": "MeViT: A Medium-Resolution Vision Transformer for Semantic Segmentation on Landsat Satellite Imagery for Agriculture in Thailand",
+  "date": "2023-10-26",
+  "abstract": "Semantic segmentation is a fundamental task in remote sensing image analysis that aims to classify each pixel in an image into different land use and land cover (LULC) segmentation tasks. In this paper, we propose MeViT (Medium-Resolution Vision Transformer) on Landsat satellite imagery for the main economic crops in Thailand as follows: (i) para rubber, (ii) corn, and (iii) pineapple. Therefore, our proposed MeViT enhances vision transformers (ViTs), one of the modern deep learning on computer vision tasks, to learn semantically rich and spatially precise multi-scale representations by integrating medium-resolution multi-branch architectures with ViTs. We revised mixed-scale convolutional feedforward networks (MixCFN) by incorporating multiple depth-wise convolution paths to extract multi-scale local information to balance the model’s performance and efficiency. To evaluate the effectiveness of our proposed method, we conduct extensive experiments on the publicly available dataset of Thailand scenes and compare the results with several state-of-the-art deep learning methods. The experimental results demonstrate that our proposed MeViT outperforms existing methods and performs better in the semantic segmentation of Thailand scenes. The evaluation metrics used are precision, recall, F1 score, and mean intersection over union (IoU). Among the models compared, MeViT, our proposed model, achieves the best performance in all evaluation metrics. MeViT achieves a precision of 92.22%",
+  "authors": [
+   "Teerapong Panboonyuen",
+   "Chaiyut Charoenphon",
+   "Chalermchon Satirapod"
+  ],
+  "venue": "Remote Sensing",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.3390/rs15215124"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/kaopanboonyuen/MeViT",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 14,
+    "license": "MIT",
+    "updated": "2025-06-26"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1371/journal.pone.0248769",
+  "doi": "10.1371/journal.pone.0248769",
+  "arxiv": null,
+  "title": "Predicting sensory evaluation of spinach freshness using machine learning model and digital images",
+  "date": "2021-3-19",
+  "abstract": "The visual perception of freshness is an important factor considered by consumers in the purchase of fruits and vegetables. However, panel testing when evaluating food products is time consuming and expensive. Herein, the ability of an image processing-based, nondestructive technique to classify spinach freshness was evaluated. Images of spinach leaves were taken using a smartphone camera after different storage periods. Twelve sensory panels ranked spinach freshness into one of four levels using these images. The rounded value of the average from all twelve panel evaluations was set as the true label. The spinach image was removed from the background, and then converted into a gray scale and CIE-Lab color space (L*a*b*) and Hue, Saturation and Value (HSV). The mean value, minimum value, and standard deviation of each component of color in spinach leaf were extracted as color features. Local features were extracted using the bag-of-words of key points from Oriented FAST (Features from Accelerated Segment Test) and Rotated BRIEF (Binary Robust Independent Elementary Features). The feature combinations selected from the spinach images were used to train machine learning models to recognize freshness levels. Correlation analysis between the extracted features and the sensory evaluation score showed a positive correlation (0.5 <\n                     r \n                    < 0.6) for four color features, and a negative correlation (‒0.6 <\n                     r \n                  ",
+  "authors": [
+   "Kento Koyama",
+   "Marin Tanaka",
+   "Byeong-Hyo Cho",
+   "Yusaku Yoshikawa",
+   "Shige Koseki"
+  ],
+  "venue": "PLOS ONE",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.1371/journal.pone.0248769"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/kento-koyama/Predicting-sensory-evaluation-of-spinach-freshness-using-machine-learning-model-and-digital-images",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 3,
+    "license": null,
+    "updated": "2020-12-22"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1016/j.animal.2026.102001",
+  "doi": "10.1016/j.animal.2026.102001",
+  "arxiv": null,
+  "title": "Beef micronutrients and bioactive compounds reflect distinct physiological patterns across diverse production systems.",
+  "date": "2026-10-27",
+  "abstract": "Beef is a source of trace minerals, antioxidants, B-vitamins, and bioactive compounds that contribute to human nutrition, some of which also influence oxidative stability. The concentrations of these compounds reflect multiple aspects of farm management, yet existing evidence is largely derived from controlled experimental settings. Understanding their variation across commercial production systems requires a system-level framework linking farming practices (features) to biological responses. Longissimus lumborum samples were collected from 489 animals across 53 European beef farms during two slaughter periods. Samples were pooled per farm and slaughter period, resulting in 99 observations. The farms represented a broad gradient of production intensity. Farm data were collected using structured questionnaires. A machine-learning (ML) framework was applied to model 14 traits (haem iron, Fe, Zn, Se, α-tocopherol, carnosine, anserine, thiamin, riboflavin, pantothenic acid, pyridoxal, pyridoxamine, vitamin B6 [pyridoxal + pyridoxamine], cobalamin) in relation to 33 features. The ML pipeline involved dual-stage cross-validated modelling, using Random Forests (RF) for prediction and feature-importance ranking, followed by Conditional Inference Trees to interpret combinations of features associated with trait variation. Nested RF cross-validation showed that haem iron, Fe, and carnosine achieved the highest predictive performance, with mean R2 values of 0.76 ± 0.11, 0.55 ± 0.16, and",
+  "authors": [
+   "Mouhanna A",
+   "Perkins LS",
+   "Eppenstein RC",
+   "Hocquette JF",
+   "Graulet B",
+   "Martin B",
+   "Santé-Lhoutellier V",
+   "Amalfitano N",
+   "Scollan ND",
+   "Estévez M",
+   "Legrand I",
+   "De Smet S"
+  ],
+  "venue": "Animal : an international journal of animal bioscience",
+  "pdf": [],
+  "landing": [],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Europe PMC"
+  ],
+  "releases": [
+   {
+    "url": "https://zenodo.org/records/22884408",
+    "kinds": [
+     "data"
+    ],
+    "source": "Zenodo (linked to DOI)",
+    "ok": true
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1371/journal.pone.0357974",
+  "doi": "10.1371/journal.pone.0357974",
+  "arxiv": null,
+  "title": "Cattle posture recognition in complex farm environments with real-time edge deployment.",
+  "date": "2026-11-19",
+  "abstract": "Cattle posture acts as a core measurable indicator for cattle health monitoring and animal welfare evaluation. Nevertheless, accurate and reliable posture recognition under the evaluated farm conditions is hindered by diverse shooting scenes, messy background interference, frequent target occlusion, and drastic object scale changes. Existing deep learning detection methods have achieved preliminary progress, yet two critical challenges remain in practical deployment: insufficient robustness under scene variations and incomplete real-time verification on low-power edge hardware. This work designs a lightweight detection framework Cattle-YOLO for multi-scenario farm cattle posture recognition. We propose C3k2-DWRSeg for multi-receptive-field structural feature extraction; a lightweight MLCA attention block suppresses background noise; and an SDI fusion module mitigates cross-scale semantic mismatch. Experiments are conducted on a self-built multi-source dataset covering four farm scenarios. Cattle-YOLO achieves mAP@0.5 of 95.8%, outperforming YOLO11n by 3.1%. After TensorRT FP16/INT8 quantization on Jetson Orin Super, the average single-frame latency reaches 7.5±0.4 ms, verifying stable long-duration real-time monitoring capacity.",
+  "authors": [
+   "Ju S",
+   "Peng H",
+   "Yan Z",
+   "Yang B",
+   "Li X",
+   "Pu H"
+  ],
+  "venue": "PloS one",
+  "pdf": [
+   "https://europepmc.org/articles/PMC13784568?pdf=render",
+   "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0357974&type=printable"
+  ],
+  "landing": [
+   "https://europepmc.org/articles/PMC13784568",
+   "https://doi.org/10.1371/journal.pone.0357974",
+   "https://pubmed.ncbi.nlm.nih.gov/43056385"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning",
+   "Quantization and edge deployment"
+  ],
+  "sources": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://doi.org/10.5281/zenodo.21776172",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.64898/2026.11.05.764597",
+  "doi": "10.64898/2026.11.05.764597",
+  "arxiv": null,
+  "title": "Genomic signatures distinguish isolates of  Salmonella  Typhimurium from humans and livestock",
+  "date": "2026-11-06",
+  "abstract": "Salmonella enterica serovar Typhimurium is a major cause of human salmonellosis and livestock represent an important reservoir for human infection through the food chain. However, it remains unclear whether isolates recovered from human disease reflect the broader livestock population or constitute a subset of livestock-associated isolates characterized by specific genetic features.  Here, we analysed 1,398  S. Typhimurium genomes from human, poultry, bovine and swine isolates to evaluate whether isolates associated with human disease can be distinguished from those circulating in livestock and to identify the genetic features underlying this discrimination.  Whole-genome multilocus sequence typing profiles were converted into a gene presence/absence matrix and analysed using four machine-learning algorithms, which showed high and consistent discriminatory performance. Model performance was influenced by the phylogenetic structure of the population and by the variable distribution of human- and livestock- associated isolates across lineages of sequence type (ST) 19, the most prevalent S. Typhimurium ST. Nevertheless, within ST19, 97 genes were significantly enriched and 36 were significantly depleted in human-associated genomes relative to genomes from each of the three livestock sources. Human-enriched genes included 14 genes required for biosynthesis of the lipopolysaccharide core, the O-antigen, the T1 antigen, and six virulence factors. These genes were consistently absen",
+  "authors": [
+   "Merici G",
+   "Scaltriti E",
+   "Pongolini S",
+   "Tambassi M"
+  ],
+  "venue": "PPR",
+  "pdf": [
+   "https://www.biorxiv.org/content/biorxiv/early/2026/11/06/2026.11.05.764597.full.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.64898/2026.11.05.764597"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/GiovanniMerici/Typhimurium_Human_vs_Animal",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-11-04"
+   },
+   {
+    "url": "https://github.com/tseemann/snippy",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 603,
+    "license": "GPL-2.0",
+    "updated": "2025-12-12"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.22266/ijies2026.1031.06",
+  "doi": "10.22266/ijies2026.1031.06",
+  "arxiv": null,
+  "title": "AgriMAC: An Attention Based Multimodal Deep Clustering Framework for Rice Health Assessment",
+  "date": "2026-10-31",
+  "abstract": "Rice is Indonesia's staple crop, yet its productivity has declined in recent years because pest and disease outbreaks remain difficult to detect at an early stage.Existing precision agriculture approaches commonly process Internet of Things (IoT) sensor data and remote sensing imagery independently and often rely on supervised learning, requiring large amounts of labeled data.Meanwhile, multispectral drone imagery producing the Normalized Difference Vegetation Index (NDVI) provides richer information on crop physiological conditions than RGB-based vegetation indices.This study proposes Agricultural Multimodal Attention Clustering (AgriMAC), an unsupervised framework that integrates UAV derived NDVI imagery, 7-in-1 IoT soil sensor measurements, and historical weather data from the Open-Meteo API for rice field condition monitoring.Each modality is encoded using a dedicated autoencoder and fused through an entropy-regularized attention mechanism before Deep Embedded Clustering is performed.To reduce the influence of crop growth stage, the IoT representation is residualized using growth-phase statistics estimated exclusively from the training fold, enabling the discovered clusters to represent within-phase agronomic conditions rather than crop age.Experiments conducted under a grouped leave-one-field-out protocol produced a Silhouette Score of 0.465 ± 0.048, a Davies Bouldin Index of 0.807 ± 0.036, and a Calinski Harabasz Index of 195 ± 27.The learned groups also showed low norm",
+  "authors": [
+   "Nurfadhilah Mardianti Andini",
+   "Mike Yuliana",
+   "Moch. Zen Samsono Hadi"
+  ],
+  "venue": "International journal of intelligent engineering and systems",
+  "pdf": [
+   "https://doi.org/10.22266/ijies2026.1031.06",
+   "https://doi.org/10.22266/ijies2026.1031.06"
+  ],
+  "landing": [
+   "https://doi.org/10.22266/ijies2026.1031.06",
+   "https://doi.org/10.22266/ijies2026.1031.06"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/mardiniandini/AgriMAC",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 1,
+    "license": "NOASSERTION",
+    "updated": "2026-08-04"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.64898/2026.11.17.767224",
+  "doi": "10.64898/2026.11.17.767224",
+  "arxiv": null,
+  "title": "Automated detection and classification of morphologically similar weevil species using AI for precision pest monitoring",
+  "date": "2026-11-19",
+  "abstract": "Accurate identification of morphologically similar insects is important for agricultural surveillance but remains challenging when large and balanced image datasets are limited. We developed Rostrum Recognition: A Weevil Identification Tool (RRWIT), a lightweight object-detection framework for distinguishing 14 weevil taxa, including two economically important weevil species, the boll weevil and pecan weevil, using more than 16,000 expert-verified annotated images. RRWIT was developed by transfer learning from a pretrained YOLO11n detector using a stratified data partition with the test set withheld from model and threshold selection. We evaluated this design with matched random-initialization and transfer-learning experiments, quantitative EigenGradCAM attribution analysis, targeted architectural modifications, and a frozen eight-framework benchmark across three independent training seeds. In the cross-framework benchmark, RRWIT achieved a mean average precision at an intersection-over-union threshold of 0.50 (mAP50) of 0.938 ± 0.005 on held-out test partitions subset, whereas the newer lightweight YOLO26n achieved the highest value, 0.976 ± 0.010, with a similarly compact computational footprint. Post-training 8-bit integer (INT8) quantization reduced the serialized RRWIT model from 10.09 to 2.91 MiB (71.2%) with a small validation mAP50 change from 0.978 to 0.971 but did not accelerate end-to-end inference under the tested central processing unit configuration. RRWIT there",
+  "authors": [
+   "Adama R. Tukuli",
+   "Lindsey Perkin",
+   "Tyler Jay Raszick",
+   "Xanthe A. Shirley",
+   "Zachary Cohen",
+   "Charles P.‐C. Suh"
+  ],
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "pdf": [
+   "https://www.biorxiv.org/content/biorxiv/early/2026/11/19/2026.11.17.767224.full.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.64898/2026.11.17.767224"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Quantization and edge deployment"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://huggingface.co/spaces/adamartukuli/RRWIT",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://github.com/adama960/A-Weevil-Identification-Tool-RRWIT-",
+    "kinds": [
+     "code",
+     "weights"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-09-23"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.22266/ijies2026.1130.64",
+  "doi": "10.22266/ijies2026.1130.64",
+  "arxiv": null,
+  "title": "Morphology-aware Tomato Leaf Disease Classification Using Differentiable Voronoi Graph Tokenization Framework",
+  "date": "2026-11-30",
+  "abstract": "Tomato plants are valuable agricultural crops that are susceptible to various diseases that require timely diagnosis to enhance crop quality and production rates.However, existing models use rigid patching, which causes structural fragmentation and discards important structural information.Furthermore, existing models inadequately represent irregular lesion regions, which are essential for differentiating between leaf diseases.To overcome these issues in tomato leaf classification, this paper proposes Differentiable Voronoi Graph Tokenization (DV-GT) framework, which maps image regions into an irregular graph representation by replacing rigid patching in the transformer model.The dual-path architecture enables the model to effectively extract both texture and spatial features using a Convolutional Neural Network (CNN) and Gabor filter.Furthermore, Voronoi tokenization is used to align with high-gradient image regions, allowing the model to differentiate between diseases.The DV-GT framework utilizes a combination of a Graph Convolutional Network (GCN) and a Vision Transformer (ViT) encoder to extract localized morphological structures and long-range, leaf-wide visual relationships.This enables the DV-GT framework to achieve a classification accuracy of 98.44% on the PlantVillage dataset and 89.47% on the PlantDoc dataset.These results indicate that the proposed DV-GT framework differentiates between visually similar classes and classifies tomato leaf diseases into multiple cat",
+  "authors": [
+   "Gopalkrishna Mamatha",
+   "Govindaiah Thimma Raju",
+   "Settykottanur Vemanna Madhusudhana"
+  ],
+  "venue": "International journal of intelligent engineering and systems",
+  "pdf": [
+   "https://doi.org/10.22266/ijies2026.1130.64",
+   "https://doi.org/10.22266/ijies2026.1130.64"
+  ],
+  "landing": [
+   "https://doi.org/10.22266/ijies2026.1130.64",
+   "https://doi.org/10.22266/ijies2026.1130.64"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://doi.org/10.5281/zenodo.22641578",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.3390/agriculture16222546",
+  "doi": "10.3390/agriculture16222546",
+  "arxiv": null,
+  "title": "Exploring Machine- and Deep-Learning Algorithms for Hybrid Crop Prediction",
+  "date": "2026-11-19",
+  "abstract": "Genomic selection (GS) offers a practical route for identifying superior hybrid combinations before extensive field testing, but predictability (PA) may depend jointly on the genomic representation and the prediction algorithm. We used 18 trait–population combinations across five crop hybrid public datasets including maize, wheat, rice, strawberry, and pumpkin. Six predictor sets were compared: all genome-wide markers, 2000 Spearman-selected markers, and eigenvectors of additive (G), dominance (D), and additive-by-additive epistatic (G#G) relationship matrices. Seven conventional, machine-learning (ML) and deep-learning (DL) models were evaluated. PA was assessed by random cross-validation and three parent-aware schemes (T2, T1, T0), in which both, one, or neither parent of a hybrid was represented in training. Across datasets, PA ranged from 0.39 to 0.93. Adding dominance or epistatic information to additive predictors gave little consistent improvement and occasionally reduced PA. Genomic best linear unbiased prediction (GBLUP) showed the most stable performance, whereas ML and DL models varied more; support vector regression and multilayer perceptron excelled for specific traits, and Anchored Genomic NETwork (AGNET) was competitive but did not consistently outperform GBLUP. Under the parent-aware schemes, PA declined from T2 to T0, with tree-based models most affected. Overall, tailoring prediction strategies to specific traits and populations remains essential.",
+  "authors": [
+   "Paolo Vitale",
+   "Guillermo Gerard",
+   "Paulino Pérez‐Rodríguez",
+   "Velu Govindan",
+   "José Luis Crossa"
+  ],
+  "venue": "Agriculture",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.3390/agriculture16222546",
+   "https://doi.org/10.3390/agriculture16222546"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/paolovitale777/Codes-for-Exploring-Machine--and-Deep-Learning-Algorithms-for-Hybrid-Crop-Prediction-",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-08-20"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.22266/ijies2026.1031.64",
+  "doi": "10.22266/ijies2026.1031.64",
+  "arxiv": null,
+  "title": "An Enhanced RSSI-based Secret Key Generation Framework for Secure Agricultural Edge-IoT Systems",
+  "date": "2026-10-31",
+  "abstract": "Secure communication is essential for agricultural edge-IoT systems operating on resource-constrained wireless devices.Most RSSI-based secret key generation (SKG) methods improve only individual stages of the keygeneration pipeline and are rarely evaluated under realistic outdoor conditions.This paper presents HySKG, an endto-end RSSI-based SKG framework integrating parameter-tuned Moving Window Average preprocessing, Gray Code quantization, Cascade reconciliation, universal hash-based privacy amplification, statistical randomness evaluation, and AES-128 key extraction.The framework is implemented on Raspberry Pi 5 devices using IEEE 802.11n and evaluated across three outdoor propagation scenarios.HySKG achieves Pearson correlations of 0.937-0.993and a final Key Disagreement Rate of 0.00%, while retaining 3,072-3,328 bits of AES-compatible key material, corresponding to 24-26 AES-128 blocks, at an end-to-end Key Generation Rate of 25.99-26.66bps.The complete processing pipeline executes in less than 60 ms.Compared with five evaluated classical SKG baselines, HySKG produces approximately 3.7 times more retained key material under the same experimental conditions.NIST SP 800-22 testing indicates favorable statistical randomness characteristics for the evaluated key sequences, while the Leftover Hash Lemma analysis shows that the retained output lengths exceed the strict information-theoretic secrecy bounds.Therefore, the retained outputs are interpreted as statistically validat",
+  "authors": [
+   "Naufal Fattah Rizqi",
+   "Mike Yuliana",
+   "Tita Karlita"
+  ],
+  "venue": "International journal of intelligent engineering and systems",
+  "pdf": [
+   "https://doi.org/10.22266/ijies2026.1031.64",
+   "https://doi.org/10.22266/ijies2026.1031.64"
+  ],
+  "landing": [
+   "https://doi.org/10.22266/ijies2026.1031.64",
+   "https://doi.org/10.22266/ijies2026.1031.64"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Quantization and edge deployment"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/serbetwarung/IJIES---Naufal-Fattah",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-08-23"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41538-026-01208-5",
+  "doi": "10.1038/s41538-026-01208-5",
+  "arxiv": null,
+  "title": "Predicting Mycotoxin Contamination in Irish Oats Using Deep and Transfer Learning",
+  "date": "2026-11-19",
+  "abstract": "Mycotoxin contamination poses a significant risk to cereal crop quality, food safety, and agricultural productivity. Accurate prediction of mycotoxin levels can support early intervention strategies and reduce economic losses. This study investigates the use of neural networks and transfer learning models to predict mycotoxin contamination in Irish oat crops as a multi-response prediction task. Our dataset comprises oat samples collected in Ireland, containing a mix of environmental, agronomic, and geographical predictors. Five modelling approaches were evaluated: a baseline multilayer perceptron (MLP), an MLP with pre-training, and three transfer learning models; TabPFN, TabNet, and FT-Transformer. Model performance was evaluated using regression (RMSE, R 2 ) and classification (AUC, F1) metrics, with results reported per toxin and on average. Additionally, permutation-based variable importance analysis was conducted to identify the most influential predictors across both prediction tasks. The transfer learning approach TabPFN provided the overall best performance (RMSE = 0.65, R 2 = 0.86, F1 = 0.92, AUC = 0.98), followed closely by the baseline MLP. Our variable importance analysis revealed that weather history patterns in the 90-day pre-harvest period were the most important predictors, alongside grain moisture content.",
+  "authors": [
+   "Alan Inglis",
+   "Fiona M. Doohan",
+   "Subramani Natarajan",
+   "Breige A. McNulty",
+   "Chris Elliott",
+   "Anne P. Nugent",
+   "Julie P. Meneely",
+   "Brett Greer",
+   "Steven Kildea",
+   "Diana Bucur",
+   "Martin Danaher",
+   "Melissa Di Rocco"
+  ],
+  "venue": "npj Science of Food",
+  "pdf": [
+   "https://www.nature.com/articles/s41538-026-01208-5_reference.pdf",
+   "https://www.nature.com/articles/s41538-026-01208-5_reference.pdf",
+   "https://arxiv.org/pdf/2512.22243"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41538-026-01208-5",
+   "https://doi.org/10.1038/s41538-026-01208-5",
+   "http://arxiv.org/abs/2512.22243",
+   "https://doi.org/10.48550/arxiv.2512.22243"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://huggingface.co/datasets/Kylan12/mycotoxin-chemical-research-sythetic-reasoning",
+    "kinds": [
+     "data"
+    ],
+    "source": "Hugging Face (arXiv tag)",
+    "ok": true
+   },
+   {
+    "url": "https://huggingface.co/datasets/Kylan12/Synthetic-AI-ML-Dataset",
+    "kinds": [
+     "data"
+    ],
+    "source": "Hugging Face (arXiv tag)",
+    "ok": true
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.3390/ani16223653",
+  "doi": "10.3390/ani16223653",
+  "arxiv": null,
+  "title": "Comparison of the Unrest Index with Tracker-Derived Travel Distance and Optical Flow in Broiler Videos",
+  "date": "2026-11-18",
+  "abstract": "We compared the stepwise Unrest Index with tracker-derived travel distance and dense optical flow in eight overhead recordings of groups of ten Ross broilers recorded 15–40 days after housing. The principal recording lasted 29.8 min and the other seven about 60 min; four supplied no frames to model training or validation. In each recording, one tracked pass of an instance-segmentation model gave raw box centers, mask-area centroids and tracker box centers for identical instances. Agreement was Spearman’s ρ with paired block bootstrap intervals. With instances held fixed, the mask centroid showed no consistent difference from the box center in agreement with optical flow (Δρ −0.048 to +0.051). The higher agreement previously attributed to mask centroids was reproduced only when the model changed (Δρ +0.042 to +0.120; all within-recording intervals above zero). The 95th-percentile Hausdorff distance gave small gains over the maximum (Δρ +0.020 to +0.031 against flow), which do not identify an optimal percentile. Agreement with travel distance (ρ = 0.77–0.89) was stronger than with optical flow (ρ = 0.28–0.59), and switching the travel-distance coordinates from mask centroids to raw box centers reduced the correlation by 0.15–0.23. Restricting flow to the pen floor raised index–flow agreement. Distances are in pixels, and all results concern about ten birds per frame.",
+  "authors": [
+   "Igor Cristian Hubner",
+   "Allan Lincoln Rodrigues Siriani",
+   "Carlos Nobuaki Hokumura Filho",
+   "Mário Mollo Neto",
+   "Daniella Jorge de Moura",
+   "Juliana de Souza Granja Barros"
+  ],
+  "venue": "Animals",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.3390/ani16223653",
+   "https://doi.org/10.3390/ani16223653"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/siriani/unrest-index-hausdorff-percentile",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": "NOASSERTION",
+    "updated": "2026-11-10"
+   }
+  ],
+  "checked": "2026-11-21",
+  "status": "auto-detected"
  }
 ]

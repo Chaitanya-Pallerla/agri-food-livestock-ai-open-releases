@@ -1,6 +1,6 @@
 # Food: AI studies with open code, data or model weights
 
-62 studies, newest first. Last updated 2026-11-19. [Back to overview](../README.md)
+63 studies, newest first. Last updated 2026-11-21. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
@@ -63,6 +63,7 @@
 | 2023 | [pLM4Alg: Protein language model-based predictors for allergenic proteins and peptides](https://doi.org/10.1021/acs.jafc.3c07143) | Du | Computer vision, Machine learning and deep learning, Protein language models | ✅ |  |  | [GitHub](https://github.com/dzjxzyd/pLM4Alg) | ✔ verified |
 | 2023 | [Large scale visual food recognition](https://doi.org/10.48550/arXiv.2103.16107) | Min | Computer vision | ✅ | ✅ | ✅ | [123.57.42.89](http://123.57.42.89/FoodProject.html) | ✔ verified |
 | 2023 | [Large language models as sous chefs: Revising recipes with GPT-3](https://doi.org/10.48550/arXiv.2306.13986) | Hwang | Large language models | ✅ |  |  | [GitHub](https://github.com/manestay/project2-complex-tasks) (not accessible) | ✔ verified |
+| 2021 | [Predicting sensory evaluation of spinach freshness using machine learning model and digital images](https://doi.org/10.1371/journal.pone.0248769) | Kento Koyama | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/kento-koyama/Predicting-sensory-evaluation-of-spinach-freshness-using-machine-learning-model-and-digital-images) ★3 | auto |
 | 2021 | [Recipe1M+: A dataset for learning cross-modal embeddings for cooking recipes and food images](https://doi.org/10.48550/arXiv.1810.06553) | Marin | Machine learning and deep learning |  | ✅ |  | [im2recipe.csail.mit.edu](http://im2recipe.csail.mit.edu) | ✔ verified |
 | 2021 | [Nutrition5k: Towards automatic nutritional understanding of generic food](https://doi.org/10.48550/arXiv.2103.03375) | Thames | Computer vision |  | ✅ |  | [GitHub](https://github.com/google-research-datasets/Nutrition5k) | ✔ verified |
 | 2019 | [Inverse cooking: Recipe generation from food images](https://doi.org/10.48550/arXiv.1812.06164) | Salvador | — | ✅ |  | ✅ | [GitHub](https://github.com/facebookresearch/inversecooking) | ✔ verified |
