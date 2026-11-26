@@ -44737,5 +44737,5836 @@
    "https://essopenarchive.org/doi/pdf/10.22541/essoar.15011825/v1",
    "https://essopenarchive.org/doi/pdf/10.22541/essoar.15011825/v1"
   ]
+ },
+ {
+  "key": "10.1007/s11119-026-10349-2",
+  "title": "Emerging roles of large language models (LLMs) in smart farming and precision agriculture: security challenges, threat taxonomy, and mitigation strategies",
+  "doi": "10.1007/s11119-026-10349-2",
+  "date": "2026-5-26",
+  "authors": [
+   "Sarina Dastgerdy",
+   "Abbas Yazdinejad",
+   "Ali Dehghantanh"
+  ],
+  "venue": "Precision Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1007/s11119-026-10349-2"
+  ],
+  "pdf": [
+   "https://link.springer.com/content/pdf/10.1007/s11119-026-10349-2.pdf"
+  ]
+ },
+ {
+  "key": "10.1016/j.compag.2026.111495",
+  "title": "Integrating remote sensing data assimilation, deep learning and large language model to interactive yield prediction for wheat breeding",
+  "doi": "10.1016/j.compag.2026.111495",
+  "date": "2026-3",
+  "authors": [
+   "Guofeng Yang",
+   "Nanfei Jin",
+   "Wenjie Ai"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compag.2026.111495"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/s24186109",
+  "title": "Few-Shot Image Classification of Crop Diseases Based on Vision–Language Models",
+  "doi": "10.3390/s24186109",
+  "date": "2024-9-21",
+  "authors": [
+   "Yueyue Zhou",
+   "Hongping Yan",
+   "Kun Ding"
+  ],
+  "venue": "Sensors",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Vision-language models",
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/s24186109"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agriculture16232571",
+  "title": "Sim-to-Real Vision–Language–Action Models in Agricultural Robotics: Validation Gaps and Engineering Pathways",
+  "doi": "10.3390/agriculture16232571",
+  "date": "2026-11-21",
+  "authors": [
+   "Zihan Gao",
+   "Osama Elsherbiny",
+   "Jianmin Gao"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Embodied AI, VLA and physical AI",
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture16232571"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agriculture15212186",
+  "title": "Early Mapping of Farmland and Crop Planting Structures Using Multi-Temporal UAV Remote Sensing",
+  "doi": "10.3390/agriculture15212186",
+  "date": "2025-10-22",
+  "authors": [
+   "Lu Wang",
+   "Yuan Qi",
+   "Juan Zhang"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture15212186"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1080/01431161.2026.2612819",
+  "title": "Parcel-scale summer crop classification based on multi-source remote sensing data and deep learning",
+  "doi": "10.1080/01431161.2026.2612819",
+  "date": "2026-1-18",
+  "authors": [
+   "Mengmeng Chen",
+   "Junyu Chen",
+   "Xin Hang"
+  ],
+  "venue": "International Journal of Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1080/01431161.2026.2612819"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs18060937",
+  "title": "Hierarchical Extraction and Multi-Feature Optimization of Complex Crop Planting Structures in the Hetao Irrigation District Based on Multi-Source Remote Sensing Data",
+  "doi": "10.3390/rs18060937",
+  "date": "2026-3-19",
+  "authors": [
+   "Shan Yu",
+   "Rong Li",
+   "Wala Du"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs18060937"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs14030518",
+  "title": "Predicting the Chlorophyll Content of Maize over Phenotyping as a Proxy for Crop Health in Smallholder Farming Systems",
+  "doi": "10.3390/rs14030518",
+  "date": "2022-1-21",
+  "authors": [
+   "Kiara Brewer",
+   "Alistair Clulow",
+   "Mbulisi Sibanda"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs14030518"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/jimaging5120089",
+  "title": "Machine Vision Systems in Precision Agriculture for Crop Farming",
+  "doi": "10.3390/jimaging5120089",
+  "date": "2019-12-7",
+  "authors": [
+   "Efthimia Mavridou",
+   "Eleni Vrochidou",
+   "George A. Papakostas"
+  ],
+  "venue": "Journal of Imaging",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/jimaging5120089"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1109/agro-geoinformatics66479.2025.11136613",
+  "title": "Crop Classification in UAV Remote Sensing Images Using Segment Anything Model",
+  "doi": "10.1109/agro-geoinformatics66479.2025.11136613",
+  "date": "2025-7-7",
+  "authors": [
+   "Guwei Xu",
+   "Yuhui Bie",
+   "Na Wang"
+  ],
+  "venue": "2025 13th International Conference on Agro-Geoinformatics (Agro-Geoinformatics)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1109/agro-geoinformatics66479.2025.11136613"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.18502/keg.v3i1.1459",
+  "title": "Swarm Robotics as a Solution to Crops Inspection for Precision Agriculture",
+  "doi": "10.18502/keg.v3i1.1459",
+  "date": "2018-2-11",
+  "authors": [
+   "Carlos Carbone",
+   "Oscar Garibaldi",
+   "Zohre Kurt"
+  ],
+  "venue": "KnE Engineering",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.18502/keg.v3i1.1459"
+  ],
+  "pdf": [
+   "https://knepublishing.com/index.php/KnE-Engineering/article/viewFile/1459/3521"
+  ]
+ },
+ {
+  "key": "10.1117/12.3112598",
+  "title": "Research on crop nitrogen nutrition diagnosis and precision fertilization decision based on UAV multispectral remote sensing and intelligent control fusion",
+  "doi": "10.1117/12.3112598",
+  "date": "2026-5-28",
+  "authors": [
+   "Weiguang Li"
+  ],
+  "venue": "International Conference on Remote Sensing, Mapping, and Image Processing (RSMIP 2026)",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1117/12.3112598"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1109/icra.2017.7989347",
+  "title": "UAV-based crop and weed classification for smart farming",
+  "doi": "10.1109/icra.2017.7989347",
+  "date": "2017-5",
+  "authors": [
+   "Philipp Lottes",
+   "Raghav Khanna",
+   "Johannes Pfeifer"
+  ],
+  "venue": "2017 IEEE International Conference on Robotics and Automation (ICRA)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1109/icra.2017.7989347"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.14358/pers.86.7.431",
+  "title": "Improved Crop Classification with Rotation Knowledge using Sentinel-1 and -2 Time Series",
+  "doi": "10.14358/pers.86.7.431",
+  "date": "2020-7-1",
+  "authors": [
+   "Sébastien Giordano",
+   "Simon Bailly",
+   "Loic Landrieu"
+  ],
+  "venue": "Photogrammetric Engineering &amp; Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.14358/pers.86.7.431"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs16071221",
+  "title": "Effect of Texture Feature Distribution on Agriculture Field Type Classification with Multitemporal UAV RGB Images",
+  "doi": "10.3390/rs16071221",
+  "date": "2024-3-30",
+  "authors": [
+   "Chun-Han Lee",
+   "Kuang-Yu Chen",
+   "Li-yu Daisy Liu"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs16071221"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs11070888",
+  "title": "Smallholder Crop Area Mapped with a Semantic Segmentation Deep Learning Method",
+  "doi": "10.3390/rs11070888",
+  "date": "2019-4-11",
+  "authors": [
+   "Zhenrong Du",
+   "Jianyu Yang",
+   "Cong Ou"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs11070888"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1109/tgrs.2022.3198187",
+  "title": "Context-Self Contrastive Pretraining for Crop Type Semantic Segmentation",
+  "doi": "10.1109/tgrs.2022.3198187",
+  "date": "2022",
+  "authors": [
+   "Michail Tarasiou",
+   "Riza Alp Guler",
+   "Stefanos Zafeiriou"
+  ],
+  "venue": "IEEE Transactions on Geoscience and Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1109/tgrs.2022.3198187"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.compag.2026.111432",
+  "title": "Beyond Color: Advanced RGB-D data augmentation for robust semantic segmentation in crop farming scenes",
+  "doi": "10.1016/j.compag.2026.111432",
+  "date": "2026-3",
+  "authors": [
+   "Florian Kitzler",
+   "Alexander Bauer",
+   "Viktoria Kruder-Motsch"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compag.2026.111432"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs18111816",
+  "title": "High-Precision Instance Segmentation of Tree Saplings by Multimodal Mask R-CNN Integrating RGB and Multispectral Image-Derived Indices Through a Field Phenotyping Platform",
+  "doi": "10.3390/rs18111816",
+  "date": "2026-6-2",
+  "authors": [
+   "Xiaoyun Jiang",
+   "Xin Shen",
+   "Kai Zhou"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs18111816"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.2139/ssrn.4272159",
+  "title": "Transferring Learned Patterns from Ground-Based Field Imagery to Predict Uav-Based Imagery for Crop and Weed Semantic Segmentation in Precision Crop Farming",
+  "doi": "10.2139/ssrn.4272159",
+  "date": "2022",
+  "authors": [
+   "Junfeng Gao",
+   "Wenzhi Liao",
+   "David Nuyttens"
+  ],
+  "venue": "SSRN Electronic Journal",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.4272159"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.compag.2021.106418",
+  "title": "Data augmentation for deep learning based semantic segmentation and crop-weed classification in agricultural robotics",
+  "doi": "10.1016/j.compag.2021.106418",
+  "date": "2021-11",
+  "authors": [
+   "Daobilige Su",
+   "He Kong",
+   "Yongliang Qiao"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compag.2021.106418"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.31237/osf.io/e8w2c_v1",
+  "title": "Mapping cover crop dynamics in Mediterranean perennial cropping systems through remote sensing and machine learning methods",
+  "doi": "10.31237/osf.io/e8w2c_v1",
+  "date": "2020-5-22",
+  "authors": [
+   "Tomás R Tenreiro"
+  ],
+  "venue": "",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.31237/osf.io/e8w2c_v1"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agriculture13112141",
+  "title": "Data-Driven Analysis and Machine Learning-Based Crop and Fertilizer Recommendation System for Revolutionizing Farming Practices",
+  "doi": "10.3390/agriculture13112141",
+  "date": "2023-11-13",
+  "authors": [
+   "Christine Musanase",
+   "Anthony Vodacek",
+   "Damien Hanyurwimfura"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture13112141"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.compag.2020.105902",
+  "title": "Short term soil moisture forecasts for potato crop farming: A machine learning approach",
+  "doi": "10.1016/j.compag.2020.105902",
+  "date": "2021-1",
+  "authors": [
+   "Amaury Dubois",
+   "Fabien Teytaud",
+   "Sébastien Verel"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compag.2020.105902"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1177/2754124x261435906",
+  "title": "Machine learning and remote sensing for precision agriculture: Progresses and challenges",
+  "doi": "10.1177/2754124x261435906",
+  "date": "2025-12",
+  "authors": [
+   "Xiaochuang Yao",
+   "Fan Xu",
+   "Sijing Ye"
+  ],
+  "venue": "Transactions in Earth, Environment, and Sustainability",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1177/2754124x261435906"
+  ],
+  "pdf": [
+   "https://journals.sagepub.com/doi/pdf/10.1177/2754124X261435906"
+  ]
+ },
+ {
+  "key": "10.3390/rs11222673",
+  "title": "Evaluation of Three Deep Learning Models for Early Crop Classification Using Sentinel-1A Imagery Time Series—A Case Study in Zhanjiang, China",
+  "doi": "10.3390/rs11222673",
+  "date": "2019-11-15",
+  "authors": [
+   "Hongwei Zhao",
+   "Zhongxin Chen",
+   "Hao Jiang"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs11222673"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.bdr.2024.100448",
+  "title": "Crop monitoring using remote sensing land use and land change data: Comparative analysis of deep learning methods using pre-trained CNN models",
+  "doi": "10.1016/j.bdr.2024.100448",
+  "date": "2024-5",
+  "authors": [
+   "Min Peng",
+   "Yunxiang Liu",
+   "Asad Khan"
+  ],
+  "venue": "Big Data Research",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.bdr.2024.100448"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs70505347",
+  "title": "Feature Selection of Time Series MODIS Data for Early Crop Classification Using Random Forest: A Case Study in Kansas, USA",
+  "doi": "10.3390/rs70505347",
+  "date": "2015-4-28",
+  "authors": [
+   "Pengyu Hao",
+   "Yulin Zhan",
+   "Li Wang"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs70505347"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs14071648",
+  "title": "Monitoring Complex Integrated Crop–Livestock Systems at Regional Scale in Brazil: A Big Earth Observation Data Approach",
+  "doi": "10.3390/rs14071648",
+  "date": "2022-3-30",
+  "authors": [
+   "Patrick Calvano Kuchler",
+   "Margareth Simões",
+   "Rodrigo Ferraz"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs14071648"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1109/jstars.2017.2746185",
+  "title": "Development of an Adaptive Approach for Precision Agriculture Monitoring with Drone and Satellite Data",
+  "doi": "10.1109/jstars.2017.2746185",
+  "date": "2017-12",
+  "authors": [
+   "Deepak Murugan",
+   "Akanksha Garg",
+   "Dharmendra Singh"
+  ],
+  "venue": "IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1109/jstars.2017.2746185"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1080/2150704x.2022.2088254",
+  "title": "Sugarcane crop classification using time series analysis of optical and SAR sentinel images: a deep learning approach",
+  "doi": "10.1080/2150704x.2022.2088254",
+  "date": "2022-6-16",
+  "authors": [
+   "Rahul Sreedhar",
+   "Avnish Varshney",
+   "M Dhanya"
+  ],
+  "venue": "Remote Sensing Letters",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1080/2150704x.2022.2088254"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs15030608",
+  "title": "Optimal Sample Size and Composition for Crop Classification with Sen2-Agri’s Random Forest Classifier",
+  "doi": "10.3390/rs15030608",
+  "date": "2023-1-19",
+  "authors": [
+   "Urs Schulthess",
+   "Francelino Rodrigues",
+   "Matthieu Taymans"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs15030608"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs15030674",
+  "title": "Remote Sensing Crop Recognition by Coupling Phenological Features and Off-Center Bayesian Deep Learning",
+  "doi": "10.3390/rs15030674",
+  "date": "2023-1-23",
+  "authors": [
+   "Yongchuang Wu",
+   "Penghai Wu",
+   "Yanlan Wu"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs15030674"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs13224668",
+  "title": "Crop Type Mapping from Optical and Radar Time Series Using Attention-Based Deep Learning",
+  "doi": "10.3390/rs13224668",
+  "date": "2021-11-19",
+  "authors": [
+   "Stella Ofori-Ampofo",
+   "Charlotte Pelletier",
+   "Stefan Lang"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs13224668"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.indcrop.2025.122197",
+  "title": "J-Rice-ResNeXt: A deep learning-enhanced framework for high-accuracy Japonica rice varietal classification in precision agriculture",
+  "doi": "10.1016/j.indcrop.2025.122197",
+  "date": "2025-12",
+  "authors": [
+   "Zhenyang Chen",
+   "Helong Yu",
+   "Shaozhong Song"
+  ],
+  "venue": "Industrial Crops and Products",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.indcrop.2025.122197"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3389/frai.2026.1904306",
+  "title": "AI-powered electronic noses: advances in machine learning for food quality and sensory assessment",
+  "doi": "10.3389/frai.2026.1904306",
+  "date": "2026-11-25",
+  "authors": [
+   "Grace Maria Paulson",
+   "Ameen Pareesa Zidhiq",
+   "Kaushalya Wijayasekara"
+  ],
+  "venue": "Frontiers in Artificial Intelligence",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/frai.2026.1904306"
+  ],
+  "pdf": [
+   "https://www.frontiersin.org/journals/artificial-intelligence/articles/10.3389/frai.2026.1904306/pdf"
+  ]
+ },
+ {
+  "key": "10.11591/ijai.v9.i4.pp670-683",
+  "title": "Machine learning for plant disease detection: an investigative comparison between support vector machine and deep learning",
+  "doi": "10.11591/ijai.v9.i4.pp670-683",
+  "date": "2020-12-1",
+  "authors": [
+   "Aliyu Muhammad Abdu",
+   "Musa Mohd Muhammad Mokji",
+   "Usman Ullah Ullah Sheikh"
+  ],
+  "venue": "IAES International Journal of Artificial Intelligence (IJ-AI)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.11591/ijai.v9.i4.pp670-683"
+  ],
+  "pdf": [
+   "https://ijai.iaescore.com/index.php/IJAI/article/viewFile/20430/pdf"
+  ]
+ },
+ {
+  "key": "10.3389/frai.2024.1299169",
+  "title": "Intelligent weight prediction of cows based on semantic segmentation and back propagation neural network",
+  "doi": "10.3389/frai.2024.1299169",
+  "date": "2024-1-29",
+  "authors": [
+   "Beibei Xu",
+   "Yifan Mao",
+   "Wensheng Wang"
+  ],
+  "venue": "Frontiers in Artificial Intelligence",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/frai.2024.1299169"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.livsci.2026.106061",
+  "title": "Multi-omics integration and machine learning reveal molecular mechanisms underlying quality enhancement in free-range Hetian chickens under forest ecological farming systems",
+  "doi": "10.1016/j.livsci.2026.106061",
+  "date": "2026-12",
+  "authors": [
+   "Xiaopei Zhang",
+   "Chengfang Gao",
+   "Xiu Lan"
+  ],
+  "venue": "Livestock Science",
+  "domains": [
+   "Agriculture",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.livsci.2026.106061"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.procs.2018.10.422",
+  "title": "A Support Vector Machine with Gabor Features for Animal Intrusion Detection in Agriculture Fields",
+  "doi": "10.1016/j.procs.2018.10.422",
+  "date": "2018",
+  "authors": [
+   "Saieshwar Radhakrishnan",
+   "R. Ramanathan"
+  ],
+  "venue": "Procedia Computer Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.procs.2018.10.422"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1093/jas/sky014",
+  "title": "BIG DATA ANALYTICS AND PRECISION ANIMAL AGRICULTURE SYMPOSIUM: Machine learning and data mining advance predictive big data analysis in precision animal agriculture1",
+  "doi": "10.1093/jas/sky014",
+  "date": "2018-3-16",
+  "authors": [
+   "Gota Morota",
+   "Ricardo V Ventura",
+   "Fabyano F Silva"
+  ],
+  "venue": "Journal of Animal Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1093/jas/sky014"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1177/03063127261496272",
+  "title": "'They Are Not Farmers. … They Are Bug Fixers of Robot Cows': Automation Creep, Thinking Infrastructures and the Reconfiguration of Farming.",
+  "doi": "10.1177/03063127261496272",
+  "date": "2026-11-23",
+  "authors": [
+   "Thornham H"
+  ],
+  "venue": "Social studies of science",
+  "domains": [
+   "Agriculture",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1177/03063127261496272",
+   "https://pubmed.ncbi.nlm.nih.gov/43070296"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.shpsa.2026.102260",
+  "title": "Precision agriculture and (modest) crop yields: A role for regulation?",
+  "doi": "10.1016/j.shpsa.2026.102260",
+  "date": "2026-11-23",
+  "authors": [
+   "Due A"
+  ],
+  "venue": "Studies in history and philosophy of science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [],
+  "pdf": []
+ },
+ {
+  "key": "title:compactnessawareproposalrefinementforfoundationmodelassistedmaizeinstanceannotat",
+  "title": "Compactness-aware proposal refinement for foundation model-assisted maize instance annotation in complex field environments",
+  "doi": "",
+  "date": "2026-11-26",
+  "authors": [
+   "Sun T",
+   "Ye F",
+   "Le F"
+  ],
+  "venue": "Frontiers in plant science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Foundation models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13796374/?tool=EBI",
+   "https://europepmc.org/articles/PMC13796374"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13796374/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13796374?pdf=render"
+  ]
+ },
+ {
+  "key": "10.3389/fpls.2026.1981795",
+  "title": "Fine-grained sugarcane varietal classification using high-resolution PRSS-1 satellite imagery: a field-validated dataset and a spatial context-aware deep learning framework.",
+  "doi": "10.3389/fpls.2026.1981795",
+  "date": "2026-11-09",
+  "authors": [
+   "Khan SA",
+   "Ahmed M",
+   "Fiaz N"
+  ],
+  "venue": "Frontiers in plant science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13789967"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13789967?pdf=render"
+  ]
+ },
+ {
+  "key": "title:comparativeevaluationofmachinelearningalgorithmsforpredictingbodyweightfromlinea",
+  "title": "Comparative Evaluation of Machine Learning Algorithms for Predicting Body Weight from Linear Body Measurements in Zambian Indigenous Chickens",
+  "doi": "",
+  "date": "2026-11-01",
+  "authors": [
+   "Zhao J",
+   "Liswaniso S",
+   "Mokgapa P"
+  ],
+  "venue": "Animals : an open access journal from MDPI",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13798896/?tool=EBI",
+   "https://europepmc.org/articles/PMC13798896"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13798896/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13798896?pdf=render"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11578443/v1",
+  "title": "Wheat Mapping Using Multitemporal Sentinel 2 Imagery and Machine Learning Classification in Multan District, Punjab Pakistan",
+  "doi": "10.21203/rs.3.rs-11578443/v1",
+  "date": "2026-11-25",
+  "authors": [
+   "Raza H",
+   "Naveed H",
+   "Sarfraz M"
+  ],
+  "venue": "PPR",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11578443/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11578443/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.1186/s12870-026-09710-4",
+  "title": "Integrating AMMI, GGE and machine learning to understand yield stability and trait contributions in rice under organic and inorganic production systems.",
+  "doi": "10.1186/s12870-026-09710-4",
+  "date": "2026-08-27",
+  "authors": [
+   "Veeraraj SD",
+   "Paramasivam A",
+   "Senthil B"
+  ],
+  "venue": "BMC plant biology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13786516"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13786516?pdf=render"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-8813094/v1",
+  "title": "High-Fidelity Metaheuristic Optimization enhanced image with deep dilated Convolution Block Attention Network Embedded Residual Neural Architecture (DDCABAN-RNA) for Pepper Leaf Disease Recognition",
+  "doi": "10.21203/rs.3.rs-8813094/v1",
+  "date": "2026-11-25",
+  "authors": [
+   "Singh PB",
+   "Verma U",
+   "Srivastava V"
+  ],
+  "venue": "PPR",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/biology15222092",
+  "title": "A Two-Tier Grid Search Optimization Framework for Hyperspectral-Based SPAD Estimation and Spatial Mapping in Maize Leaves.",
+  "doi": "10.3390/biology15222092",
+  "date": "2026-11-14",
+  "authors": [
+   "Zhu L",
+   "Qi M",
+   "Zhang S"
+  ],
+  "venue": "Biology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [],
+  "pdf": []
+ },
+ {
+  "key": "10.1186/s12870-026-09832-9",
+  "title": "Prediction of maize grain yield under phosphorus deficiency stress conditions with machine learning models.",
+  "doi": "10.1186/s12870-026-09832-9",
+  "date": "2026-09-03",
+  "authors": [
+   "Jannatdoust M",
+   "Darvishzadeh R",
+   "Alipour H"
+  ],
+  "venue": "BMC plant biology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [],
+  "pdf": []
+ },
+ {
+  "key": "10.3389/fpls.2026.2045623",
+  "title": "Correction: RGC-YOLO: a lightweight YOLOv8n-based detector for edge-deployable weed detection in Xinjiang cotton fields.",
+  "doi": "10.3389/fpls.2026.2045623",
+  "date": "2026-11-10",
+  "authors": [
+   "Mu Q",
+   "Li Y",
+   "Aierken N"
+  ],
+  "venue": "Frontiers in plant science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13795194"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13795194?pdf=render"
+  ]
+ },
+ {
+  "key": "title:evaluatinglargelanguagemodelplatformsformedicalnutritiontherapyinautismspectrumd",
+  "title": "Evaluating Large Language Model Platforms for Medical Nutrition Therapy in Autism Spectrum Disorder: Quality, Guideline Concordance, Readability, and Hallucinations",
+  "doi": "",
+  "date": "2026-11-01",
+  "authors": [
+   "Özkalaycı R",
+   "İleri G",
+   "Ercan Ş"
+  ],
+  "venue": "Journal of clinical medicine",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models",
+   "Hallucination detection"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13804681/?tool=EBI",
+   "https://europepmc.org/articles/PMC13804681"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13804681/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13804681?pdf=render"
+  ]
+ },
+ {
+  "key": "10.1038/s41597-026-08079-1",
+  "title": "A Domain-Targeted Question-Answering Dataset for Food and Nutrition Applications.",
+  "doi": "10.1038/s41597-026-08079-1",
+  "date": "2026-08-13",
+  "authors": [
+   "Eftimov T",
+   "Gjorgjevikj A",
+   "Martinc M"
+  ],
+  "venue": "Scientific data",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [],
+  "pdf": []
+ },
+ {
+  "key": "title:aidrivennutritionalprofilingofgojiberrylyciumbarbarumlthroughmultisourcedatainte",
+  "title": "AI-Driven Nutritional Profiling of Goji Berry (Lycium barbarum L.) Through Multi-Source Data Integration and Explainable Machine Learning",
+  "doi": "",
+  "date": "2026-11-01",
+  "authors": [
+   "Su S",
+   "He Y",
+   "Wei Y"
+  ],
+  "venue": "Foods (Basel, Switzerland)",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13801852/?tool=EBI",
+   "https://europepmc.org/articles/PMC13801852"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13801852/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13801852?pdf=render"
+  ]
+ },
+ {
+  "key": "10.20944/preprints202611.2181.v1",
+  "title": "An AI-Driven Kidney-Friendly Recipe Recommendation and Meal-Planning Tool for Personalized Nutrition",
+  "doi": "10.20944/preprints202611.2181.v1",
+  "date": "2026-11-20",
+  "authors": [
+   "Yueh S",
+   "Bergling K",
+   "Benz J"
+  ],
+  "venue": "PPR",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Retrieval-augmented generation and knowledge graphs"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.20944/preprints202611.2181.v1"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1038/s41538-026-01026-9",
+  "title": "A knowledge graph-enhanced framework for food safety data integration and prospective risk analytics.",
+  "doi": "10.1038/s41538-026-01026-9",
+  "date": "2026-08-05",
+  "authors": [
+   "Zhang Q",
+   "Xu Z",
+   "Li W"
+  ],
+  "venue": "NPJ science of food",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Retrieval-augmented generation and knowledge graphs"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13789903"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13789903?pdf=render"
+  ]
+ },
+ {
+  "key": "10.3390/jimaging12110525",
+  "title": "BactSegNet: A Growth-Stage-Aware, Searched Instance-Segmentation Model for <i>Salmonella</i> and <i>Escherichia coli</i> Microcolonies in Pure-Culture Bright-Field Microscopy with a Food-Matrix Surrogate.",
+  "doi": "10.3390/jimaging12110525",
+  "date": "2026-10-23",
+  "authors": [
+   "Rababa M",
+   "Dhahir N",
+   "AlSobeh A"
+  ],
+  "venue": "Journal of imaging",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13802946"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13802946?pdf=render"
+  ]
+ },
+ {
+  "key": "10.1111/jtxs.70133",
+  "title": "Linking Sensory Perception of Food Crispness to RMS-Based Acoustic Features Using Artificial Neural Networks.",
+  "doi": "10.1111/jtxs.70133",
+  "date": "2026-12-01",
+  "authors": [
+   "Rodrigues LDC",
+   "Beriotto PRB",
+   "Magalhaes DR"
+  ],
+  "venue": "Journal of texture studies",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13797305",
+   "https://doi.org/10.1111/jtxs.70133"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13797305?pdf=render",
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/jtxs.70133"
+  ]
+ },
+ {
+  "key": "10.1080/00071668.2026.2759289",
+  "title": "Assessing the relation between broiler meat quality and husbandry conditions using a machine learning approach.",
+  "doi": "10.1080/00071668.2026.2759289",
+  "date": "2026-11-25",
+  "authors": [
+   "Fendor Z",
+   "Carnoli AJ",
+   "Hobé RG"
+  ],
+  "venue": "British poultry science",
+  "domains": [
+   "Food",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1080/00071668.2026.2759289"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/cimb48111116",
+  "title": "From Dietary Proteins to Antiviral Peptides: Machine Learning-Guided Discovery and Structural Evaluation Against H5N1 Influenza Polymerase.",
+  "doi": "10.3390/cimb48111116",
+  "date": "2026-10-26",
+  "authors": [
+   "Alahmari LA",
+   "Owona PE",
+   "Dzeufiet PDD"
+  ],
+  "venue": "Current issues in molecular biology",
+  "domains": [
+   "Agriculture",
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [],
+  "pdf": []
+ },
+ {
+  "key": "title:physiologyinformeduavmultispectralestimationoftobaccoleafnitrogennutritionindexf",
+  "title": "Physiology-informed UAV multispectral estimation of tobacco leaf nitrogen nutrition index for variable nitrogen management",
+  "doi": "",
+  "date": "2026-11-23",
+  "authors": [
+   "Yang J",
+   "Lou C",
+   "Yang S"
+  ],
+  "venue": "Frontiers in plant science",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13785325/?tool=EBI",
+   "https://europepmc.org/articles/PMC13785325"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13785325/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13785325?pdf=render"
+  ]
+ },
+ {
+  "key": "title:deepbedhotairdryingcharacteristicsofwheatanddevelopmentofamoisturecontentpredict",
+  "title": "Deep-Bed Hot Air Drying Characteristics of Wheat and Development of a Moisture Content Prediction Model Based on a GA–BP Neural Network",
+  "doi": "",
+  "date": "2026-11-01",
+  "authors": [
+   "Sun Q",
+   "Jia Z",
+   "Yu Q"
+  ],
+  "venue": "Foods (Basel, Switzerland)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13801656/?tool=EBI",
+   "https://europepmc.org/articles/PMC13801656"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13801656/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13801656?pdf=render"
+  ]
+ },
+ {
+  "key": "10.3390/md24110375",
+  "title": "Deep-Learning-Assisted Discovery of Marine Antimicrobial Peptides: A Roadmap Integrating Omics Mining, Structure-Guided Diffusion Design, and Sustainable Aquaculture Translation.",
+  "doi": "10.3390/md24110375",
+  "date": "2026-10-25",
+  "authors": [
+   "Liu B",
+   "Liu H",
+   "Jia Y"
+  ],
+  "venue": "Marine drugs",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13804182"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13804182?pdf=render"
+  ]
+ },
+ {
+  "key": "title:integratednetworkpharmacologyandmachinelearningidentifypotentialmoleculartargets",
+  "title": "Integrated Network Pharmacology and Machine Learning Identify Potential Molecular Targets of Bayogenin Associated with Energy-Negative-Balance-Related Fatty Liver in Dairy Cows",
+  "doi": "",
+  "date": "2026-11-01",
+  "authors": [
+   "Sun X",
+   "Meng X",
+   "Wan J"
+  ],
+  "venue": "Animals : an open access journal from MDPI",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13799158/?tool=EBI",
+   "https://europepmc.org/articles/PMC13799158"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13799158/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13799158?pdf=render"
+  ]
+ },
+ {
+  "key": "10.14202/vetworld.2026.4286-4306",
+  "title": "Automated dairy cattle lameness assessment using a 38-keypoint whole-body YOLOv8 pose framework.",
+  "doi": "10.14202/vetworld.2026.4286-4306",
+  "date": "2026-10-03",
+  "authors": [
+   "Grecheneva AV",
+   "Baknin MD",
+   "Akchurin SV"
+  ],
+  "venue": "Veterinary world",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13795894"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13795894?pdf=render"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11482372/v1",
+  "title": "Who Benefits from Agricultural Digitalisation? Evidence on Farm Size and Technology Adoption Across Europe",
+  "doi": "10.21203/rs.3.rs-11482372/v1",
+  "date": "2026-11-25",
+  "authors": [
+   "Ahmadi S",
+   "Fiore M"
+  ],
+  "venue": "PPR",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11482372/v1"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.14202/vetworld.2026.4641-4656",
+  "title": "Machine learning-based segmentation and quantitative histological assessment of bovine liver fibrosis: Comparative performance of three open-source models.",
+  "doi": "10.14202/vetworld.2026.4641-4656",
+  "date": "2026-10-17",
+  "authors": [
+   "Altaey OY",
+   "Al-Taee SK",
+   "Mahmood SK"
+  ],
+  "venue": "Veterinary world",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13795912"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13795912?pdf=render"
+  ]
+ },
+ {
+  "key": "title:evaluationofmachinelearningmodelsforttpocusbasedprognosticpredictionofdidnotfini",
+  "title": "Evaluation of Machine Learning Models for TT-POCUS Based Prognostic Prediction of Did-Not-Finish and First-Treatment Failure Cattle Diagnosed with Bovine Respiratory Disease",
+  "doi": "",
+  "date": "2026-11-01",
+  "authors": [
+   "Kunnary H",
+   "White B",
+   "Feitoza L"
+  ],
+  "venue": "Veterinary sciences",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13808397/?tool=EBI",
+   "https://europepmc.org/articles/PMC13808397"
+  ],
+  "pdf": [
+   "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC13808397/pdf/?tool=EBI",
+   "https://europepmc.org/articles/PMC13808397?pdf=render"
+  ]
+ },
+ {
+  "key": "10.64898/2026.11.23.768569",
+  "title": "Evaluating WGS-based methods as an in silico replacement of phage typing for historical continuity and host association in  Salmonella Typhimurium",
+  "doi": "10.64898/2026.11.23.768569",
+  "date": "2026-11-24",
+  "authors": [
+   "Kolodziejczyk GM",
+   "Guzinski J",
+   "Wanelik KM"
+  ],
+  "venue": "PPR",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.64898/2026.11.23.768569"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1186/s40168-026-02522-6",
+  "title": "Impact of pig farming activities on the gut microbiome and resistome of farmers: insights from metagenomics and Escherichia coli genomics.",
+  "doi": "10.1186/s40168-026-02522-6",
+  "date": "2026-08-30",
+  "authors": [
+   "Zhang T",
+   "Wang Q",
+   "Lin H"
+  ],
+  "venue": "Microbiome",
+  "domains": [
+   "Agriculture",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://europepmc.org/articles/PMC13791894"
+  ],
+  "pdf": [
+   "https://europepmc.org/articles/PMC13791894?pdf=render"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11801551/v1",
+  "title": "Reporting Heterogeneity and Evidence Gaps in Veterinary Nanomedicine: A Curated Dataset and Quantitative Analysis ofPhysicochemical and Pharmacokinetic Data (2002–2026)",
+  "doi": "10.21203/rs.3.rs-11801551/v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Çermik N",
+   "Sezgin Y"
+  ],
+  "venue": "PPR",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11801551/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11801551/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.1016/j.compag.2026.112672",
+  "title": "From scientific crop imagery to agronomic reasoning: A multimodal LLM benchmark for plant phenotyping",
+  "doi": "10.1016/j.compag.2026.112672",
+  "date": "2026-11-25",
+  "authors": [
+   "Yu Wu",
+   "Guangzeng Han",
+   "Ibra Niang Niang"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://arxiv.org/abs/2604.09907",
+   "https://doi.org/10.1016/j.compag.2026.112672"
+  ],
+  "pdf": [
+   "https://arxiv.org/pdf/2604.09907"
+  ]
+ },
+ {
+  "key": "10.26782/jmcms.2026.11.00001",
+  "title": "AGRISENSE AI: A PRECISION AGRICULTURE PLATFORM LEVERAGING RAG, MULTI-MODEL AI ENSEMBLES AND MULTILINGUAL LOCALIZATION",
+  "doi": "10.26782/jmcms.2026.11.00001",
+  "date": "2026-11-20",
+  "authors": [
+   "Sandeep Sharma",
+   "Ruhi Saxena",
+   "Navin Garg"
+  ],
+  "venue": "JOURNAL OF MECHANICS OF CONTINUA AND MATHEMATICAL SCIENCES",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Retrieval-augmented generation and knowledge graphs",
+   "Hallucination detection"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.26782/jmcms.2026.11.00001"
+  ],
+  "pdf": [
+   "https://jmcms.s3.amazonaws.com/wp-content/uploads/2026/11/20183737/jmcms-2610030-AgriSense-AI-SR.pdf"
+  ]
+ },
+ {
+  "key": "10.48550/arxiv.2611.31044",
+  "title": "Grower-in-the-loop AI for Deployable Precision Fertilisation in Sustainable Agriculture",
+  "doi": "10.48550/arxiv.2611.31044",
+  "date": "2026-11-23",
+  "authors": [
+   "Xulong Wang",
+   "Yu Zhang",
+   "Gaoshan Bi"
+  ],
+  "venue": "arXiv",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://arxiv.org/abs/2611.31044"
+  ],
+  "pdf": [
+   "https://arxiv.org/pdf/2611.31044"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24094214",
+  "title": "The New Frontier of Wine Search Optimization: AI Search Operations at Honig Vineyard & Winery",
+  "doi": "10.5281/zenodo.24094214",
+  "date": "2026-11-09",
+  "authors": [
+   "Jonathan Honig"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24094214",
+   "https://doi.org/10.5281/zenodo.24094214"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.32604/cmc.2026.087291",
+  "title": "Knowledge-Enhanced Multimodal Retrieval-Augmented Detection of Plant Diseases",
+  "doi": "10.32604/cmc.2026.087291",
+  "date": "2027-01-01",
+  "authors": [
+   "Outmane Bourkoukou",
+   "Khadija Ghommat"
+  ],
+  "venue": "Computers, materials & continua/Computers, materials & continua (Print)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Retrieval-augmented generation and knowledge graphs",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.32604/cmc.2026.087291"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/app162311604",
+  "title": "Agri-MRAG: Parameter-Enhanced Multimodal Retrieval-Augmented Generation for Agricultural Visual Question Answering",
+  "doi": "10.3390/app162311604",
+  "date": "2026-11-23",
+  "authors": [
+   "Fuyong Liu",
+   "Xiantao Lei",
+   "Xining Zhang"
+  ],
+  "venue": "Applied Sciences",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Vision-language models",
+   "Retrieval-augmented generation and knowledge graphs"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/app162311604",
+   "https://arxiv.org/abs/2611.18771"
+  ],
+  "pdf": [
+   "https://arxiv.org/pdf/2611.18771"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11671402/v1",
+  "title": "Agentic AI Based Plant Disease Detection System",
+  "doi": "10.21203/rs.3.rs-11671402/v1",
+  "date": "2026-11-23",
+  "authors": [
+   "J Ramprasath",
+   "Deekshiba PV",
+   "Jaya Rupa A A"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Agents and agentic AI",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11671402/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11671402/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11770849/v1",
+  "title": "Explainable Multi-Agent Optimized CNN Framework for Soil-Condition- Based Potato Variety Recommendation",
+  "doi": "10.21203/rs.3.rs-11770849/v1",
+  "date": "2026-11-25",
+  "authors": [
+   "Apurba Nandi",
+   "Debankita Poddar",
+   "Sandip Mandal"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11770849/v1"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.31854/3034-2201-2026-4-3-c02",
+  "title": "Development of a Lightweight Explainable Anomaly Detection Model in Telemetry Streams for Protecting Agricultural Complex Infrastructure from Adversarial Attacks",
+  "doi": "10.31854/3034-2201-2026-4-3-c02",
+  "date": "2026-11-19",
+  "authors": [
+   "Dmitry Sergeevich Levshun"
+  ],
+  "venue": "Herald of SPbSUT",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Machine learning and deep learning",
+   "LLM security",
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.31854/3034-2201-2026-4-3-c02"
+  ],
+  "pdf": [
+   "https://doi.org/10.31854/3034-2201-2026-4-3-c02"
+  ]
+ },
+ {
+  "key": "10.3390/agrochemicals5040056",
+  "title": "Robotics-Driven Agrochemical Management for Sustainable Precision Agriculture: Technologies, Practices, and Future Perspectives",
+  "doi": "10.3390/agrochemicals5040056",
+  "date": "2026-11-24",
+  "authors": [
+   "Md. Abu Hanif",
+   "Md. Masud Rana",
+   "Jeasmin Akter"
+  ],
+  "venue": "Agrochemicals",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agrochemicals5040056",
+   "https://doi.org/10.3390/agrochemicals5040056"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.compeleceng.2026.111692",
+  "title": "A reconfigurable edge artificial intelligence architecture for smart-farming robots with multimodal pest-and-disease-severity prediction and hardware-virtualized acceleration",
+  "doi": "10.1016/j.compeleceng.2026.111692",
+  "date": "2026-11-25",
+  "authors": [
+   "Chun-Hsian Huang",
+   "Chun-Hsiang Fang",
+   "Yu-Ting Hsu"
+  ],
+  "venue": "Computers & Electrical Engineering",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compeleceng.2026.111692"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3389/fpls.2026.1918703",
+  "title": "Artificial intelligence, robotics, and internet of things in Indian agriculture: current advances, challenges, and future perspectives",
+  "doi": "10.3389/fpls.2026.1918703",
+  "date": "2026-11-24",
+  "authors": [
+   "Abhijit Khadatkar",
+   "Vijay Kumar",
+   "Sahil Yadav"
+  ],
+  "venue": "Frontiers in Plant Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/fpls.2026.1918703"
+  ],
+  "pdf": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1918703/pdf"
+  ]
+ },
+ {
+  "key": "10.3390/agriculture16232570",
+  "title": "Deep Learning-Based Classification and Visual Servoing for Cassava Ridge Following: Towards an In-Field Harvesting Robot",
+  "doi": "10.3390/agriculture16232570",
+  "date": "2026-11-21",
+  "authors": [
+   "Matthew Chinedu Odo",
+   "Emenike Chinedozi Ejiogu",
+   "Ozoemena Anthony Ani"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture16232570"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1002/rob.70383",
+  "title": "Absolute Orientation Estimation for Agricultural Robots Through Ellipsoid‐Based Magnetometer Calibration and Madgwick Filter",
+  "doi": "10.1002/rob.70383",
+  "date": "2026-11-23",
+  "authors": [
+   "Fausto Di Domenico",
+   "Taihú Pire"
+  ],
+  "venue": "Journal of Field Robotics",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1002/rob.70383"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.55041/ijcope.v2i11.151",
+  "title": "Autonomous Multi-Crop Weeding and Nutrient Machine",
+  "doi": "10.55041/ijcope.v2i11.151",
+  "date": "2026-11-25",
+  "authors": [
+   "D.C Likitha",
+   "Ganavi N",
+   "Keerthana C"
+  ],
+  "venue": "International Journal of Creative and Open Research in Engineering and Management",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.55041/ijcope.v2i11.151",
+   "https://doi.org/10.55041/ijcope.v2i11.151"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.20998/2078-6840.2026.1.13",
+  "title": "ANALYSIS OF THE INFLUENCE GEOMETRIC PARAMETERS THE TRACKED DRIVE ON THE MANOEUVRABILITY OF THE AUTONOMOUS AGRICULTURAL ROBOT AGBOT 5.115T2",
+  "doi": "10.20998/2078-6840.2026.1.13",
+  "date": "2026-11-21",
+  "authors": [
+   "Роман Валерійович Череватенко",
+   "Yevhen Pelypenko"
+  ],
+  "venue": "Bulletin of the National Technical University «KhPI» Series Automobile and Tractor Construction",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.20998/2078-6840.2026.1.13",
+   "https://doi.org/10.20998/2078-6840.2026.1.13"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.24891/zpjtlu",
+  "title": "The development of internal audit in the context of crop production digitalization",
+  "doi": "10.24891/zpjtlu",
+  "date": "2026-11-26",
+  "authors": [
+   "Айгуль Клычова",
+   "Alsou Zakirova",
+   "Ayaz Zakirov"
+  ],
+  "venue": "International Accounting",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.24891/zpjtlu"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1038/s41598-026-81571-1",
+  "title": "Traceable acquisition and processing workflow for multispectral drone monitoring of orchards",
+  "doi": "10.1038/s41598-026-81571-1",
+  "date": "2026-11-25",
+  "authors": [
+   "Stanley Sait Agusti",
+   "Bernard Maringgal",
+   "Mohd Effendi Wasli"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-81571-1",
+   "https://doi.org/10.1038/s41598-026-81571-1"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-81571-1_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-81571-1_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.53982/ajerd.2026.01.17-j",
+  "title": "Edge-Enabled Low-Cost Robotic System for Real-Time Ripe Tomato Detection Using Lightweight CNNs",
+  "doi": "10.53982/ajerd.2026.01.17-j",
+  "date": "2026-11-23",
+  "authors": [
+   "Onyinye Florence Ikpeze",
+   "Moses Oluwafemi Onibonoje",
+   "Chivoma Ariel Mamai"
+  ],
+  "venue": "ABUAD Journal of Engineering Research and Development (AJERD)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.53982/ajerd.2026.01.17-j"
+  ],
+  "pdf": [
+   "https://journals.abuad.edu.ng/ajerd/article/download/3756/1472"
+  ]
+ },
+ {
+  "key": "10.20944/preprints202611.2364.v1",
+  "title": "Leveraging UAV and Satellite Imagery for Precision Agricultural Mapping and Extension Services",
+  "doi": "10.20944/preprints202611.2364.v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Ravi Thapaliya"
+  ],
+  "venue": "Preprints.org",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.20944/preprints202611.2364.v1",
+   "https://doi.org/10.20944/preprints202611.2364.v1"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.5281/zenodo.24507033",
+  "title": "Performance evaluation in agriculture",
+  "doi": "10.5281/zenodo.24507033",
+  "date": "2026-11-24",
+  "authors": [
+   "Rémi Régnier",
+   "Adriana Sanchez-Vergas",
+   "Christophe Gaviglio"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24507033",
+   "https://doi.org/10.5281/zenodo.24507033"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3389/fpls.2026.1995508",
+  "title": "Combining vegetation index, slope and plant spacing factors with machine learning for improved accuracy of UAV-based maize yield prediction",
+  "doi": "10.3389/fpls.2026.1995508",
+  "date": "2026-11-25",
+  "authors": [
+   "Xiao Li",
+   "Zheqing Yang",
+   "Yihan Li"
+  ],
+  "venue": "Frontiers in Plant Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/fpls.2026.1995508"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs18234049",
+  "title": "Integrating UAV Multispectral Remote Sensing, AquaCrop, and Particle Swarm Optimization for Winter Wheat Irrigation Assessment",
+  "doi": "10.3390/rs18234049",
+  "date": "2026-11-25",
+  "authors": [
+   "Djifa Fidele Kpalari",
+   "Yang Gao",
+   "Shoutian Ma"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs18234049",
+   "https://doi.org/10.3390/rs18234049"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3389/fpls.2026.1976463",
+  "title": "Coverage path planning of heterogeneous UAVs for crop remote sensing monitoring in irregular farmlands",
+  "doi": "10.3389/fpls.2026.1976463",
+  "date": "2026-11-24",
+  "authors": [
+   "Deming Zhang",
+   "Yuxin He",
+   "Haichao Zhang"
+  ],
+  "venue": "Frontiers in Plant Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/fpls.2026.1976463",
+   "https://doi.org/10.3389/fpls.2026.1976463"
+  ],
+  "pdf": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1976463/pdf",
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1976463/pdf"
+  ]
+ },
+ {
+  "key": "10.55284/gjss.v12i2.2018",
+  "title": "Light, algorithms and liability: A legal-optical risk index for AI-driven crop sensing under EU law",
+  "doi": "10.55284/gjss.v12i2.2018",
+  "date": "2026-11-16",
+  "authors": [
+   "Constantinos Challoumis - Κωνσταντίνος Χαλλουμής",
+   "Konstantinos Mavrommatis",
+   "Alexios Constantinou"
+  ],
+  "venue": "Global Journal of Social Sciences Studies",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.55284/gjss.v12i2.2018",
+   "https://doi.org/10.55284/gjss.v12i2.2018"
+  ],
+  "pdf": [
+   "http://www.onlinesciencepublishing.com/index.php/gjss/article/download/2018/1792",
+   "http://www.onlinesciencepublishing.com/index.php/gjss/article/download/2018/1792"
+  ]
+ },
+ {
+  "key": "10.3390/agronomy16232363",
+  "title": "A Practical Continuous Sampling System for Spray Deposition by Agricultural UAVs and Experimental Evaluation of Deposition Uniformity",
+  "doi": "10.3390/agronomy16232363",
+  "date": "2026-11-22",
+  "authors": [
+   "Jianqiao Yang",
+   "Jianguo Wu",
+   "Peng Wang"
+  ],
+  "venue": "Agronomy",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agronomy16232363",
+   "https://doi.org/10.3390/agronomy16232363"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.5281/zenodo.24338753",
+  "title": "Design and Development of Automatic Seeding Vehicle in Agricultural Field (ASVS)",
+  "doi": "10.5281/zenodo.24338753",
+  "date": "2026-11-18",
+  "authors": [
+   "Santhosh Marsanalli"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24338753",
+   "https://doi.org/10.5281/zenodo.24338753"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agronomy16232377",
+  "title": "Integrating UAV-Derived Multispectral Vegetation Indices and Texture Features for Predicting Nitrogen Content in Winter Wheat",
+  "doi": "10.3390/agronomy16232377",
+  "date": "2026-11-24",
+  "authors": [
+   "Bingyan Dong",
+   "王鹤龄 WANG Heling",
+   "Keying Wang"
+  ],
+  "venue": "Agronomy",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agronomy16232377",
+   "https://doi.org/10.3390/agronomy16232377"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.eja.2026.128391",
+  "title": "WFHBI: A mechanistic and universal spectral index for cross-platform (Ground-UAV) surveillance of Fusarium head blight in winter wheat",
+  "doi": "10.1016/j.eja.2026.128391",
+  "date": "2026-11-25",
+  "authors": [
+   "Yujuan Huang",
+   "Qingluo Yang",
+   "Peng Liu"
+  ],
+  "venue": "European Journal of Agronomy",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.eja.2026.128391"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1007/s43621-026-05403-y",
+  "title": "A socio-technical comparison of precision farming as an appropriate technology for rural land development in Germany and Indonesia",
+  "doi": "10.1007/s43621-026-05403-y",
+  "date": "2026-11-21",
+  "authors": [
+   "Walter Timo de Vries",
+   "Hendro Nurhadi",
+   "Yuyun Tajunnisa"
+  ],
+  "venue": "Discover Sustainability",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1007/s43621-026-05403-y",
+   "https://doi.org/10.1007/s43621-026-05403-y"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.21203/rs.3.rs-11626454/v1",
+  "title": "Pose Estimation Method for Orchard Fruit Picking under Missing Depth Information Scenarios",
+  "doi": "10.21203/rs.3.rs-11626454/v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Gang Peng",
+   "Jiaqi Yang",
+   "Chen Lai"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11626454/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11626454/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.3389/fpls.2026.2002945",
+  "title": "3D LiDAR continuous navigation beneath maize canopies using constrained dual-row perception",
+  "doi": "10.3389/fpls.2026.2002945",
+  "date": "2026-11-25",
+  "authors": [
+   "hongfei song",
+   "Xiaokai Yang",
+   "Junran Huang"
+  ],
+  "venue": "Frontiers in Plant Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/fpls.2026.2002945"
+  ],
+  "pdf": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.2002945/pdf"
+  ]
+ },
+ {
+  "key": "10.63313/fe.9032",
+  "title": "Multimodal Artificial Intelligence and Edge Computing for Intelligent Traceability of Yunnan Specialty Agricultural Products with Unmanned Aerial Vision and Cross Border Electronic Commerce Integration",
+  "doi": "10.63313/fe.9032",
+  "date": "2026-11-20",
+  "authors": [
+   "Xiaolei Zhong",
+   "Xin Wang",
+   "Ru Yao"
+  ],
+  "venue": "Frontiers in Engineering",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.63313/fe.9032"
+  ],
+  "pdf": [
+   "https://doi.org/10.63313/fe.9032"
+  ]
+ },
+ {
+  "key": "10.29244/agrokreatif.12.3.469-483",
+  "title": "Pengumpulan Data Komoditas Pertanian Berbasis WebGIS melalui Pendampingan Kelompok Tani di Desa Cipeuteuy, Sukabumi",
+  "doi": "10.29244/agrokreatif.12.3.469-483",
+  "date": "2026-11-25",
+  "authors": [
+   "Setyardi Pratika Mulya",
+   "Baba Barus",
+   "Wahyu Iskandar"
+  ],
+  "venue": "Agrokreatif Jurnal Ilmiah Pengabdian kepada Masyarakat",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.29244/agrokreatif.12.3.469-483"
+  ],
+  "pdf": [
+   "https://journal.ipb.ac.id/j-agrokreatif/article/download/70147/34748"
+  ]
+ },
+ {
+  "key": "10.1016/j.compag.2026.112643",
+  "title": "Fruit3DGS: Fruit-agnostic counting and localization leveraging semantic-guided 3D Gaussian Splatting and contrastive learning",
+  "doi": "10.1016/j.compag.2026.112643",
+  "date": "2026-11-21",
+  "authors": [
+   "Septimius Mara",
+   "Angelo Moroncelli",
+   "Marco Maccarini"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Foundation models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compag.2026.112643"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.5281/zenodo.24426713",
+  "title": "Plataforma Robótica Móvil de Bajo Costo y Alta Disponibilidad Basada en Código Abierto para Aplicaciones de Agricultura de Precisión en Entornos STEM e Industria 4.0",
+  "doi": "10.5281/zenodo.24426713",
+  "date": "2026-11-21",
+  "authors": [
+   "Clodoaldo Elizalde-Nava",
+   "Vicente García- Macías",
+   "Pamela Dennis Hernández-González"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24426713",
+   "https://doi.org/10.5281/zenodo.24426713"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/land15122275",
+  "title": "Remote Sensing for Paludiculture Monitoring: Evidence from Peatlands, Gaps, and Opportunities",
+  "doi": "10.3390/land15122275",
+  "date": "2026-11-25",
+  "authors": [
+   "Anahita Shariat",
+   "Roozbeh Naeijnouri",
+   "Fraser Baker"
+  ],
+  "venue": "Land",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/land15122275",
+   "https://doi.org/10.3390/land15122275"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agriculture16232584",
+  "title": "RAS-YOLO: Multiscale Visual Detection of Chili Pepper Diseases and Pests for Crop Production Monitoring",
+  "doi": "10.3390/agriculture16232584",
+  "date": "2026-11-24",
+  "authors": [
+   "Xiaojian Li",
+   "Jixin Zhou",
+   "M.L. Kuang"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture16232584",
+   "https://doi.org/10.3390/agriculture16232584"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1038/s41598-026-63301-9",
+  "title": "Deep learning-based tomato leaf disease detection for precision agriculture: comparative insights of EfficientNetB0 and MobileNetV2",
+  "doi": "10.1038/s41598-026-63301-9",
+  "date": "2026-11-23",
+  "authors": [
+   "Saurabh Srivastava",
+   "Mangey Ram Nagar",
+   "Ashish Chakraverty"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-63301-9"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-63301-9_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.51583/ijltemas.2026.151100003",
+  "title": "A Priority-Aware Adaptive Edge–Cloud Architecture for Offline-Resilient Crop Disease Diagnosis in Connectivity-Constrained Agricultural Regions",
+  "doi": "10.51583/ijltemas.2026.151100003",
+  "date": "2026-11-24",
+  "authors": [
+   "Malarvizhi M",
+   "Pradeeksha K",
+   "Rizwana M"
+  ],
+  "venue": "International Journal of Latest Technology in Engineering Management & Applied Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.51583/ijltemas.2026.151100003"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.55003/eth.430404",
+  "title": "A Comparative Study of Recent YOLO Models for Rice Leaf Disease Instance Segmentation in Edge Computing",
+  "doi": "10.55003/eth.430404",
+  "date": "2026-11-23",
+  "authors": [
+   "Chinapat Sakunrasrisuay",
+   "Phumin Hongma",
+   "Rawiworn Hongma"
+  ],
+  "venue": "Engineering and Technology Horizons",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning",
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.55003/eth.430404",
+   "https://ph01.tci-thaijo.org/index.php/lej/article/view/267065"
+  ],
+  "pdf": [
+   "https://ph01.tci-thaijo.org/index.php/lej/article/download/267065/176618"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24457122",
+  "title": "Automated Detection of Vegetable Crop Diseases with Bio-Organic Remedy Guidance Using Attention-Enhanced Deep Learning",
+  "doi": "10.5281/zenodo.24457122",
+  "date": "2026-11-23",
+  "authors": [
+   "Pradeep",
+   "Mukesh Kumar Rana"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24457122",
+   "https://doi.org/10.5281/zenodo.24457123"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.compag.2026.112697",
+  "title": "GAOMI-Net: Reliability-calibrated RGB-D instance segmentation with drivable-region structural diagnosis for agricultural unmanned platforms",
+  "doi": "10.1016/j.compag.2026.112697",
+  "date": "2026-11-21",
+  "authors": [
+   "Delin Qu",
+   "Jing Jin",
+   "Yi Liu"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compag.2026.112697"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.18805/ijare.a-6556",
+  "title": "Convolutional Neural Network Architectures for Enhanced Classification of Bacterial Leaf Spot and Early Blight Disease of Tomato using ResNet-101 and VGG16 Models",
+  "doi": "10.18805/ijare.a-6556",
+  "date": "2026-11-21",
+  "authors": [
+   "Vishwajit Balaso Gaikwad",
+   "Kausar Maner",
+   "Kishor Shamrao Sakure"
+  ],
+  "venue": "Indian Journal of Agricultural Research",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.18805/ijare.a-6556"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.20944/preprints202611.2230.v1",
+  "title": "Plant-State-Aware Greenhouse Climate Control: Integrating Computer Vision, Plant Morphology, Physiology, and Artificial Intelligence",
+  "doi": "10.20944/preprints202611.2230.v1",
+  "date": "2026-11-20",
+  "authors": [
+   "Chingiz A. Alimbayev",
+   "Zhadyra N. Alimbayeva",
+   "Beknur Omarbekov"
+  ],
+  "venue": "Preprints.org",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.20944/preprints202611.2230.v1",
+   "https://doi.org/10.20944/preprints202611.2230.v1"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.atech.2026.102758",
+  "title": "An RGB-D semantic segmentation and keypoint detection framework for automated pepper seedling phenotyping",
+  "doi": "10.1016/j.atech.2026.102758",
+  "date": "2026-11-21",
+  "authors": [
+   "Hua Yuan",
+   "Jinhua Yao",
+   "Zheng Xu"
+  ],
+  "venue": "Smart Agricultural Technology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.atech.2026.102758",
+   "https://doi.org/10.1016/j.atech.2026.102758"
+  ],
+  "pdf": [
+   "https://www.sciencedirect.com/science/article/pii/S2772375526009810/pdf",
+   "https://www.sciencedirect.com/science/article/pii/S2772375526009810/pdf"
+  ]
+ },
+ {
+  "key": "10.21608/ijaici.2026.544371.1061",
+  "title": "Detecting Mastitis in Dairy Cows from Thermal Udder Images: CNNs versus a Vision Transformer",
+  "doi": "10.21608/ijaici.2026.544371.1061",
+  "date": "2027-01-01",
+  "authors": [
+   "Alaa Taha El Maria",
+   "Elsayed Metwalli Badr",
+   "Sara Sweidan"
+  ],
+  "venue": "International Journal of Applied Intelligent Computing and Informatics",
+  "domains": [
+   "Agriculture",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21608/ijaici.2026.544371.1061"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.53360/2788-7995-2026-3(23)-30",
+  "title": "MODEL OF A YIELD FORECASTING SYSTEM FOR APPLE ORCHARDS",
+  "doi": "10.53360/2788-7995-2026-3(23)-30",
+  "date": "2026-11-20",
+  "authors": [
+   "Elvira Tlessova",
+   "Bibinur Zhursinbek",
+   "Anatoliy Kremenchutskiy"
+  ],
+  "venue": "Bulletin of Shakarim University Technical Sciences",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.53360/2788-7995-2026-3(23)-30",
+   "https://doi.org/10.53360/2788-7995-2026-3(23)-30"
+  ],
+  "pdf": [
+   "https://tech.vestnik.shakarim.kz/jour/article/download/2922/1116",
+   "https://tech.vestnik.shakarim.kz/jour/article/download/2922/1116"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-81392-2",
+  "title": "DLFL-TLDNet: hybrid AI model integrating deep learning and fuzzy logic for tomato leaf disease classification and severity estimation",
+  "doi": "10.1038/s41598-026-81392-2",
+  "date": "2026-11-22",
+  "authors": [
+   "Md Hasibul Islam",
+   "Fernaz Narin Nur"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-81392-2"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-81392-2_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.3390/agronomy16232365",
+  "title": "EcoMorph-YOLO: A Lightweight Detection Model for Representative Invasive and Naturalized Alien Plants in Multi-Source Images",
+  "doi": "10.3390/agronomy16232365",
+  "date": "2026-11-22",
+  "authors": [
+   "Zhihang Xu",
+   "Zhipeng Li",
+   "Xiaoyu Zhu"
+  ],
+  "venue": "Agronomy",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agronomy16232365",
+   "https://doi.org/10.3390/agronomy16232365"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.64898/2026.11.19.767983",
+  "title": "High-throughput phenotyping reveals natural variation in tomato pollen responses to heat stress",
+  "doi": "10.64898/2026.11.19.767983",
+  "date": "2026-11-23",
+  "authors": [
+   "Cedar Warman",
+   "C.J. Perkins",
+   "Sara McKinley"
+  ],
+  "venue": "bioRxiv (Cold Spring Harbor Laboratory)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.64898/2026.11.19.767983",
+   "https://doi.org/10.64898/2026.11.19.767983"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.54380/ijrdet1126_37",
+  "title": "Sugarcane Disease Detection Using Deep Learning Techniques",
+  "doi": "10.54380/ijrdet1126_37",
+  "date": "2026-11-25",
+  "authors": [
+   "Kumar K"
+  ],
+  "venue": "International Journal of Recent Development in Engineering and Technology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.54380/ijrdet1126_37"
+  ],
+  "pdf": [
+   "https://doi.org/10.54380/ijrdet1126_37"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11462499/v1",
+  "title": "An Edge AI Framework for Early Groundnut Leaf Spot Diagnosis Using Lightweight Vision Transformers",
+  "doi": "10.21203/rs.3.rs-11462499/v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Parthasarathy Seethapathy",
+   "Megalingam Rajesh Kannan",
+   "Manivasagam V.S."
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11462499/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11462499/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.5120/ijca02159d4e922e",
+  "title": "An Intelligent Embedded System for Automatic Cotton Leaf Disease Identification Using Raspberry Pi",
+  "doi": "10.5120/ijca02159d4e922e",
+  "date": "2026-11-24",
+  "authors": [
+   "Deepak Ramkrishna Khadse",
+   "Pankaj Hiraman Zope",
+   "Dhanesh Subhash Patil"
+  ],
+  "venue": "International Journal of Computer Applications",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning",
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5120/ijca02159d4e922e"
+  ],
+  "pdf": [
+   "https://doi.org/10.5120/ijca02159d4e922e"
+  ]
+ },
+ {
+  "key": "10.23969/jp.v11i04.75289",
+  "title": "ANALISIS PERUBAHAN PENGGUNAAN LAHAN PADI SAWAH MENJADI LAHAN JAGUNG DI NAGARI ANDALEH, KECAMATAN LUAK",
+  "doi": "10.23969/jp.v11i04.75289",
+  "date": "2026-11-20",
+  "authors": [
+   "Lira Hurul Ain Nurjannah",
+   "Iswandi Umar"
+  ],
+  "venue": "Pendas Jurnal Ilmiah Pendidikan Dasar",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.23969/jp.v11i04.75289",
+   "https://doi.org/10.23969/jp.v11i04.75289"
+  ],
+  "pdf": [
+   "https://journal.unpas.ac.id/index.php/pendas/article/download/75289/43732",
+   "https://journal.unpas.ac.id/index.php/pendas/article/download/75289/43732"
+  ]
+ },
+ {
+  "key": "10.15517/eyatrf23",
+  "title": "Aprendizaje profundo para la detección de malezas en sistemas agrícolas y forestales mesoamericanos",
+  "doi": "10.15517/eyatrf23",
+  "date": "2026-11-25",
+  "authors": [
+   "Mario Guevara-Bonilla",
+   "Ramón G. León",
+   "Robin Gómez Gómez"
+  ],
+  "venue": "Agronomía Mesoamericana",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.15517/eyatrf23",
+   "https://doi.org/10.15517/eyatrf23"
+  ],
+  "pdf": [
+   "https://revistas.ucr.ac.cr/index.php/ragromeso/article/download/10041/25647",
+   "https://revistas.ucr.ac.cr/index.php/ragromeso/article/download/10041/25647"
+  ]
+ },
+ {
+  "key": "10.22214/ijraset.2026.85870",
+  "title": "Krishi Drishti: An Integrated Decision Support System for Crop Health and Farmer Advisory",
+  "doi": "10.22214/ijraset.2026.85870",
+  "date": "2026-11-30",
+  "authors": [
+   "Harsh Awasthi"
+  ],
+  "venue": "International Journal for Research in Applied Science and Engineering Technology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.22214/ijraset.2026.85870"
+  ],
+  "pdf": [
+   "https://doi.org/10.22214/ijraset.2026.85870"
+  ]
+ },
+ {
+  "key": "10.62277/mjrd2026v7i40003",
+  "title": "Agro-Pest and Disease Prediction System: A Gradient Boosting Model for Improving Maize Productivity in the Southern Highlands of Tanzania",
+  "doi": "10.62277/mjrd2026v7i40003",
+  "date": "2026-11-15",
+  "authors": [
+   "Simeo Kisanjara"
+  ],
+  "venue": "MUST Journal of Research and Development.",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.62277/mjrd2026v7i40003"
+  ],
+  "pdf": [
+   "https://mjrd.must.ac.tz/index.php/mjrd/article/download/973/236"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-79367-4",
+  "title": "Comparative analysis of machine learning models for multi-class crop recommendation using soil and climate features",
+  "doi": "10.1038/s41598-026-79367-4",
+  "date": "2026-11-25",
+  "authors": [
+   "Jashvant Kumar",
+   "Bibek Kumar",
+   "Saghar Ganji"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-79367-4",
+   "https://doi.org/10.1038/s41598-026-79367-4"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-79367-4_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-79367-4_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-77664-6",
+  "title": "Genotype screening and machine learning-assisted yield prediction under varied irrigation in sorghum",
+  "doi": "10.1038/s41598-026-77664-6",
+  "date": "2026-11-25",
+  "authors": [
+   "Leyla Nazari",
+   "Afshar Estakhr",
+   "Ebrahim Dehghanian"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-77664-6",
+   "https://doi.org/10.1038/s41598-026-77664-6"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-77664-6_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-77664-6_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.17582/journal.aavs/2026/14.12.2882.2896",
+  "title": "BovisCalfNet: A Smart Farming Approach to Calf Health Using an IoT-Enabled Machine Learning Framework",
+  "doi": "10.17582/journal.aavs/2026/14.12.2882.2896",
+  "date": "2026-11-18",
+  "authors": [
+   "Pallavi Mangrulkar",
+   "Rajiv Iyer"
+  ],
+  "venue": "Advances in Animal and Veterinary Sciences",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.17582/journal.aavs/2026/14.12.2882.2896"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1371/journal.pone.0363352",
+  "title": "Predicting farmers’ crop choice between hybrid and indigenous varieties based on socio-ecological context and perceived crop advantages in Nepal",
+  "doi": "10.1371/journal.pone.0363352",
+  "date": "2026-11-24",
+  "authors": [
+   "Prience Shrestha",
+   "Sujata Shrestha",
+   "Tulasa Chaudhary"
+  ],
+  "venue": "PLoS ONE",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1371/journal.pone.0363352",
+   "https://doi.org/10.1371/journal.pone.0363352"
+  ],
+  "pdf": [
+   "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363352&type=printable",
+   "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363352&type=printable"
+  ]
+ },
+ {
+  "key": "10.1073/pnas.2634314123",
+  "title": "Realizing environmental benefits through the diffusion of smart farming innovations",
+  "doi": "10.1073/pnas.2634314123",
+  "date": "2026-11-09",
+  "authors": [
+   "Madhu Khanna"
+  ],
+  "venue": "Proceedings of the National Academy of Sciences",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1073/pnas.2634314123",
+   "https://doi.org/10.1073/pnas.2634314123"
+  ],
+  "pdf": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13778519/pdf/"
+  ]
+ },
+ {
+  "key": "10.3390/rs18234036",
+  "title": "Remote Sensing and Machine Learning for Multi-Depth Soil Moisture Modeling in Agricultural Alberta",
+  "doi": "10.3390/rs18234036",
+  "date": "2026-11-24",
+  "authors": [
+   "Sharad Aryal",
+   "Hatef Dastour",
+   "Babak Farjad"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs18234036",
+   "https://doi.org/10.3390/rs18234036"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.5281/zenodo.24523915",
+  "title": "Deep Learning-Based Wheat Disease Identification with Organic Remedy Recommendations for Sustainable Agriculture",
+  "doi": "10.5281/zenodo.24523915",
+  "date": "2026-11-25",
+  "authors": [
+   "Ankit Kalariya, Yagnesh Shukla"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24523915",
+   "https://doi.org/10.5281/zenodo.24523916"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs18234061",
+  "title": "Remote Sensing-Derived Vegetation-Cooling Thresholds and Machine-Learning Prediction of Land-Surface Temperature in Irrigated Agricultural Drylands",
+  "doi": "10.3390/rs18234061",
+  "date": "2026-11-25",
+  "authors": [
+   "Muhammad Safdar",
+   "Hafsa Muzammal",
+   "Aamir Raza"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs18234061",
+   "https://doi.org/10.3390/rs18234061"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.48175/ijarsct-41034",
+  "title": "“Agrifutura” - Plant Disease Detection with Fertilizer Recommendation using Deep Learning (CNN)",
+  "doi": "10.48175/ijarsct-41034",
+  "date": "2026-11-24",
+  "authors": [
+   "Mrutynjaya C M, Rajeshri, Umadevi",
+   "Bilwashree H Vishal Todalabagi"
+  ],
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.48175/ijarsct-41034",
+   "https://doi.org/10.48175/ijarsct-41034"
+  ],
+  "pdf": [
+   "https://doi.org/10.48175/ijarsct-41034",
+   "https://doi.org/10.48175/ijarsct-41034"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11627738/v1",
+  "title": "Multimodal Machine Learning for Tomato and Chilli Pepper Disease-Risk Assessment Using IoT, Remote Sensing and Geospatial Data: Evidence from Smallholder Farms in Ibadan, Nigeria",
+  "doi": "10.21203/rs.3.rs-11627738/v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Idowu Olugbenga Adewumi",
+   "Adedeji Emmanuel ADEOYE",
+   "Oluwaseyi F. Afe"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11627738/v1",
+   "https://doi.org/10.21203/rs.3.rs-11627738/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11627738/latest.pdf",
+   "https://www.researchsquare.com/article/rs-11627738/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24492348",
+  "title": "KrishiAI: A Rule-Based Organic Farming Recommendation and Farm Support Platform",
+  "doi": "10.5281/zenodo.24492348",
+  "date": "2026-11-24",
+  "authors": [
+   "Thogiti Rishindra",
+   "Valaboju Ruthvik",
+   "Paranandi Sarayu"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24492348",
+   "https://doi.org/10.5281/zenodo.24492348"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1007/s00521-026-12490-5",
+  "title": "Spatiotemporal rice yield forecasting using deep learning and tree-based ensembles",
+  "doi": "10.1007/s00521-026-12490-5",
+  "date": "2026-11-24",
+  "authors": [
+   "R. L. Manogna",
+   "Shan Balasubramaniam",
+   "Ritavya Rawat"
+  ],
+  "venue": "Neural Computing and Applications",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1007/s00521-026-12490-5"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1007/s10653-026-03608-8",
+  "title": "A multi-technique framework integrating machine learning for source apportionment and health risk assessment of heavy metals pollution in karst agricultural soils",
+  "doi": "10.1007/s10653-026-03608-8",
+  "date": "2026-11-23",
+  "authors": [
+   "Saiou Fu",
+   "Ping Wang",
+   "狄军贞"
+  ],
+  "venue": "Environmental Geochemistry and Health",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1007/s10653-026-03608-8",
+   "https://pubmed.ncbi.nlm.nih.gov/43069385"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1007/s10343-026-01485-w",
+  "title": "Lightweight Deep Learning for Maize Disease Classification in Complex Field Environments",
+  "doi": "10.1007/s10343-026-01485-w",
+  "date": "2026-11-24",
+  "authors": [
+   "Weirong Chen",
+   "Junde Chen",
+   "Fang Yang"
+  ],
+  "venue": "Journal of Plant Diseases and Protection",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1007/s10343-026-01485-w"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.mcat.2026.116497",
+  "title": "Machine learning yield prediction across diverse organic reaction classes: An integrated feature engineering framework",
+  "doi": "10.1016/j.mcat.2026.116497",
+  "date": "2026-11-25",
+  "authors": [
+   "Ni Chen",
+   "Chenshu Hu",
+   "Xiaolin Guo"
+  ],
+  "venue": "Molecular Catalysis",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.mcat.2026.116497"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.18488/76.v14i1.5379",
+  "title": "Attention enhanced lightweight deep transfer learning framework for early paddy leaf disease classification using CBAM-MobileNetV2 in smart farming",
+  "doi": "10.18488/76.v14i1.5379",
+  "date": "2026-11-23",
+  "authors": [
+   "Karipe Mahesh",
+   "VVSSS Balaram"
+  ],
+  "venue": "Review of Computer Engineering Research",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.18488/76.v14i1.5379",
+   "https://doi.org/10.18488/76.v14i1.5379"
+  ],
+  "pdf": [
+   "https://archive.conscientiabeam.com/index.php/76/article/download/5379/9651",
+   "https://archive.conscientiabeam.com/index.php/76/article/download/5379/9651"
+  ]
+ },
+ {
+  "key": "10.21608/ejdr.2026.536920.1250",
+  "title": "MODELING THE EFFECT OF BIOCHAR APPLICATIONS ON SOME SOIL PROPERTIES USING ARTIFICIAL NEURAL NETWORKS",
+  "doi": "10.21608/ejdr.2026.536920.1250",
+  "date": "2026-12-01",
+  "authors": [
+   "Diia S.M. Boulos"
+  ],
+  "venue": "Egyptian Journal of Desert Research",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21608/ejdr.2026.536920.1250",
+   "https://doi.org/10.21608/ejdr.2026.536920.1250"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.55041/ijcope.v2i11.135",
+  "title": "Edge AI Based Smart Agriculture System",
+  "doi": "10.55041/ijcope.v2i11.135",
+  "date": "2026-11-23",
+  "authors": [
+   "Bhoomika R",
+   "Sandyashri S",
+   "Yamini M S"
+  ],
+  "venue": "International Journal of Creative and Open Research in Engineering and Management",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.55041/ijcope.v2i11.135",
+   "https://doi.org/10.55041/ijcope.v2i11.135"
+  ],
+  "pdf": [
+   "https://ijcope.org/wp-content/uploads/2026/11/Edge-AI-Based-Smart-Agriculture-System.pdf",
+   "https://ijcope.org/wp-content/uploads/2026/11/Edge-AI-Based-Smart-Agriculture-System.pdf"
+  ]
+ },
+ {
+  "key": "10.1016/j.rineng.2026.114351",
+  "title": "AI-enabled precision irrigation for climate resilient agriculture: Integrating smart sensing, IoT, automation and water energy optimization",
+  "doi": "10.1016/j.rineng.2026.114351",
+  "date": "2026-11-22",
+  "authors": [
+   "Vijayapoopathi Singaravel"
+  ],
+  "venue": "Results in Engineering",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.rineng.2026.114351",
+   "https://doi.org/10.1016/j.rineng.2026.114351"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.51886/1999-740x_2026_4_60",
+  "title": "Optimization of cotton nutrition on saline soils of the Turkestan region using machine learning methods",
+  "doi": "10.51886/1999-740x_2026_4_60",
+  "date": "2026-11-18",
+  "authors": [
+   "B.M. Amirov",
+   "A.T. Seitmenbetova",
+   "Galymzhan A. Saparov"
+  ],
+  "venue": "Pochvovedenie i agrokhimiya",
+  "domains": [
+   "Agriculture",
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.51886/1999-740x_2026_4_60"
+  ],
+  "pdf": [
+   "https://journal.soil.kz/jour/article/download/1154/812"
+  ]
+ },
+ {
+  "key": "10.1016/j.sciaf.2026.e03775",
+  "title": "From CRISPR to crop design: Next-generation precision breeding",
+  "doi": "10.1016/j.sciaf.2026.e03775",
+  "date": "2026-11-22",
+  "authors": [
+   "Himanshu Saini"
+  ],
+  "venue": "Scientific African",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.sciaf.2026.e03775",
+   "https://doi.org/10.1016/j.sciaf.2026.e03775"
+  ],
+  "pdf": [
+   "https://www.sciencedirect.com/science/article/pii/S2468227626006009/pdf",
+   "https://www.sciencedirect.com/science/article/pii/S2468227626006009/pdf"
+  ]
+ },
+ {
+  "key": "10.3390/insects17121223",
+  "title": "A TinyML-Based Wireless Sensor Network for Monitoring Halyomorpha halys Phenology and Supporting Precision Pest Management",
+  "doi": "10.3390/insects17121223",
+  "date": "2026-11-23",
+  "authors": [
+   "Köksal Gündoğdu",
+   "Ali Çalhan",
+   "Murtaza Cicioğlu"
+  ],
+  "venue": "Insects",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning",
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/insects17121223"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3389/fgene.2026.1955055",
+  "title": "Integrating genomic data and machine learning to improve winter wheat variety performance predictions in Ontario",
+  "doi": "10.3389/fgene.2026.1955055",
+  "date": "2026-11-25",
+  "authors": [
+   "Patrick G. McMillan",
+   "Zeny Feng",
+   "LEWIS N. LUKENS"
+  ],
+  "venue": "Frontiers in Genetics",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/fgene.2026.1955055",
+   "https://doi.org/10.3389/fgene.2026.1955055"
+  ],
+  "pdf": [
+   "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1955055/pdf",
+   "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.1955055/pdf"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-75089-9",
+  "title": "Predicting soil salinity using legacy soil data and sentinel-2 imagery: a machine learning approach",
+  "doi": "10.1038/s41598-026-75089-9",
+  "date": "2026-11-23",
+  "authors": [
+   "Nursaç Serda Kaya Demirkaya",
+   "Orhan Dengız",
+   "Endalamaw Dessie Alebachew"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-75089-9",
+   "https://doi.org/10.1038/s41598-026-75089-9"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-75089-9.pdf",
+   "https://www.nature.com/articles/s41598-026-75089-9.pdf"
+  ]
+ },
+ {
+  "key": "10.1016/j.isci.2026.118297",
+  "title": "Plant phenylpropanoids at the interface of evolution, ecology and agriculture",
+  "doi": "10.1016/j.isci.2026.118297",
+  "date": "2026-11-24",
+  "authors": [
+   "Julia von Steimker",
+   "Annabella Klemmer",
+   "Takayuki Tohge"
+  ],
+  "venue": "iScience",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.isci.2026.118297",
+   "https://doi.org/10.1016/j.isci.2026.118297"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.sna.2026.118838",
+  "title": "Artificial intelligence in agricultural MOS gas sensing with emphasis on analytical validation and transferability",
+  "doi": "10.1016/j.sna.2026.118838",
+  "date": "2026-11-23",
+  "authors": [
+   "Ahmad Ali",
+   "Vinie Lee Silva-Alvarado",
+   "Carlos Huertas-Blanco"
+  ],
+  "venue": "Sensors and Actuators A Physical",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.sna.2026.118838",
+   "https://doi.org/10.1016/j.sna.2026.118838"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.58477/cj.v5i1.569",
+  "title": "Improving Rice Production Prediction Using XGBoost with Feature Engineering of Weather and Land Characteristics",
+  "doi": "10.58477/cj.v5i1.569",
+  "date": "2027-02-01",
+  "authors": [
+   "Syafril Chairiansyah",
+   "Sartika Lina Mulani Sitio"
+  ],
+  "venue": "Computer Journal",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.58477/cj.v5i1.569",
+   "https://doi.org/10.58477/cj.v5i1.569"
+  ],
+  "pdf": [
+   "https://journal.ypmma.org/cj/article/download/569/407",
+   "https://journal.ypmma.org/cj/article/download/569/407"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-81126-4",
+  "title": "An explainable machine learning framework for soil susceptibility mapping using SHapley additive exPlanation",
+  "doi": "10.1038/s41598-026-81126-4",
+  "date": "2026-11-23",
+  "authors": [
+   "Atiyeh Amindin",
+   "Hamid Reza Pourghasemi",
+   "Soraya Bandak"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-81126-4",
+   "https://doi.org/10.1038/s41598-026-81126-4"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-81126-4_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-81126-4_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-79467-1",
+  "title": "Explainable machine learning for genomic prediction, subgroup classification, and optimal parent cross ranking in rice breeding using 1k-RiCA SNP data",
+  "doi": "10.1038/s41598-026-79467-1",
+  "date": "2026-11-22",
+  "authors": [
+   "Gurjant Singh"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-79467-1",
+   "https://doi.org/10.1038/s41598-026-79467-1"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-79467-1_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-79467-1_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.15377/2409-5818.2026.13.3",
+  "title": "Integration of IoT Sensors and AI–ML for Intelligent Real-Time Farm Management",
+  "doi": "10.15377/2409-5818.2026.13.3",
+  "date": "2026-11-23",
+  "authors": [
+   "Krishna Mondal"
+  ],
+  "venue": "Global Journal of Energy Technology Research Updates",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.15377/2409-5818.2026.13.3"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agriculture16222566",
+  "title": "Additive Machine Learning Models for Interpretable Early Detection of Wheat Rust Diseases Using Hyperspectral Data",
+  "doi": "10.3390/agriculture16222566",
+  "date": "2026-11-20",
+  "authors": [
+   "Alexander A. Fedotov",
+   "Danila Eremenko",
+   "Д В Кузнецова"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture16222566",
+   "https://doi.org/10.3390/agriculture16222566"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/rs18234054",
+  "title": "A Novel Soil Moisture Retrieval Framework Using Target-Domain Transfer Learning Guided by Source-Domain Stacking Knowledge for Arid Oasis Croplands",
+  "doi": "10.3390/rs18234054",
+  "date": "2026-11-25",
+  "authors": [
+   "Jiankui Yu",
+   "Shuqi Jiang",
+   "Guilin Tian"
+  ],
+  "venue": "Remote Sensing",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/rs18234054",
+   "https://doi.org/10.3390/rs18234054"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1021/acs.est.6c10708",
+  "title": "Cross-Domain Tracing of Rice Stem Stress under Soil Cadmium Pollution",
+  "doi": "10.1021/acs.est.6c10708",
+  "date": "2026-11-18",
+  "authors": [
+   "Yang Yuping",
+   "Nan Wang",
+   "Qinglin Li"
+  ],
+  "venue": "Environmental Science & Technology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1021/acs.est.6c10708"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agronomy16212242",
+  "title": "Predicting Soil Temperature and Quantifying Thermal Effects of Straw Mulching via a Data-Physics Dual-Driven Neural Network (Hy-PINN)",
+  "doi": "10.3390/agronomy16212242",
+  "date": "2026-11-08",
+  "authors": [
+   "Fangyuan Zhang",
+   "Dinghai Xia",
+   "Chen Bo"
+  ],
+  "venue": "Agronomy",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agronomy16212242",
+   "https://doi.org/10.3390/agronomy16212242"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.foodchem.2026.152322",
+  "title": "Hyperspectral imaging coupled with machine learning for non-destructive prediction and visualization of textural properties in cooked rice",
+  "doi": "10.1016/j.foodchem.2026.152322",
+  "date": "2026-11-22",
+  "authors": [
+   "Tongliang Yang",
+   "Ningyu Zhang",
+   "Zheng Wang"
+  ],
+  "venue": "Food Chemistry",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.foodchem.2026.152322",
+   "https://pubmed.ncbi.nlm.nih.gov/43078050"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.compag.2026.112655",
+  "title": "Farm-scale calibrations of low-cost spectrometer data for in situ predictions of soil moisture and soil organic carbon",
+  "doi": "10.1016/j.compag.2026.112655",
+  "date": "2026-11-16",
+  "authors": [
+   "Michael Horf",
+   "Sebastian Vogel"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.compag.2026.112655",
+   "https://doi.org/10.1016/j.compag.2026.112655"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1007/s44279-026-00817-8",
+  "title": "Geospatial analysis of four decades of urban encroachment on agricultural land in Harare Province, Zimbabwe",
+  "doi": "10.1007/s44279-026-00817-8",
+  "date": "2026-11-25",
+  "authors": [
+   "Modester Kalemba",
+   "Mark Zvidzai",
+   "Honour Chinoitezvi"
+  ],
+  "venue": "Discover Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1007/s44279-026-00817-8",
+   "https://doi.org/10.1007/s44279-026-00817-8"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.35870/jtik.v11i1.7567",
+  "title": "Prediksi Hasil Tanaman Padi Menggunakan Random Forest dengan Seleksi Fitur Berbasis Feature Importance dan Optimasi Hyperparameter GridSearchCV",
+  "doi": "10.35870/jtik.v11i1.7567",
+  "date": "2027-01-01",
+  "authors": [
+   "Steven Andrian Pranata Wicaksono",
+   "Mutaqin Akbar"
+  ],
+  "venue": "Jurnal JTIK (Jurnal Teknologi Informasi dan Komunikasi)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.35870/jtik.v11i1.7567",
+   "https://doi.org/10.35870/jtik.v11i1.7567"
+  ],
+  "pdf": [
+   "https://journal.lembagakita.com/jtik/article/download/7567/4962",
+   "https://journal.lembagakita.com/jtik/article/download/7567/4962"
+  ]
+ },
+ {
+  "key": "10.3390/agriculture16222554",
+  "title": "PointBALNet: A Deep Learning Framework for Soybean 3D Point Cloud Branching Point Segmentation Combining Label-Balanced Sampling and Asymmetric Loss",
+  "doi": "10.3390/agriculture16222554",
+  "date": "2026-11-19",
+  "authors": [
+   "Haochen Li",
+   "Changmeng Peng",
+   "Xuliang Duan"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture16222554",
+   "https://doi.org/10.3390/agriculture16222554"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.jcs.2026.104584",
+  "title": "Rapid prediction of wheat flour mill stream quality using low-cost RGB imaging, bran speck detection and machine learning",
+  "doi": "10.1016/j.jcs.2026.104584",
+  "date": "2026-11-11",
+  "authors": [
+   "Mustafa Şamıl Argun",
+   "Havva GÜNDOĞDU",
+   "F. J. Turk"
+  ],
+  "venue": "Journal of Cereal Science",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.jcs.2026.104584"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.59256/ijsreat.20260606030",
+  "title": "KrishiSayog: An AI-Powered Smart Agriculture Platform for IOT-Based Monitoring and Intelligent Farmer Advisory",
+  "doi": "10.59256/ijsreat.20260606030",
+  "date": "2026-11-23",
+  "authors": [
+   "Pokhriyal Rahul",
+   "Praveen V",
+   "Bharadwaj Dhruva R"
+  ],
+  "venue": "International Journal Of Scientific Research In Engineering & Technology",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.59256/ijsreat.20260606030",
+   "https://doi.org/10.59256/ijsreat.20260606030"
+  ],
+  "pdf": [
+   "https://www.ijsreat.com/archiver/archives/krishisayog_an_ai_powered_smart_agriculture_platform_for_iot_based_monitoring_and_intelligent_farmer_advisory.pdf",
+   "https://www.ijsreat.com/archiver/archives/krishisayog_an_ai_powered_smart_agriculture_platform_for_iot_based_monitoring_and_intelligent_farmer_advisory.pdf"
+  ]
+ },
+ {
+  "key": "10.38124/ijisrt/26nov1059",
+  "title": "Autonomous Agricultural Rover",
+  "doi": "10.38124/ijisrt/26nov1059",
+  "date": "2026-11-25",
+  "authors": [
+   "Anvesh .",
+   "Bheemashankar .",
+   "Bheemesha ."
+  ],
+  "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.38124/ijisrt/26nov1059",
+   "https://doi.org/10.38124/ijisrt/26nov1059"
+  ],
+  "pdf": [
+   "https://www.ijisrt.com/assets/upload/files/IJISRT26NOV1059.pdf",
+   "https://www.ijisrt.com/assets/upload/files/IJISRT26NOV1059.pdf"
+  ]
+ },
+ {
+  "key": "10.48550/arxiv.2611.31688",
+  "title": "Harvesting Apple's Orchard: A Security Analysis of On-Device CoreML Models Across the Apple Ecosystem",
+  "doi": "10.48550/arxiv.2611.31688",
+  "date": "2026-11-23",
+  "authors": [
+   "Justice Owusu Agyemang",
+   "Winifred Harriet Asante",
+   "Kwame Opuni-Boachie Obour Agyekum"
+  ],
+  "venue": "arXiv",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.48550/arxiv.2611.31688",
+   "https://doi.org/10.48550/arxiv.2611.31688"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/s26237451",
+  "title": "Selective Preprocessing Policy for Agricultural Edge AI Under Image Degradation",
+  "doi": "10.3390/s26237451",
+  "date": "2026-11-25",
+  "authors": [
+   "Jae Kwang Lee",
+   "Young-Ho Sohn"
+  ],
+  "venue": "Sensors",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/s26237451",
+   "https://doi.org/10.3390/s26237451"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/math14234320",
+  "title": "MSW-YOLOv11n: A Lightweight Model with Spatial–Channel Attention for Cherry Tomato Maturity Detection",
+  "doi": "10.3390/math14234320",
+  "date": "2026-11-24",
+  "authors": [
+   "Yuhui Shan",
+   "Shiping Zhu",
+   "Yafeng Chen"
+  ],
+  "venue": "Mathematics",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/math14234320",
+   "https://doi.org/10.3390/math14234320"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1177/15248399261505519",
+  "title": "The Linguistic Landscape of Migrant and Seasonal Latine Farmworkers in North Carolina, 2023: Implications for Health Promotion",
+  "doi": "10.1177/15248399261505519",
+  "date": "2026-11-25",
+  "authors": [
+   "Efosa V. E. Baker-Iyore",
+   "Catherine E. LePrevost",
+   "Liliana Paredes"
+  ],
+  "venue": "Health Promotion Practice",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Speech and voice assistants"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1177/15248399261505519",
+   "https://doi.org/10.1177/15248399261505519"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1093/ijfood/vvag241",
+  "title": "Can Large Language Models Detect Health-Halo Marketing on Packaged Foods? A Regulatory and Nutrient-Profile Benchmark Study",
+  "doi": "10.1093/ijfood/vvag241",
+  "date": "2026-11-24",
+  "authors": [
+   "Hatice Merve Bayram",
+   "Sedat Arslan",
+   "Arda OZTURKCAN"
+  ],
+  "venue": "International Journal of Food Science & Technology",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1093/ijfood/vvag241",
+   "https://doi.org/10.1093/ijfood/vvag241"
+  ],
+  "pdf": [
+   "https://academic.oup.com/ijfst/advance-article-pdf/doi/10.1093/ijfood/vvag241/73992879/vvag241.pdf",
+   "https://academic.oup.com/ijfst/advance-article-pdf/doi/10.1093/ijfood/vvag241/73992879/vvag241.pdf"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24465083",
+  "title": "Grounded but Not Yet Correct: A Pre-registered, Source-Verified Evaluation of Small Language Models for Meal Planning",
+  "doi": "10.5281/zenodo.24465083",
+  "date": "2026-11-23",
+  "authors": [
+   "Ayush Sharma"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24465083",
+   "https://doi.org/10.5281/zenodo.24465083"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.5281/zenodo.24528885",
+  "title": "AI-Assisted Ingredient Inventory Forecasting using Weighted Moving Average and Output Validation for a Micro Food Enterprise in the Philippines",
+  "doi": "10.5281/zenodo.24528885",
+  "date": "2026-11-25",
+  "authors": [
+   "Chinee Austria",
+   "John Argel Bagiwan",
+   "Johlan Demeterial"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24528885",
+   "https://doi.org/10.5281/zenodo.24528885"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.7759/cureus.120171",
+  "title": "Performance Evaluation of an Artificial Intelligence-Assisted Mobile Application for Dietary Oxalate Assessment in Kidney Stone Prevention",
+  "doi": "10.7759/cureus.120171",
+  "date": "2026-11-24",
+  "authors": [
+   "Robert Chan",
+   "Olumide A. Ojo",
+   "Ferdinand Anokwuru"
+  ],
+  "venue": "Cureus",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.7759/cureus.120171",
+   "https://doi.org/10.7759/cureus.120171"
+  ],
+  "pdf": [
+   "https://www.cureus.com/articles/542437-performance-evaluation-of-an-artificial-intelligence-assisted-mobile-application-for-dietary-oxalate-assessment-in-kidney-stone-prevention.pdf",
+   "https://www.cureus.com/articles/542437-performance-evaluation-of-an-artificial-intelligence-assisted-mobile-application-for-dietary-oxalate-assessment-in-kidney-stone-prevention.pdf"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24523817",
+  "title": "Algorithmic Detection of Combinatorial Food Additive Synergies and Front-of-Pack Deceptive Marketing in Ultra-Processed Foods via Multimodal Knowledge Graphs",
+  "doi": "10.5281/zenodo.24523817",
+  "date": "2026-11-25",
+  "authors": [
+   ": Kirtan : Patel"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24523817",
+   "https://doi.org/10.5281/zenodo.24523818"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.56201/rjfsqc.v10.no6.2024.pg81.97",
+  "title": "Potential Uses of Selected Indigenous Spices as Flavorants in Food Cream Formulations",
+  "doi": "10.56201/rjfsqc.v10.no6.2024.pg81.97",
+  "date": "2026-11-24",
+  "authors": [
+   "Gogomary.I Oyet"
+  ],
+  "venue": "RESEARCH JOURNAL OF FOOD SCIENCE AND QUALITY CONTROL",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Distillation"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.56201/rjfsqc.v10.no6.2024.pg81.97"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.ijhm.2026.104982",
+  "title": "Consumer perceived value formation in drone food delivery services: The moderating role of user experience",
+  "doi": "10.1016/j.ijhm.2026.104982",
+  "date": "2026-11-23",
+  "authors": [
+   "Lei Jin",
+   "吳岳峰"
+  ],
+  "venue": "International Journal of Hospitality Management",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Robotics",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.ijhm.2026.104982"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.48550/arxiv.2611.28319",
+  "title": "Learning a Food World Model That Predicts the Next State from Production Data",
+  "doi": "10.48550/arxiv.2611.28319",
+  "date": "2026-11-20",
+  "authors": [
+   "Inkyu Sa",
+   "Gaurav Kuppa",
+   "Steve Van Der Hoeven"
+  ],
+  "venue": "arXiv",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Robotics",
+   "World models"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://arxiv.org/abs/2611.28319"
+  ],
+  "pdf": [
+   "https://arxiv.org/pdf/2611.28319"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-79424-y",
+  "title": "Volumetric-aware AI framework for food classification and size-conditioned nutritional quality estimation using multi-task vision transformers",
+  "doi": "10.1038/s41598-026-79424-y",
+  "date": "2026-11-24",
+  "authors": [
+   "Ayan Sar",
+   "Sumit Aich",
+   "Pranav Singh Puri"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-79424-y"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-79424-y_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.48175/ijarsct-41056",
+  "title": "AI Powered Nutrition Deficiency Screening and Food Recommendation Framework",
+  "doi": "10.48175/ijarsct-41056",
+  "date": "2026-11-24",
+  "authors": [
+   "Nayana S. Mrs. Bilwashree H.",
+   "Savita Fakkirappa Halli, Supriya, T. B. Pallavi"
+  ],
+  "venue": "International Journal of Advanced Research in Science Communication and Technology",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.48175/ijarsct-41056"
+  ],
+  "pdf": [
+   "https://doi.org/10.48175/ijarsct-41056"
+  ]
+ },
+ {
+  "key": "10.1038/s41598-026-80591-1",
+  "title": "Benchmarking lightweight YOLO detectors for plastic and beverage-carton packaging on an operational sorting line",
+  "doi": "10.1038/s41598-026-80591-1",
+  "date": "2026-11-24",
+  "authors": [
+   "Adnan Miski",
+   "Omer A. Bafail"
+  ],
+  "venue": "Scientific Reports",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-80591-1",
+   "https://doi.org/10.1038/s41598-026-80591-1"
+  ],
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-80591-1_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-80591-1_reference.pdf"
+  ]
+ },
+ {
+  "key": "10.51583/ijltemas.2026.151100013",
+  "title": "Fit AI: AI-Based Personalized Fitness and Nutrition Management System",
+  "doi": "10.51583/ijltemas.2026.151100013",
+  "date": "2026-11-23",
+  "authors": [
+   "Rajpal M Chavhan",
+   "Himanshu Raj Pandey",
+   "Shreetej V Pachkor"
+  ],
+  "venue": "International Journal of Latest Technology in Engineering Management & Applied Science",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.51583/ijltemas.2026.151100013",
+   "https://doi.org/10.51583/ijltemas.2026.151100013"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.pesd.2026.100006",
+  "title": "AI-driven upcycling of food waste into functional foods and high-value ingredients: Advancing the circular bioeconomy and sustainable development goals",
+  "doi": "10.1016/j.pesd.2026.100006",
+  "date": "2026-11-21",
+  "authors": [
+   "Kodimari Aparna",
+   "Prakash Anakha",
+   "Samuel Ayofemi Olalekan Adeyeye"
+  ],
+  "venue": "Process Engineering for Sustainable Development",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.pesd.2026.100006"
+  ],
+  "pdf": [
+   "https://www.sciencedirect.com/science/article/pii/S3118128726000060/pdf"
+  ]
+ },
+ {
+  "key": "10.61132/neptunus.v4i4.1832",
+  "title": "Rancang Bangun Sistem Klasifikasi Minuman Manis Kemasan Berbasis CNN untuk Identifikasi Kandungan Gula dan Lemak Jenuh",
+  "doi": "10.61132/neptunus.v4i4.1832",
+  "date": "2026-11-24",
+  "authors": [
+   "Firza Hakim",
+   "Zuli Agustina Gultom"
+  ],
+  "venue": "Neptunus",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.61132/neptunus.v4i4.1832"
+  ],
+  "pdf": [
+   "https://journal.arteii.or.id/index.php/Neptunus/article/download/1832/1732"
+  ]
+ },
+ {
+  "key": "10.15255/kui.2026.037",
+  "title": "Digitalisation of Food Waste Valorisation: Application of Machine Learning Tools in Optimising the Composition of a Functional Food Product",
+  "doi": "10.15255/kui.2026.037",
+  "date": "2026-11-21",
+  "authors": [
+   "Ana Jurinjak Tušek",
+   "Davor Valinger",
+   "Tamara Jurina"
+  ],
+  "venue": "Kemija u industriji",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.15255/kui.2026.037",
+   "https://doi.org/10.15255/kui.2026.037"
+  ],
+  "pdf": [
+   "http://silverstripe.fkit.hr/kui/assets/Uploads/10-757-775-KUI-13-2026.pdf",
+   "http://silverstripe.fkit.hr/kui/assets/Uploads/10-757-775-KUI-13-2026.pdf"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11839601/v1",
+  "title": "Cloud Kitchens and AI-Driven Site Selection: Using Machine Learning to Predict Optimal Dark Kitchen Locations",
+  "doi": "10.21203/rs.3.rs-11839601/v1",
+  "date": "2026-11-24",
+  "authors": [
+   "Keerthan Dixit A",
+   "Keerthan Dixit A",
+   "Mahi M Rai"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11839601/v1",
+   "https://doi.org/10.21203/rs.3.rs-11839601/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11839601/latest.pdf",
+   "https://www.researchsquare.com/article/rs-11839601/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.3390/nu18223884",
+  "title": "Income Poverty Misses Most Households Reporting Meal-Affordability Deprivation in Türkiye: Targeting Rules and Food Consumption Frequency, 2023–2025",
+  "doi": "10.3390/nu18223884",
+  "date": "2026-11-20",
+  "authors": [
+   "Salim Yılmaz",
+   "Ahmet Murat Günal"
+  ],
+  "venue": "Nutrients",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/nu18223884"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.32520/stmsi.v15i11.7001",
+  "title": "Forecasting Five Indonesian Food Commodity Group Import Values using SARIMA and XGBoost",
+  "doi": "10.32520/stmsi.v15i11.7001",
+  "date": "2026-11-21",
+  "authors": [
+   "Evelin Alim Natadjaja",
+   "Trianggoro Wiradinata"
+  ],
+  "venue": "SISTEMASI",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://sistemasi.ftik.unisi.ac.id/index.php/stmsi/article/view/7001",
+   "https://sistemasi.ftik.unisi.ac.id/index.php/stmsi/article/view/7001"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.47435/jpdk.v11i02.4626",
+  "title": "Implementation of Deep Learning-Based Role Playing in Food Chain Learning to Enhance Critical Thinking",
+  "doi": "10.47435/jpdk.v11i02.4626",
+  "date": "2026-11-19",
+  "authors": [
+   "Rini Susanti",
+   "Emmanuel Kus Eddy Sartono",
+   "Firmansyah"
+  ],
+  "venue": "Jurnal Pendidikan Dasar dan Keguruan",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.47435/jpdk.v11i02.4626",
+   "https://doi.org/10.47435/jpdk.v11i02.4626"
+  ],
+  "pdf": [
+   "https://journal.uiad.ac.id/index.php/JPDK/article/download/4626/2019",
+   "https://journal.uiad.ac.id/index.php/JPDK/article/download/4626/2019"
+  ]
+ },
+ {
+  "key": "10.3390/molecules31234262",
+  "title": "Microbial Metabolism, Taste Formation, and Analytical Technologies in Fermentation Flavor Research",
+  "doi": "10.3390/molecules31234262",
+  "date": "2026-11-23",
+  "authors": [
+   "Bowen Zan",
+   "Qingjing Huang",
+   "Liangju Li"
+  ],
+  "venue": "Molecules",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/molecules31234262",
+   "https://doi.org/10.3390/molecules31234262"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "title:1374grmbrewnacthemagnificentclassifyingbeerintostylesbyanalyzingsensoryattribute",
+  "title": "1374-GRM Brewnac the Magnificent: Classifying beer into styles by analyzing sensory attributes",
+  "doi": "",
+  "date": "2026-11-20",
+  "authors": [
+   "Scott Hutchison"
+  ],
+  "venue": "DigitalCommons - Kennesaw State University (Kennesaw State University)",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://digitalcommons.kennesaw.edu/cday/Fall_2026/Masters_Research/3",
+   "https://digitalcommons.kennesaw.edu/cday/Fall_2026/Masters_Research/3"
+  ],
+  "pdf": [
+   "https://digitalcommons.kennesaw.edu/context/cday/article/1792/viewcontent/1374_GRM_poster_1374_grm.pdf",
+   "https://digitalcommons.kennesaw.edu/context/cday/article/1792/viewcontent/1374_GRM_poster_1374_grm.pdf"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-8649010/v1",
+  "title": "Transformer based Multi-task Fusion Network for Food SpoilageDetection and Shelf life Forecasting",
+  "doi": "10.21203/rs.3.rs-8649010/v1",
+  "date": "2026-11-24",
+  "authors": [
+   "Mounika Kanulla",
+   "Rajasree Dadigi",
+   "Sailaja Thota"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-8649010/v1",
+   "https://doi.org/10.21203/rs.3.rs-8649010/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-8649010/latest.pdf",
+   "https://www.researchsquare.com/article/rs-8649010/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.3389/fnut.2026.1976560",
+  "title": "Big data, nutrition, and mental health: implications for artificial intelligence based interventions",
+  "doi": "10.3389/fnut.2026.1976560",
+  "date": "2026-11-24",
+  "authors": [
+   "Kingsley Arua Kalu",
+   "Grace Ataguba",
+   "Oladapo Oyebode"
+  ],
+  "venue": "Frontiers in Nutrition",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3389/fnut.2026.1976560",
+   "https://doi.org/10.3389/fnut.2026.1976560"
+  ],
+  "pdf": [
+   "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1976560/pdf",
+   "https://www.frontiersin.org/journals/nutrition/articles/10.3389/fnut.2026.1976560/pdf"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24447113",
+  "title": "REGIONAL MARKET SEGMENTATION OF AGRI-FOOD SUPPLY CHAINS IN UZBEKISTAN",
+  "doi": "10.5281/zenodo.24447113",
+  "date": "2026-11-22",
+  "authors": [
+   "Bekjanov Dilmurad"
+  ],
+  "venue": "ECONOSCITECH INTEGRATION",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24447113",
+   "https://doi.org/10.5281/zenodo.24447113"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/bios16120688",
+  "title": "Surface-Enhanced Raman Scattering for Rapid Detection of Mycotoxins: Extending from Food Matrices to Medicinal and Food Homologous Traditional Chinese Medicines",
+  "doi": "10.3390/bios16120688",
+  "date": "2026-11-25",
+  "authors": [
+   "Yingying Liu",
+   "Zixuan Sun",
+   "Zimeng Guo"
+  ],
+  "venue": "Biosensors",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/bios16120688",
+   "https://doi.org/10.3390/bios16120688"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1021/acsmeasuresciau.6c00321",
+  "title": "Electrochemical and Optical Nano-Biosensors for the Detection of Food Contaminants: From Single-Analyte to Multiplexed Detection",
+  "doi": "10.1021/acsmeasuresciau.6c00321",
+  "date": "2026-11-25",
+  "authors": [
+   "Anjali Sharma",
+   "Sumit Kumar Yadav",
+   "Reema Rawat"
+  ],
+  "venue": "ACS Measurement Science Au",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1021/acsmeasuresciau.6c00321",
+   "https://doi.org/10.1021/acsmeasuresciau.6c00321"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.37496/rbz5520250253",
+  "title": "Variability and prediction of energy nutritional traits in grains from maize genetic basis and their relationships with meteorological variables",
+  "doi": "10.37496/rbz5520250253",
+  "date": "2026-11-13",
+  "authors": [
+   "Murilo Vieira Loro",
+   "Alberto Cargnelutti Filho"
+  ],
+  "venue": "Revista Brasileira de Zootecnia",
+  "domains": [
+   "Agriculture",
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.37496/rbz5520250253",
+   "https://doi.org/10.37496/rbz5520250253"
+  ],
+  "pdf": [
+   "https://rbz.org.br/wp-content/uploads/articles_xml/1806-9290-rbz-55-e20250253/1806-9290-rbz-55-e20250253.pdf",
+   "https://rbz.org.br/wp-content/uploads/articles_xml/1806-9290-rbz-55-e20250253/1806-9290-rbz-55-e20250253.pdf"
+  ]
+ },
+ {
+  "key": "10.1002/ffj.70184",
+  "title": "Comparative Analysis of Volatile Flavour Components in Five Types of Cumin Based on Electronic Nose, GC‐MS, and GC‐IMS",
+  "doi": "10.1002/ffj.70184",
+  "date": "2026-11-25",
+  "authors": [
+   "Xin Wang",
+   "Jingyang Sun",
+   "Siting Cai"
+  ],
+  "venue": "Flavour and Fragrance Journal",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1002/ffj.70184"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.5281/zenodo.24459846",
+  "title": "Development of smartphone based intelligent food freshness detection system using natural plant pigments and adaptive colour analysis",
+  "doi": "10.5281/zenodo.24459846",
+  "date": "2026-11-23",
+  "authors": [
+   "Fathima Riyas",
+   "Jenopaul"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24459846",
+   "https://doi.org/10.5281/zenodo.24459846"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1088/1873-4030/aec5fa",
+  "title": "Thirty Minute Ahead Risk Modeling of CGM Derived Personalized Glycemic Excursions from Food Log, Contextual, and Wearable Features: A Participant Level Evaluation",
+  "doi": "10.1088/1873-4030/aec5fa",
+  "date": "2026-11-24",
+  "authors": [
+   "Turker Berk Donmez",
+   "Mohammed Mansour"
+  ],
+  "venue": "Medical Engineering & Physics",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1088/1873-4030/aec5fa",
+   "https://doi.org/10.1088/1873-4030/aec5fa"
+  ],
+  "pdf": [
+   "https://iopscience.iop.org/article/10.1088/1873-4030/aec5fa/pdf",
+   "https://iopscience.iop.org/article/10.1088/1873-4030/aec5fa/pdf"
+  ]
+ },
+ {
+  "key": "10.21203/rs.3.rs-11809627/v1",
+  "title": "Whose shift? Demographic variation in willingness to adopt plant-rich diets and its mitigation consequences",
+  "doi": "10.21203/rs.3.rs-11809627/v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Hongyi Cai",
+   "Tom Lees",
+   "Aniko Lakezi"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11809627/v1",
+   "https://doi.org/10.21203/rs.3.rs-11809627/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11809627/latest.pdf",
+   "https://www.researchsquare.com/article/rs-11809627/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.1021/acs.jafc.6c11141",
+  "title": "Harnessing Dietary Bioactive Compounds for Hyperglycemia Management: Enzymatic Target Networks, Discovery Strategies and Directions",
+  "doi": "10.1021/acs.jafc.6c11141",
+  "date": "2026-11-25",
+  "authors": [
+   "Xiaoyu Liu",
+   "Qingrong Huang",
+   "Bin Zhang"
+  ],
+  "venue": "Journal of Agricultural and Food Chemistry",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1021/acs.jafc.6c11141"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.fochx.2026.104815",
+  "title": "Discovery of PDE4 inhibitory constituents from an edible fruit (Citrus medica L. var. sarcodactylis Swingle) using an AI-assisted screening strategy",
+  "doi": "10.1016/j.fochx.2026.104815",
+  "date": "2026-11-22",
+  "authors": [
+   "Siyuan Wang",
+   "Kunkun Yang",
+   "Rongwei Cao"
+  ],
+  "venue": "Food Chemistry X",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1016/j.fochx.2026.104815",
+   "https://doi.org/10.1016/j.fochx.2026.104815"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/technologies14120785",
+  "title": "Beyond Liking: Modern Tabular AI and the Hedonic–Purchase-Intention Gap in Sensory Marketing of Black Coffee",
+  "doi": "10.3390/technologies14120785",
+  "date": "2026-11-23",
+  "authors": [
+   "César Hernando Valencia Niño",
+   "Jatín Martinez Eileen"
+  ],
+  "venue": "Technologies",
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/technologies14120785",
+   "https://doi.org/10.3390/technologies14120785"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.33988/auvfd.1896680",
+  "title": "Evaluation of state-of-the-art large language models in interpreting veterinary emergency biochemistry panels: a multidimensional comparative study with GPT-5.2, Claude Opus 4.5, and Gemini 3 Pro",
+  "doi": "10.33988/auvfd.1896680",
+  "date": "2026-11-24",
+  "authors": [
+   "Dilek Nur Bestil",
+   "Savaş Takan",
+   "Hamdi Uysal"
+  ],
+  "venue": "Ankara Üniversitesi Veteriner Fakültesi Dergisi",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Retrieval-augmented generation and knowledge graphs"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.33988/auvfd.1896680"
+  ],
+  "pdf": [
+   "https://dergipark.org.tr/en/download/article-file/5753223"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24442814",
+  "title": "From Resistance-Aware AI to Veterinary Precision Therapeutics: Integrating Agentic Artificial Intelligence, Multiscale Molecular Modelling, Quantitative Systems Pharmacology, and Digital Twins within a One Health Framework for Next- Generation Antimicrobial Discovery",
+  "doi": "10.5281/zenodo.24442814",
+  "date": "2026-11-10",
+  "authors": [
+   "Navjeet Kaur"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Agents and agentic AI"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24442814",
+   "https://doi.org/10.5281/zenodo.24442814"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.5281/zenodo.24501732",
+  "title": "RESEARCH CONCEPT NOTE / VETCLINICAL - From Scientific Evidence to Executable Veterinary Knowledge",
+  "doi": "10.5281/zenodo.24501732",
+  "date": "2026-11-24",
+  "authors": [
+   "Mostafa Qalavand"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Retrieval-augmented generation and knowledge graphs",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24501732",
+   "https://doi.org/10.5281/zenodo.24501733"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1016/j.compag.2026.112730",
+  "title": "DB-YOLO: structure-sensitive real-time segmentation of underwater aquaculture cage-nets on an edge device",
+  "doi": "10.1016/j.compag.2026.112730",
+  "date": "2026-11-22",
+  "authors": [
+   "Chenhao Yu",
+   "Da Liu",
+   "Zhiqian Tong"
+  ],
+  "venue": "Computers and Electronics in Agriculture",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Quantization and edge deployment"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.7118986",
+   "https://doi.org/10.1016/j.compag.2026.112730"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.9734/ajrcos/2026/v19i11936",
+  "title": "CNN Architectures for Fish Disease Classification in Aquaculture",
+  "doi": "10.9734/ajrcos/2026/v19i11936",
+  "date": "2026-11-21",
+  "authors": [
+   "Jyotirmoy Basumatary",
+   "G. J. V. Siva",
+   "Raj Kumar Harijan"
+  ],
+  "venue": "Asian Journal of Research in Computer Science",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.9734/ajrcos/2026/v19i11936",
+   "https://journalajrcos.com/index.php/AJRCOS/article/view/936"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agriengineering8110505",
+  "title": "Comparative Evaluation of Accelerometer Data Representations for Machine Learning-Based Livestock Behavior Classification",
+  "doi": "10.3390/agriengineering8110505",
+  "date": "2026-11-20",
+  "authors": [
+   "Magno do Nascimento Amorim",
+   "Sílvia Helena Nogueira Turco",
+   "Késia Oliveira da Silva Miranda"
+  ],
+  "venue": "AgriEngineering",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriengineering8110505"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.21203/rs.3.rs-11704779/v1",
+  "title": "Reliability-Guided Fourier Alignment and Grouped Multiscale Attention for Sheep Behavior Detection",
+  "doi": "10.21203/rs.3.rs-11704779/v1",
+  "date": "2026-11-25",
+  "authors": [
+   "Yixiang ZENG",
+   "Hongjie LIU",
+   "HU Jian"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11704779/v1",
+   "https://doi.org/10.21203/rs.3.rs-11704779/v1"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agriculture16232587",
+  "title": "Machine Learning Reveals Metabolic and Behavioural Signatures of Milk Fat-to-Protein Ratio Phenotypes in Clinically Healthy Dairy Cows",
+  "doi": "10.3390/agriculture16232587",
+  "date": "2026-11-24",
+  "authors": [
+   "Karina Džermeikaitė",
+   "Justina Krištolaitytė",
+   "Greta Šertvytytė"
+  ],
+  "venue": "Agriculture",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agriculture16232587",
+   "https://doi.org/10.3390/agriculture16232587"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.1371/journal.pone.0363307",
+  "title": "Expression of Concern: Edge intelligence for poultry welfare: Utilizing tiny machine learning neural network processors for vocalization analysis",
+  "doi": "10.1371/journal.pone.0363307",
+  "date": "2026-11-23",
+  "authors": [
+   "The PLOS One Editors"
+  ],
+  "venue": "PLoS ONE",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1371/journal.pone.0363307",
+   "https://doi.org/10.1371/journal.pone.0363307"
+  ],
+  "pdf": [
+   "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363307&type=printable",
+   "https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0363307&type=printable"
+  ]
+ },
+ {
+  "key": "10.1007/s10669-026-10174-y",
+  "title": "Chronologically validated and explainable machine learning for daily biogas prediction at an industrial poultry-litter anaerobic digestion facility",
+  "doi": "10.1007/s10669-026-10174-y",
+  "date": "2026-11-21",
+  "authors": [
+   "Rakesh Choudhary",
+   "Ajay Kumar",
+   "Shuchi Tiwari"
+  ],
+  "venue": "Environment Systems & Decisions",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.1007/s10669-026-10174-y"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/ani16233737",
+  "title": "Genetic Dissection and Breeding Applications of Huanghuai Goat Germplasm Resources",
+  "doi": "10.3390/ani16233737",
+  "date": "2026-11-24",
+  "authors": [
+   "Haoyuan Han",
+   "Kai Quan",
+   "Jun Li"
+  ],
+  "venue": "Animals",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/ani16233737",
+   "https://doi.org/10.3390/ani16233737"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/ani16223697",
+  "title": "Multi-Pathway Mechanisms of Lambda-Cyhalothrin-Induced Renal Injury in Chickens",
+  "doi": "10.3390/ani16223697",
+  "date": "2026-11-20",
+  "authors": [
+   "Wen Zhang",
+   "张华玉",
+   "Qiushi Li"
+  ],
+  "venue": "Animals",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/ani16223697",
+   "https://doi.org/10.3390/ani16223697"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.21203/rs.3.rs-11131385/v1",
+  "title": "A multi-study analysis reveals ecological succession and functional reorganization across the developing pig gut microbiome",
+  "doi": "10.21203/rs.3.rs-11131385/v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Natanieli Silva Máximo",
+   "Jansller Luiz Genova",
+   "Mateus Ferreira Santana"
+  ],
+  "venue": "Research Square",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11131385/v1",
+   "https://doi.org/10.21203/rs.3.rs-11131385/v1"
+  ],
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11131385/latest.pdf",
+   "https://www.researchsquare.com/article/rs-11131385/latest.pdf"
+  ]
+ },
+ {
+  "key": "10.38124/ijisrt/26nov695",
+  "title": "Predictive Model for Disease Outbreaks in Poultry Production in Nigeria",
+  "doi": "10.38124/ijisrt/26nov695",
+  "date": "2026-11-24",
+  "authors": [
+   "Iroh Peter Chibuzor",
+   "Ifeyinwa Angela Ajah",
+   "Nwogbaga Nweso Emmanuel"
+  ],
+  "venue": "International Journal of Innovative Science and Research Technology (IJISRT)",
+  "domains": [
+   "Agriculture",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.38124/ijisrt/26nov695",
+   "https://doi.org/10.38124/ijisrt/26nov695"
+  ],
+  "pdf": [
+   "https://www.ijisrt.com/assets/upload/files/IJISRT26NOV695.pdf",
+   "https://www.ijisrt.com/assets/upload/files/IJISRT26NOV695.pdf"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24413280",
+  "title": "An Intelligent IoT Framework for Real-time Water Quality Monitoring in Biofloc Aquaculture",
+  "doi": "10.5281/zenodo.24413280",
+  "date": "2026-11-21",
+  "authors": [
+   "Megha K. Chavda",
+   "Chothani Vatsal Savanbhai"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24413280",
+   "https://doi.org/10.5281/zenodo.24413280"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.3390/agronomy16232356",
+  "title": "Morphological Traits of Rice Varieties with Low Methane Emission in Aquaculture Ponds",
+  "doi": "10.3390/agronomy16232356",
+  "date": "2026-11-21",
+  "authors": [
+   "Mengjie Wang",
+   "Tong Yang",
+   "Bao Ting"
+  ],
+  "venue": "Agronomy",
+  "domains": [
+   "Agriculture",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.3390/agronomy16232356",
+   "https://doi.org/10.3390/agronomy16232356"
+  ],
+  "pdf": []
+ },
+ {
+  "key": "10.20944/preprints202611.2340.v1",
+  "title": "Can Androids Sort Electric Sheep? Learning How En-Route Air Traffic Controllers Prioritize Their Tasks",
+  "doi": "10.20944/preprints202611.2340.v1",
+  "date": "2026-11-23",
+  "authors": [
+   "Ivan Tukarić",
+   "Tomislav Radišić",
+   "Marko Domagoj Benković"
+  ],
+  "venue": "Preprints.org",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.20944/preprints202611.2340.v1",
+   "https://doi.org/10.20944/preprints202611.2340.v1"
+  ],
+  "pdf": [
+   "https://www.sesarju.eu/sites/default/files/documents/sid/2025/papers/SIDs_2025_paper_102-final.pdf",
+   "https://www.sesarju.eu/sites/default/files/documents/sid/2025/papers/SIDs_2025_paper_102-final.pdf"
+  ]
+ },
+ {
+  "key": "10.31961/eltikom.v10i2.2125",
+  "title": "Transforming Fisheries AID Policy through Risk Classification and Priority Scoring using Fishery Reporting Application Data",
+  "doi": "10.31961/eltikom.v10i2.2125",
+  "date": "2026-11-23",
+  "authors": [
+   "Dentik Karyaningsih",
+   "Diki Susandi",
+   "Anharudin Anharudin"
+  ],
+  "venue": "Jurnal ELTIKOM",
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.31961/eltikom.v10i2.2125",
+   "https://doi.org/10.31961/eltikom.v10i2.2125"
+  ],
+  "pdf": [
+   "https://eltikom.poliban.ac.id/index.php/eltikom/article/download/2125/181",
+   "https://eltikom.poliban.ac.id/index.php/eltikom/article/download/2125/181"
+  ]
+ },
+ {
+  "key": "10.5281/zenodo.24519884",
+  "title": "Multi-scale, functional genomic surveillance of zoonotic and endemic viruses",
+  "doi": "10.5281/zenodo.24519884",
+  "date": "2026-11-25",
+  "authors": [
+   "Praneeth Gangavarapu",
+   "James Mcfeeters",
+   "Yutian Chen"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Model Context Protocol and tool protocols"
+  ],
+  "checks": 1,
+  "last": "2026-11-26",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24519884",
+   "https://doi.org/10.5281/zenodo.24519884"
+  ],
+  "pdf": []
  }
 ]

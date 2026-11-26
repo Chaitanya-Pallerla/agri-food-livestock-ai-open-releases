@@ -1,11 +1,13 @@
 # Open releases by technology
 
-Last updated 2026-11-21. [Back to overview](../README.md)
+Last updated 2026-11-26. [Back to overview](../README.md)
 
-## Large language models (57)
+## Large language models (59)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health](https://doi.org/10.48550/arxiv.2611.29988) | Chaitanya Kumar Reddy Pallerla | Large language models, Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ |  |  | [GitHub](https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition) | auto |
+| 2026 | [AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management](https://doi.org/10.48550/arxiv.2611.28844) | Chi Gui | Large language models, Machine learning and deep learning | ✅ |  | ✅ | [GitHub](https://github.com/AgriManager-Framework/AgriManager)<br>[agrimanager-framework.github.io](https://agrimanager-framework.github.io/) | auto |
 | 2026 | [Synthetic meets authentic (Part II): Field-imaging-free auto-annotation and multi-orchard field validation for apple detection and segmentation](https://doi.org/10.1016/j.atech.2026.102753) | Ranjan Sapkota | Large language models, Computer vision | ✅ | ✅ |  | [GitHub](https://github.com/SustainableFieldRoboticsLab/Synthetic-meets-authentic-) | auto |
 | 2026 | [A muzzle-based self-enhancing cow recognition method using YOLO and LLM](https://doi.org/10.11591/ijict.v15i4.pp1861-1870) | Rifat Sarker Aoyon | Large language models, Computer vision | ✅ | ✅ |  | [GitHub](https://github.com/JiaUddinPhD/Cow-Muzzle-Dataset) | auto |
 | 2026 | [pxGPT: a schema-constrained multimodal large language model framework for plant phenotyping](https://doi.org/10.1093/bioinformatics/btag781) | Po-Xing Zheng | Large language models, Vision-language models, Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/YaoChengLab/pxgpt)<br>[DOI](https://doi.org/10.5281/zenodo.22931745)<br>[DOI](https://doi.org/10.5281/zenodo.22907554) | auto |
@@ -99,11 +101,13 @@ Last updated 2026-11-21. [Back to overview](../README.md)
 | 2026 | [CowNet-AI: A multi-agent decision support framework for social network–driven welfare insights in dairy cattle](https://doi.org/10.1109/ACCESS.2026.3688544) | Shanteer | Large language models, Agents and agentic AI, Hallucination detection, Model Context Protocol and tool protocols | ✅ |  |  | [GitHub](https://github.com/mooanalytica/COWNET-AI-MultiAgent) | ✔ verified |
 | 2024 | [AiSciVision: A framework for specializing large multimodal models in scientific image classification](https://doi.org/10.48550/arXiv.2410.21480) | Hogan | Agents and agentic AI, Retrieval-augmented generation and knowledge graphs, Computer vision | ✅ |  |  | [GitHub](https://github.com/gomes-lab/AiSciVision) | ✔ verified |
 
-## Retrieval-augmented generation and knowledge graphs (15)
+## Retrieval-augmented generation and knowledge graphs (17)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
 | 2026 | [SMART-AgRAG: Retrieval-Augmented Generation for Precision Agriculture](https://doi.org/10.1109/icoicet68875.2026.11761423) | Rajkumar Sadashiv Jagdale | Retrieval-augmented generation and knowledge graphs | ✅ |  |  | [GitHub](https://github.com/kundanbedmutha/SMART-AgRAG) ★1 | auto |
+| 2026 | [SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health](https://doi.org/10.48550/arxiv.2611.29988) | Chaitanya Kumar Reddy Pallerla | Large language models, Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ |  |  | [GitHub](https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition) | auto |
+| 2026 | [A multilingual vision-language retrieval-augmented assistant for smallholder farmer decision support](https://doi.org/10.1038/s41598-026-80633-8) | Yahya S. Alotibi | Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ | ✅ |  | [dahlian00.github.io](https://dahlian00.github.io/AgroBenchPage/)<br>[GitHub](https://github.com/yalotibi/AgroVLM) | auto |
 | 2026 | [Synergistic integration of large language models and knowledge graphs for intelligent metabolic pathway design in food synthetic biology](https://doi.org/10.1038/s41598-026-70322-x) | Cao | Large language models, Retrieval-augmented generation and knowledge graphs | ✅ | ✅ |  | [DOI](https://doi.org/10.1038/s41598-026-70322-x) | ✔ verified |
 | 2026 | [Sensory-coKGE: A contextualized knowledge graph embedding framework using language models for converting text-based food attributes into numerical representation](https://doi.org/10.1016/j.eswa.2025.130191) | Chang | Retrieval-augmented generation and knowledge graphs | ✅ |  |  | [GitHub](https://github.com/b05611038/sensory-cokge) | ✔ verified |
 | 2026 | [SCODEL: Shared canonical ontology definitions for food entity linking and ontology-grounded recipe knowledge graphs](https://doi.org/10.48550/arXiv.2610.27637) | Ibrahim | Large language models, Retrieval-augmented generation and knowledge graphs | ✅ | ✅ | ✅ | [GitHub](https://github.com/nuhu-ibrahim/ReciLinkD) | ✔ verified |
@@ -200,11 +204,16 @@ No study with an open release yet.
 | 2020 | [An Automated Framework for Plant Detection Based on Deep Simulated Learning from Drone Imagery](https://doi.org/10.3390/rs12213521) | Benyamin Hosseiny | Robotics, Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Benyaminhosseiny/NSDL4EO) ★11 | auto |
 | 2019 | [Transfer learning between crop types for semantic segmentation of crops versus weeds in precision agriculture](https://doi.org/10.1002/rob.21869) | Petra Bosilj | Robotics, Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/pbosilj/veg-seg) | auto |
 
-## Machine learning and deep learning (66)
+## Machine learning and deep learning (71)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Adaptive generalized regressive deep convolutional reinforcement learning for crop yield prediction in smart precision farming](https://doi.org/10.1038/s41598-026-66501-5) | Preethi Preethi | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Raghudevdas/Crop) | auto |
 | 2026 | [Morphology-aware Tomato Leaf Disease Classification Using Differentiable Voronoi Graph Tokenization Framework](https://doi.org/10.22266/ijies2026.1130.64) | Gopalkrishna Mamatha | Computer vision, Machine learning and deep learning |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.22641578) | auto |
+| 2026 | [Interpretable Ensemble Learning for Multiclass Odor Prediction of Food Flavor Compounds: From Molecular Structure to Sensory Evaluation](https://doi.org/10.21203/rs.3.rs-11531512/v1) | Mingxia Zhao | Machine learning and deep learning | ✅ |  |  | [Zenodo](https://zenodo.org/records/22932520) | auto |
+| 2026 | [Hybrid ensemble learning for precision reproductive and decision support in dairy cattle](https://doi.org/10.1038/s41598-026-79443-9) | Parham Khalifehzadeh | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/Parham-4056/diary-estrus-prediction) ★1 | auto |
+| 2026 | [A spatially explicit dataset of agriculture liming across the contiguous United States](https://doi.org/10.5194/essd-18-8801-2026) | Samuel Shou-En Tsao | Machine learning and deep learning |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.15758274) | auto |
+| 2026 | [AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management](https://doi.org/10.48550/arxiv.2611.28844) | Chi Gui | Large language models, Machine learning and deep learning | ✅ |  | ✅ | [GitHub](https://github.com/AgriManager-Framework/AgriManager)<br>[agrimanager-framework.github.io](https://agrimanager-framework.github.io/) | auto |
 | 2026 | [Predicting Mycotoxin Contamination in Irish Oats Using Deep and Transfer Learning](https://doi.org/10.1038/s41538-026-01208-5) | Alan Inglis | Machine learning and deep learning |  | ✅ |  | [Hugging Face](https://huggingface.co/datasets/Kylan12/mycotoxin-chemical-research-sythetic-reasoning)<br>[Hugging Face](https://huggingface.co/datasets/Kylan12/Synthetic-AI-ML-Dataset) | auto |
 | 2026 | [Exploring Machine- and Deep-Learning Algorithms for Hybrid Crop Prediction](https://doi.org/10.3390/agriculture16222546) | Paolo Vitale | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/paolovitale777/Codes-for-Exploring-Machine--and-Deep-Learning-Algorithms-for-Hybrid-Crop-Prediction-) | auto |
 | 2026 | [Cattle posture recognition in complex farm environments with real-time edge deployment.](https://doi.org/10.1371/journal.pone.0357974) | Ju S | Computer vision, Machine learning and deep learning, Quantization and edge deployment |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.21776172) | auto |
@@ -300,10 +309,12 @@ No study with an open release yet.
 
 No study with an open release yet.
 
-## Hallucination detection (13)
+## Hallucination detection (15)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health](https://doi.org/10.48550/arxiv.2611.29988) | Chaitanya Kumar Reddy Pallerla | Large language models, Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ |  |  | [GitHub](https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition) | auto |
+| 2026 | [A multilingual vision-language retrieval-augmented assistant for smallholder farmer decision support](https://doi.org/10.1038/s41598-026-80633-8) | Yahya S. Alotibi | Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ | ✅ |  | [dahlian00.github.io](https://dahlian00.github.io/AgroBenchPage/)<br>[GitHub](https://github.com/yalotibi/AgroVLM) | auto |
 | 2026 | [Structured knowledge extraction from wheat variety approval texts via relation-aware in-context learning and progressive knowledge calibration](https://doi.org/10.3390/info17101041) | Xiong | Large language models, Hallucination detection | ✅ |  |  | [pan.baidu.com](https://pan.baidu.com/s/1_IRYBeCj2fIQWgk665ujkQ?pwd=kg8s) | ✔ verified |
 | 2026 | [NutriMLLM: Multimodal large language models for dietary micronutrient analysis](https://doi.org/10.48550/arXiv.2606.08948) | Yan | Large language models, Vision-language models, Hallucination detection | ✅ | ✅ | ✅ | not linked in paper | ✔ verified |
 | 2026 | [KrishokChat: A provenance-traceable multi-task bengali agricultural benchmark with safety-critical chemical advisory](https://doi.org/10.48550/arXiv.2606.29243) | Reza | Hallucination detection |  | ✅ |  | [Hugging Face](https://huggingface.co/datasets/RaiyanKhaan/KrishokChat) | ✔ verified |

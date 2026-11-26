@@ -6624,5 +6624,358 @@
   ],
   "checked": "2026-11-21",
   "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-66501-5",
+  "doi": "10.1038/s41598-026-66501-5",
+  "arxiv": null,
+  "title": "Adaptive generalized regressive deep convolutional reinforcement learning for crop yield prediction in smart precision farming",
+  "date": "2026-8-12",
+  "abstract": "Abstract \n                   Accurate crop yield assessment is essential for improving agricultural productivity and resource management. However, yield prediction is challenging due to multiple influencing factors such as soil properties, weather conditions, crop practices, pests, and diseases. While deep learning techniques have improved prediction capabilities, achieving high accuracy with low error and reduced computation time remains a key concern for large-scale datasets. To address this, an Adaptive Generalized Regressive Deep Convolutional Reinforcement Learning (AGR-DCRL) model is proposed to enhance prediction accuracy for smart farming. The model consists of input, convolution, pooling and dense layers. Data is first collected in data harvesting using IoT technologies that monitor weather, soil conditions, and pesticide usage. During data augmentation, Adaptive proximity sampling process is utilized in input layer to create new data samples. In the convolution layer, preprocessing is performed by using weighted local similarity-based imputation and Generalized Tietjen–Moore test. The missing values are handled and outlier’s are detected. Feature selection is applied in pooling layer using Camargo’s adaptive diversity index to select the most relevant features and remove irrelevant features for reducing the dimensionality. Crop yield prediction is performed at dense layer for analyzing both extracted features and data samples via polytomous logistic regression. The ",
+  "authors": [
+   "Preethi Preethi",
+   "Raghavendra M. Devadas"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-66501-5.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-66501-5"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/Raghudevdas/Crop",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-07-11"
+   }
+  ],
+  "checked": "2026-11-26",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2611.28844",
+  "doi": "10.48550/arxiv.2611.28844",
+  "arxiv": null,
+  "title": "AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management",
+  "date": "2026-11-21",
+  "abstract": "Agricultural management is heterogeneous along two axes. The first is distributional shift within a fixed task interface: weather, crops, and prices vary across years and locations while sensors, actions, and objective stay fixed. The second is structural shift across interfaces: different farms expose different observed variables, available actions, and management objectives. We formalize the second axis as schema shift: variation in the policy-facing schema $Σ= (Σ_O, Σ_A, Σ_R)$ between training and deployment. We test whether LLM-RL generalizes across both axes with AgriManager, to our knowledge the first framework that trains LLM policies with RL across multiple process-based crop simulators, unifying DSSAT, WOFOST, and Cycles. We design a three-tier generalization ladder: Tier 1 within-schema distributional shift, Tier 2 single-axis schema shift along $Σ_O / Σ_A / Σ_R$, Tier 3 compositional schema shift across simulators, all scored on a frozen held-out test suite with three training seeds per method. Within fixed schemas, Qwen3-4B trained by RL with explicit reasoning exceeds neural-network PPO trained with the same interaction budget; without reasoning, training stalls near no-action where the reward penalizes input use. Under single-axis schema shift, $Σ_O$ transfer needs decision-critical state, $Σ_A$ results are consistent with joint action-menu coverage, and with reasoning a policy trained on yield alone transfers to unseen objectives. Under compositional schema shi",
+  "authors": [
+   "Chi Gui",
+   "Junwen Zheng",
+   "Ritwik Nigam",
+   "Qianlan Yang",
+   "Meagan Lang",
+   "Vardhan Dongre",
+   "Jeremiah Barr",
+   "Yu-Xiong Wang",
+   "Vikram Adve"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2611.28844"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2611.28844"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/AgriManager-Framework/AgriManager",
+    "kinds": [
+     "code",
+     "weights"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "Apache-2.0",
+    "updated": "2026-11-06"
+   },
+   {
+    "url": "https://agrimanager-framework.github.io/",
+    "kinds": [
+     "weights"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-11-26",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-80633-8",
+  "doi": "10.1038/s41598-026-80633-8",
+  "arxiv": null,
+  "title": "A multilingual vision-language retrieval-augmented assistant for smallholder farmer decision support",
+  "date": "2026-11-22",
+  "abstract": "Smallholder farmers in low-and-middle-income countries lack access to timely, language-inclusive, and evidence-grounded crop advisory, a gap that existing vision-language models fail to close due to English-centric training, ungrounded generation, and absent calibration. To address this, we propose AgroVLM-RAG, a multilingual vision-language retrieval-augmented assistant, which integrates a cross-lingual aligned encoder with an evidence-gated retriever, and a faithfulness-calibrated generator. The design is based on three mechanisms: a multilingual cross-lingual alignment module that allows the mapping of imagery and queries from nine languages to a common space; a confidence router that will abstain and re-query when a learnt confidence low; and an evidence gate which only retains retrieved passages where the support score exceeds a learnt threshold. Compared to the best baseline models, AgroVLM-RAG achieves 78.9% accuracy on PlantDoc-VQA (field-captured images, the most deployment-relevant setting), 91.4% on PlantVillageVQA, and 63.1% on AgroBench, improving the strongest baseline by 5.3, 3.5, and 3.9% points respectively. The cross-lingual accuracy is at most 8.9 points away from the optimum accuracy, against 22.6 points for a strong generalist encoder, and the expected calibration of the error ranges between 0.121 and 0.031. The assistant responds in about 395 to 402 milliseconds when deployed with an embedded accelerator, allowing the deployment of advisories on the devi",
+  "authors": [
+   "Yahya S. Alotibi"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-80633-8_reference.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-80633-8"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Retrieval-augmented generation and knowledge graphs",
+   "Hallucination detection"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://dahlian00.github.io/AgroBenchPage/",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://github.com/yalotibi/AgroVLM",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "NOASSERTION",
+    "updated": "2026-09-17"
+   }
+  ],
+  "checked": "2026-11-26",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.5194/essd-18-8801-2026",
+  "doi": "10.5194/essd-18-8801-2026",
+  "arxiv": null,
+  "title": "A spatially explicit dataset of agriculture liming across the contiguous United States",
+  "date": "2026-11-24",
+  "abstract": "Agricultural lime has historically been applied to croplands in the United States to counteract soil acidification and enhance soil fertility, with important consequences for crop productivity and Earth's carbon cycle. Previous works on agricultural liming have largely focused on either region-specific case studies or national-level estimates of total application rates, leaving a major gap in understanding the spatial variability in lime application. This study addresses this gap by presenting the first spatially explicit dataset of agricultural lime application across the contiguous United States (https://doi.org/10.5281/zenodo.15758274, Tsao et al., 2026). The dataset comprises state-level data for 1930–1950 and a more detailed county-level dataset for 1954–1987, enabling comprehensive spatial-temporal analyses at multiple scales. Counties in the Midwest region exhibited the highest total amounts of lime applied in the latter half of the twentieth century, reflecting intensive agricultural activity. These counties were characterized by higher overall lime application rates (amount of lime applied per unit of limed area each year) but relatively lower lime-treated fraction (ratio of limed area to total cropland area each year). In contrast, counties in the southeastern coastal region exhibited lower lime application rates per unit of limed area but with a higher lime-treated fraction within the agricultural areas. We used a machine learning framework to assess if the spatial",
+  "authors": [
+   "Samuel Shou-En Tsao",
+   "Tim Jesper Suhrhoff",
+   "Giuseppe Amatulli",
+   "Maya Almaraz",
+   "Jonathan Gewirtzman",
+   "Beck J Woollen",
+   "Eric W. Slessarev",
+   "James E. Saiers",
+   "Christopher T. Reinhard",
+   "Shuang Zhang",
+   "Noah J. Planavsky",
+   "Peter A. Raymond"
+  ],
+  "venue": "Earth system science data",
+  "pdf": [
+   "https://essd.copernicus.org/preprints/essd-2025-411/essd-2025-411.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.5194/essd-18-8801-2026",
+   "https://doi.org/10.5194/essd-18-8801-2026",
+   "https://doi.org/10.5194/essd-2025-411"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://doi.org/10.5281/zenodo.15758274",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-11-26",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2611.29988",
+  "doi": "10.48550/arxiv.2611.29988",
+  "arxiv": null,
+  "title": "SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health",
+  "date": "2026-11-23",
+  "abstract": "Large language models (LLMs) answer many diet and health questions but can state unsupported claims and cite sources that do not support them. We present SHAKTI (Smart Health Advisor for Knowledge-based Tailored Interventions), a conversational assistant that answers only from retrieved scholarly papers and exact food-composition data, and evaluate it with retrieval, generation, grounding, efficiency and contextawareness metrics. We indexed 484,368,086 OpenAlex works, searched exactly on a GPU for evaluation (10,065 NFCorpus, BioASQ, SciFact and PubMedQA questions) and through a compressed 230-million-abstract index in deployment. On 1,000 stratified questions, we compared single-shot, multi-hop, corrective and deep-research retrieval-augmented generation (RAG) with Claude Sonnet. SHAKTI adds conversational query rewriting, USDA FoodData Central lookups, source-link checks and online verification of quotes and numbers. It was tested in 36 scripted conversational turns, a 248-question memory-depth test and a 38-question load test. Claims were checked by a Claude Opus judge against exactly the text the system saw. MedCPT reranking of hybrid retrieval gave the best MRR (0.21) and MAP@100 (0.14). Across existing RAG methods, faithfulness was 0.95-0.96, claim hallucination 0.5-0.8% and context precision up to 0.98; the deep-research agent answered 73.2% of BioASQ questions correctly. In conversation, SHAKTI reached a context-awareness score of 97.1%, faithfulness 95.5%, 1.9% unsup",
+  "authors": [
+   "Chaitanya Kumar Reddy Pallerla",
+   "Dongyi Wang"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2611.29988"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2611.29988"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models",
+   "Retrieval-augmented generation and knowledge graphs",
+   "Hallucination detection"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-11-21"
+   }
+  ],
+  "checked": "2026-11-26",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.21203/rs.3.rs-11531512/v1",
+  "doi": "10.21203/rs.3.rs-11531512/v1",
+  "arxiv": null,
+  "title": "Interpretable Ensemble Learning for Multiclass Odor Prediction of Food Flavor Compounds: From Molecular Structure to Sensory Evaluation",
+  "date": "2026-11-25",
+  "abstract": "This study aimed to develop an interpretable multiclass framework for predicting odor categories of food-relevant flavor compounds from chemical structure, thereby supporting high-throughput flavor screening and ingredient evaluation in food science. A curated dataset of 973 compounds from the Flavor and Extract Manufacturers Association database, covering nine odor categories, was encoded with 1,975 molecular features describing three-dimensional structure, functional groups, electronic and charge topology, and two-dimensional fingerprints. Variance filtering and mutual information selection reduced the feature set to 300 descriptors within stratified cross-validation. XGBoost, LightGBM, and CatBoost were optimized across multiple random seeds, averaged within each learner family, and combined using a logistic-regression stacking classifier. Out-of-fold cross-validation achieved an accuracy of 84.58%, a macro-averaged F1 score of 0.7718, and a weighted one-vs-rest area under the receiver operating characteristic curve of 0.9649. Ablation analysis showed that removing mutual information selection or multi-seed optimization reduced performance, whereas equal-weight voting slightly outperformed linear stacking. SHapley Additive exPlanations identified ester count as an important feature for fruity odor prediction and nitrogen-containing fragments without attached hydrogen atoms as important features for nutty odor prediction. Molecular docking and density functional theory calc",
+  "authors": [
+   "Mingxia Zhao",
+   "Shiyu Li",
+   "Yile Wang",
+   "Li Liang",
+   "Lili Zhang",
+   "Guihong Qi",
+   "Yinan Yang",
+   "Yuyu Zhang",
+   "Wen Duan",
+   "S. Sun"
+  ],
+  "venue": "Research Square",
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11531512/latest.pdf",
+   "https://www.researchsquare.com/article/rs-11531512/latest.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11531512/v1",
+   "https://doi.org/10.21203/rs.3.rs-11531512/v1"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://zenodo.org/records/22932520",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-11-26",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-79443-9",
+  "doi": "10.1038/s41598-026-79443-9",
+  "arxiv": null,
+  "title": "Hybrid ensemble learning for precision reproductive and decision support in dairy cattle",
+  "date": "2026-11-24",
+  "abstract": "Accurate estimation of the non-return rate—the proportion of dairy cows not returning to estrus within a defined period following artificial insemination—is fundamental for optimizing precision reproductive efficiency and economic sustainability in dairy production systems. Leveraging large-scale, heterogeneous datasets to predict Non-Return Rate, however, poses substantial analytical challenges due to data imbalance, categorical complexity, and nonlinear interactions among biological and management factors. In this study, 118,996 insemination records from Iranian Holstein herds were subjected to an extensive multi-stage pre-processing pipeline to ensure data integrity and optimal feature representation for predictive modeling. Categorical dependencies were quantified via Cramér’s V; agglomerative hierarchical clustering was employed for biologically informed categorical encoding; mutual information guided feature selection; and the interquartile range criterion was used to remove outliers. Continuous variables were transformed using the Yeo–Johnson function for normalization and subsequently standardized by min–max scaling. Class imbalance was adjusted through the Synthetic Minority Over-sampling Technique for Nominal and Continuous features, preserving the structural consistency between minority and majority classes. Then, fifteen machine learning classifiers—spanning statistical, kernel-based, and tree-ensemble paradigms—were implemented and optimized within the PyCaret (P",
+  "authors": [
+   "Parham Khalifehzadeh",
+   "Mostafa Ghaderi‐Zefrehei",
+   "Farjad Rafeie",
+   "Mohammadreza Hashemi",
+   "Somayeh Sharifi",
+   "Mahsa Rahmani",
+   "Saeid Ansari Mahyari",
+   "Mustafa Muhaghegh-Dolatabady"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-79443-9_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-79443-9_reference.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-79443-9",
+   "https://doi.org/10.1038/s41598-026-79443-9"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/Parham-4056/diary-estrus-prediction",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 1,
+    "license": null,
+    "updated": "2026-10-03"
+   }
+  ],
+  "checked": "2026-11-26",
+  "status": "auto-detected"
  }
 ]

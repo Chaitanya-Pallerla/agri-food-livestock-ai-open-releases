@@ -1,9 +1,11 @@
 # Food: AI studies with open code, data or model weights
 
-63 studies, newest first. Last updated 2026-11-21. [Back to overview](../README.md)
+65 studies, newest first. Last updated 2026-11-26. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Interpretable Ensemble Learning for Multiclass Odor Prediction of Food Flavor Compounds: From Molecular Structure to Sensory Evaluation](https://doi.org/10.21203/rs.3.rs-11531512/v1) | Mingxia Zhao | Machine learning and deep learning | ✅ |  |  | [Zenodo](https://zenodo.org/records/22932520) | auto |
+| 2026 | [SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health](https://doi.org/10.48550/arxiv.2611.29988) | Chaitanya Kumar Reddy Pallerla | Large language models, Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ |  |  | [GitHub](https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition) | auto |
 | 2026 | [Food Critic: An Agentic Visualization System for Auditable Restaurant-Safety Reasoning](https://doi.org/10.48550/arxiv.2611.15843) | Arleth Salinas | Agents and agentic AI | ✅ |  |  | [GitHub](https://github.com/arlethzuri/Food-Critic) | auto |
 | 2026 | [A physics-regularized recurrent neural network for thermal sterilization of canned solid–liquid foods](https://doi.org/10.1016/j.jfoodeng.2026.113394) | Soumadip Das | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Soumadipdas18/PRNN-LSTM-Thermal-Sterilization-Data) | auto |
 | 2026 | [Integrating physicochemical properties into an augmented 3D molecular learning framework for taste prediction](https://doi.org/10.1016/j.crfs.2026.101623) | Hyemi Shin | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/shinhm0427/3d_taste_pred) | auto |

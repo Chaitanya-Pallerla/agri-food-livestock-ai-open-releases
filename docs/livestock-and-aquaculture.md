@@ -1,9 +1,10 @@
 # Livestock and aquaculture: AI studies with open code, data or model weights
 
-27 studies, newest first. Last updated 2026-11-21. [Back to overview](../README.md)
+28 studies, newest first. Last updated 2026-11-26. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Hybrid ensemble learning for precision reproductive and decision support in dairy cattle](https://doi.org/10.1038/s41598-026-79443-9) | Parham Khalifehzadeh | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/Parham-4056/diary-estrus-prediction) ★1 | auto |
 | 2026 | [Cattle posture recognition in complex farm environments with real-time edge deployment.](https://doi.org/10.1371/journal.pone.0357974) | Ju S | Computer vision, Machine learning and deep learning, Quantization and edge deployment |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.21776172) | auto |
 | 2026 | [Comparison of the Unrest Index with Tracker-Derived Travel Distance and Optical Flow in Broiler Videos](https://doi.org/10.3390/ani16223653) | Igor Cristian Hubner | Computer vision | ✅ |  |  | [GitHub](https://github.com/siriani/unrest-index-hausdorff-percentile) | auto |
 | 2026 | [UAV-Based Computer Vision for Cattle Detection and Feed Bunk Spatial Analysis](https://doi.org/10.48550/arxiv.2611.08928) | Pedro Oliveira Torrente | Robotics, Computer vision | ✅ | ✅ |  | [GitHub](https://github.com/EvertonTetila/NelloreBeefCattleDataset) ★2 | auto |
