@@ -1,6 +1,6 @@
 # Agriculture: AI studies with open code, data or model weights
 
-108 studies, newest first. Last updated 2026-11-26. [Back to overview](../README.md)
+113 studies, newest first. Last updated 2026-12-01. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
@@ -8,7 +8,12 @@
 | 2026 | [MaizeStereo: 2D Gaussian splatting-driven stereo foundation model for in-field proximal 3D maize phenotyping](https://doi.org/10.1016/j.compag.2026.112055) | Ziang Niu | Foundation models | ✅ |  |  | [GitHub](https://github.com/Joyar546/MaizeStereo) ★1 | auto |
 | 2026 | [Adaptive generalized regressive deep convolutional reinforcement learning for crop yield prediction in smart precision farming](https://doi.org/10.1038/s41598-026-66501-5) | Preethi Preethi | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Raghudevdas/Crop) | auto |
 | 2026 | [AgriFM: A multi-source temporal remote sensing foundation model for Agriculture mapping](https://doi.org/10.1016/j.rse.2026.115234) | Wenyuan Li | Foundation models | ✅ |  |  | [GitHub](https://github.com/flyakon/AgriFM) ★79 | auto |
+| 2026 | [Reliable cherry leaf disease classification using hybrid dual-pooling CNN with confidence calibration and statistical validation](https://doi.org/10.3389/fpls.2026.1909741) | Jasbir Singh Saini | Computer vision, Machine learning and deep learning |  | ✅ |  | [kaggle.com](https://www.kaggle.com/datasets/) | auto |
 | 2026 | [Morphology-aware Tomato Leaf Disease Classification Using Differentiable Voronoi Graph Tokenization Framework](https://doi.org/10.22266/ijies2026.1130.64) | Gopalkrishna Mamatha | Computer vision, Machine learning and deep learning |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.22641578) | auto |
+| 2026 | [Integrating the E3SM Land Model (ELM) and Deep Learning for Drought Forecasting](https://doi.org/10.22541/essoar.15013041/v1) | Andrew Ma | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Pabbaszadeh/Drought-Forecasting) | auto |
+| 2026 | [AgriTriageRS: A VLM-Guided Early-Season Crop Planting Triage from Satellite Time Series](https://doi.org/10.47852/bonviewaia620211095) | Md Tahmid Rashid | Vision-language models |  | ✅ |  | [osf.io](https://osf.io/edka6/?view_only=2ad967336e904a91993a0507353ba90a)<br>[osf.io](https://osf.io/edka6/?view_only=2ad9) | auto |
+| 2026 | [Aerial imagery and deep learning accurately estimate maize foliar disease severity](https://doi.org/10.1002/ppj2.70122) | Cole H Hammett | Robotics, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/gagelab/uav4slb) | auto |
+| 2026 | [Spatial Generalization of Satellite Image Time Series Foundation Models: Role of Auxiliary Variables as Inputs or Targets in Vegetation Type Mapping](https://doi.org/10.48550/arxiv.2611.37724) | Sarah Brood | Foundation models | ✅ |  | ✅ | [GitHub](https://github.com/nasaharvest/presto) ★290<br>[Zenodo](https://zenodo.org/records/10838982)<br>[GitHub](https://github.com/gastruc/AnySat) ★222 | auto |
 | 2026 | [A spatially explicit dataset of agriculture liming across the contiguous United States](https://doi.org/10.5194/essd-18-8801-2026) | Samuel Shou-En Tsao | Machine learning and deep learning |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.15758274) | auto |
 | 2026 | [A multilingual vision-language retrieval-augmented assistant for smallholder farmer decision support](https://doi.org/10.1038/s41598-026-80633-8) | Yahya S. Alotibi | Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ | ✅ |  | [dahlian00.github.io](https://dahlian00.github.io/AgroBenchPage/)<br>[GitHub](https://github.com/yalotibi/AgroVLM) | auto |
 | 2026 | [AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management](https://doi.org/10.48550/arxiv.2611.28844) | Chi Gui | Large language models, Machine learning and deep learning | ✅ |  | ✅ | [GitHub](https://github.com/AgriManager-Framework/AgriManager)<br>[agrimanager-framework.github.io](https://agrimanager-framework.github.io/) | auto |

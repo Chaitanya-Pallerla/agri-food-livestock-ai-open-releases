@@ -6977,5 +6977,466 @@
   ],
   "checked": "2026-11-26",
   "status": "auto-detected"
+ },
+ {
+  "key": "10.21203/rs.3.rs-11663290/v1",
+  "doi": "10.21203/rs.3.rs-11663290/v1",
+  "arxiv": null,
+  "title": "Knowledge compression and knowledge graph-based retrieval-augmented generation for large language models in dairy cow precision feeding",
+  "date": "2026-11-26",
+  "abstract": "Abstract \n                 Knowledge for dairy cow precision feeding is dispersed across nutritional standards, scientific literature and professional resources, complicating evidence-supported question answering with large language models (LLMs). We integrated a curated domain corpus with LightRAG, an existing retrieval-augmented generation (RAG) framework combining knowledge graphs and vector retrieval. Corpus preparation comprised PDF-to-Markdown conversion, two-stage rule-based cleaning and document-level knowledge compression. Compression prioritised feeding-relevant evidence, numerical values, units and applicability conditions while retaining source identifiers, reducing cleaned literature text by 95.53%. The final corpus contained 2,925 documents and 6,992,080 non-whitespace characters, yielding 5,610 text chunks, 52,509 entities and 64,863 relations. We evaluated DeepSeek v4, Qwen 3.7 Max and GLM 5.3 with and without LightRAG on 100 frozen questions, obtaining 600 responses independently scored by ChatGPT and Kimi-k3 using the same blinded rubric. ChatGPT mean question–answer matching scores increased from 55.8 to 78.7, 43.5 to 79.2 and 65.3 to 80.2, respectively; Kimi-k3 scores increased from 39.8 to 80.6, 31.6 to 80.3 and 44.7 to 82.8. LightRAG-enhanced responses scored higher in 299 of 300 ChatGPT comparisons and 298 of 300 Kimi-k3 comparisons. These findings support curated knowledge and hybrid retrieval to improve question–answer matching for dairy cow precision",
+  "authors": [
+   "Bowen Li",
+   "Yongsheng Si",
+   "Chendong Yang",
+   "Hongtian Li",
+   "Paul Kwan",
+   "Leifeng Guo",
+   "Yabin Ma"
+  ],
+  "venue": "",
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11663290/latest.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11663290/v1"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Retrieval-augmented generation and knowledge graphs"
+  ],
+  "sources": [
+   "Crossref",
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/l2933734202-jpg/-",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-11-06"
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s44482-026-00061-3",
+  "doi": "10.1038/s44482-026-00061-3",
+  "arxiv": null,
+  "title": "Limited utility of diet quality scores in anthropometric prediabetes and diabetes screening models.",
+  "date": "2026-11-28",
+  "abstract": "We tested whether adding Healthy Eating Index scores from 24-hour dietary recalls improves machine learning screening for prediabetes and diabetes. In cross-sectional National Health and Nutrition Examination Survey data ( n  = 22,839), adding 11 dietary components to a 7-parameter anthropometric model yielded no measurable improvement in discrimination (ROCAUC 0.797 [95% CI 0.787-0.807] versus 0.797 [0.787-0.808]), suggesting limited utility of dietary quality scores for digital dysglycemia screening.",
+  "authors": [
+   "Yoo D",
+   "Nguyen VK",
+   "Zimmerman S",
+   "Jolliet O",
+   "Nordman M"
+  ],
+  "venue": "npj digital public health",
+  "pdf": [
+   "https://www.nature.com/articles/s44482-026-00061-3.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s44482-026-00061-3",
+   "https://pubmed.ncbi.nlm.nih.gov/43108926"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/udaniel/MEDWACS-HEI",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-11-30"
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.47852/bonviewaia620211095",
+  "doi": "10.47852/bonviewaia620211095",
+  "arxiv": null,
+  "title": "AgriTriageRS: A VLM-Guided Early-Season Crop Planting Triage from Satellite Time Series",
+  "date": "2026-11-30",
+  "abstract": "Timely early-season identification of delayed crop emergence, fallow-like conditions, and insufficient satellite observations is important for directing agricultural inspection while planting-season decisions remain timely. Existing in-season crop-mapping methods primarily estimate crop identity or phenological timing, but they typically do not jointly determine planting status, quantify evidential support, and prioritize ambiguous cases for human review. This paper presents AgriTriageRS, a vision-language model (VLM)-guided framework that combines cutoff-aware satellite time-series encoding, reliability-gated multimodal fusion, calibrated selective prediction, and model-selectable evidence verification. Its distinguishing mechanism learns case-specific weights for temporal, crop-calendar, observation-quality, and spatial representations, then constrains a selectable VLM through a common schema that checks cited satellite evidence and contradictions before assigning inspection priority. We evaluate AgriTriageRS across 12 counties in Illinois, Iowa, and Indiana from 2021 to 2024 using 12,480 field-proxy candidate units, 600 manually adjudicated cases, county, and year transfer protocols, five early-season cutoffs, and two VLM backends. Under county transfer, AgriTriageRS achieves 0.780 macro-F1 and 0.802 balanced accuracy, improving macro-F1 by 0.011 over the strongest task-aligned comparator. The manually adjudicated subset reaches 0.771 macro-F1, while early-cutoff macro-F1 ",
+  "authors": [
+   "Md Tahmid Rashid",
+   "Md. Ishtiaque Hossain",
+   "Md Ikram Hossain Bhuiyan",
+   "Abdus Shaqur"
+  ],
+  "venue": "Artificial Intelligence and Applications",
+  "pdf": [
+   "https://ojs.bonviewpress.com/index.php/AIA/article/download/11095/2338"
+  ],
+  "landing": [
+   "https://doi.org/10.47852/bonviewaia620211095"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Vision-language models"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://osf.io/edka6/?view_only=2ad967336e904a91993a0507353ba90a",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://osf.io/edka6/?view_only=2ad9",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1002/ppj2.70122",
+  "doi": "10.1002/ppj2.70122",
+  "arxiv": null,
+  "title": "Aerial imagery and deep learning accurately estimate maize foliar disease severity",
+  "date": "2026-11-28",
+  "abstract": "Southern leaf blight (SLB) is a foliar disease of maize (Zea mays L.) caused by the necrotrophic fungal pathogen Cochliobolus heterostrophus. Genetic resistance is the most effective control method for SLB. Developing disease resistant maize lines requires field trials during which disease phenotypes must be visually assessed. Remote sensing using drones is an emerging technology that can be leveraged for high‐throughput phenotyping of disease severity that is otherwise labor‐intensive and subjective. This project used a deep learning approach to estimate SLB disease severity of single‐row maize plots from drone imagery. Over 26,000 plot‐level images produced from flights conducted across three growing seasons were labeled with in‐field visual scores taken contemporaneously by expert raters. Variation in environmental conditions contributed to a labeled image dataset that reflects the complexity of agronomic field experiments. We assessed the ability of nine deep learning models from three architectural families to estimate disease severity. The best‐performing model, EVA‐02‐B, achieved strong cross year generalization (R 2 = 0.697). Error analysis found that performance was more strongly associated with seasonal disease progression and flight‐score time offset than with image‐level noise. Unmanned aerial vehicle–based deep learning estimated SLB severity with comparable precision to expert raters. This study lays the groundwork for integrating automated phenotypes into genet",
+  "authors": [
+   "Cole H Hammett",
+   "Katelyn Rumley",
+   "Peter J Balint-Kurti",
+   "Joseph L. Gage"
+  ],
+  "venue": "The Plant Phenome Journal",
+  "pdf": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ppj2.70122"
+  ],
+  "landing": [
+   "https://doi.org/10.1002/ppj2.70122",
+   "https://doi.org/10.64898/2026.06.03.729887",
+   "https://www.lib.ncsu.edu/resolver/1840.20/46961"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/gagelab/uav4slb",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-09-08"
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.3389/fpls.2026.1909741",
+  "doi": "10.3389/fpls.2026.1909741",
+  "arxiv": null,
+  "title": "Reliable cherry leaf disease classification using hybrid dual-pooling CNN with confidence calibration and statistical validation",
+  "date": "2026-11-30",
+  "abstract": "Introduction Early and accurate detection of plant diseases is essential for improving crop productivity and supporting precision agriculture. Although deep learning models have demonstrated strong performance in plant disease classification, their model reliability, confidence calibration, and statistical validation receive comparatively limited attention. To address these issues, this study proposes a Hybrid Dual-Pooling Convolutional Neural Network (HDP-CNN) for automated cherry leaf disease classification. Methods Experiments were conducted on a five-class cherry leaf disease dataset comprising healthy leaves and four disease categories. The proposed model was evaluated against seven benchmark architectures: Custom CNN, VGG16, InceptionV3, DenseNet121, NASNetMobile, Hybrid Multi-Scale CNN, and a DenseNet121 -EfficientNetB3 feature-fusion model. Results The proposed HDP-CNN achieved an accuracy of 99.20%, with precision, recall, and F1-score values of 98.8%, 98.9%, and 98.8%, respectively, based on the revised classification results. In addition to conventional classification metrics, predictive reliability was assessed using calibration metrics and statistical analysis. The model achieved a top-label Brier Score of 0.0071, an Expected Calibration Error (ECE) of 0.0027, a Cohen's Kappa coefficient of 0.9897, and a Macro ROC-AUC of 0.9997. Bootstrap analysis yielded a 95% confidence interval of [0.9860, 0.9970], while hypothesis testing indicated performance significantly a",
+  "authors": [
+   "Jasbir Singh Saini",
+   "Arpana Prasad",
+   "Sugandhi Malhotra",
+   "Yogesh Kumar",
+   "Jaeyoung Choi",
+   "Muhammad Fazal Ijaz"
+  ],
+  "venue": "Frontiers in Plant Science",
+  "pdf": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1909741/pdf",
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1909741/pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.3389/fpls.2026.1909741",
+   "https://doi.org/10.3389/fpls.2026.1909741"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://www.kaggle.com/datasets/",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.22541/essoar.15013041/v1",
+  "doi": "10.22541/essoar.15013041/v1",
+  "arxiv": null,
+  "title": "Integrating the E3SM Land Model (ELM) and Deep Learning for Drought Forecasting",
+  "date": "2026-11-30",
+  "abstract": "Drought can cause severe agricultural stress within weeks, yet precision-agriculture tools often focus on current conditions and offer little advance warning. Physics-based land-surface models can estimate soil moisture (SM) and evapotranspiration (ET), but their computational cost limits rapid decision support. This study evaluates Soil-moisture and Evapotranspiration Emulation for Drought (SEED), whose Convolutional Long Short-Term Memory neural networks predict near-surface SM and ET maps from the Energy Exascale Earth System Model (E3SM) Land Model (ELM) 7, 30, and 90 days ahead. Models were trained on 2015-2018 daily data from the southern and central Great Plains, selected with 2019 data, and tested on 2020, when drought expanded. We evaluated SEED and two reference models against ELM using root mean square error (RMSE) and Kling-Gupta efficiency. Climatology uses the 2015-2018 average for each calendar day, while persistence carries the latest ELM map forward unchanged. SEED captured large-scale patterns but smoothed local contrasts. It had lower ET RMSE than persistence at every horizon. For SM, persistence had lower RMSE at 7 and 30 days; at 90 days, SEED outperformed persistence but not climatology. In 2019, SEED ET had lower RMSE than ELM against Moderate Resolution Imaging Spectroradiometer (MODIS) data at 7 and 30 days, whereas ELM SM had lower RMSE than SEED against Soil Moisture Active Passive (SMAP) data at all horizons. Across 52 weeks in 2020, SEED dryness m",
+  "authors": [
+   "Andrew Ma",
+   "Ali Gholinia",
+   "Fatemeh Gholizadeh",
+   "Hoang Tran",
+   "Yan Fang",
+   "Gautam Bisht",
+   "Ruby Leung",
+   "Peyman Abbaszadeh"
+  ],
+  "venue": "ESS Open Archive",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.22541/essoar.15013041/v1"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/Pabbaszadeh/Drought-Forecasting",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-11-29"
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2611.37724",
+  "doi": "10.48550/arxiv.2611.37724",
+  "arxiv": null,
+  "title": "Spatial Generalization of Satellite Image Time Series Foundation Models: Role of Auxiliary Variables as Inputs or Targets in Vegetation Type Mapping",
+  "date": "2026-11-27",
+  "abstract": "Large-scale tree species and crop type mapping is strongly limited by the scarcity of labeled data. Foundation models (FMs) for Satellite Image Time Series (SITS) offer new opportunities by providing easy-to-use representations. However, whether these representations generalize geographically well enough for large-scale vegetation map production has not been sufficiently evaluated. In addition, a growing number of models integrate auxiliary variables, which could partly inform them about intra-class spatial variability, yet their use as inputs and as pre-training targets has rarely been compared. In this study, we introduce a benchmark that assesses spatial generalization over Europe on crop type and tree species mapping, and covers 18 transfers between spatial domains. On this benchmark, we first compare four existing SITS FMs in a realistic spatial generalization setting, where the pre-trained encoders are kept frozen. Second, we propose SEMIS, a reference backbone used to evaluate the integration of auxiliary variables as inputs or as pre-training targets. Our results show that all models exhibit a large performance drop when tested on an unseen region and that, for crop types, this drop increases with the distance between regions. They also suggest that auxiliary variables used as inputs tend to give the best in-domain scores, whereas, when used as pretraining targets, they tend to give the best cross-domain scores. However, our in-depth analysis shows that these results ",
+  "authors": [
+   "Sarah Brood",
+   "Iris Dumeur",
+   "Jérémy Anger",
+   "Aurélien De Truchis",
+   "P. Ciais",
+   "Alexandre d’Aspremont"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2611.37724",
+   "https://arxiv.org/pdf/2611.37724"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2611.37724",
+   "https://arxiv.org/abs/2611.37724",
+   "https://hal.science/hal-05885213"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Foundation models"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/nasaharvest/presto",
+    "kinds": [
+     "code",
+     "weights"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 290,
+    "license": "MIT",
+    "updated": "2026-06-10"
+   },
+   {
+    "url": "https://zenodo.org/records/10838982",
+    "kinds": [
+     "weights"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://github.com/gastruc/AnySat",
+    "kinds": [
+     "code",
+     "weights"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 222,
+    "license": "MIT",
+    "updated": "2025-10-16"
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.26599/fshw.2026.9251225",
+  "doi": "10.26599/fshw.2026.9251225",
+  "arxiv": null,
+  "title": "Food Volatile Organic Compounds Safety Monitoring: Structure-Guided Identification of Olfactory-Related Proteins",
+  "date": "2026-11-24",
+  "abstract": "Olfactory-related proteins (ORPs) are a broad class of proteins that specifically recognize and bind odorant molecules, underpinning applications such as bioelectronic noses for food quality and safety, freshness and cold-chain monitoring, pest management, and environmental/public-health surveillance of volatile organic compounds (VOCs). To achieve efficient identification of ORPs, this study proposes a structure-guided graph neural network classification framework named OlfClass. The model integrates 3D structural predictions generated by the protein language model evolutionary scale modeling fold (ESMFold) with sequence embeddings extracted from protein transformer‌ (ProtT5) and constructs protein graphs by incorporating amino acid geometric features and defining secondary structure of proteins (DSSP) information. During model development, we introduce a self-attention-based graph neural network, combined with a Transformer fusion module, to capture complex spatial and sequential relationships within protein structures. Experimental results on multiple independent test sets and an external validation dataset demonstrate that OlfClass outperforms existing methods in both accuracy and stability. In particular, external validation on 273 olfactory receptors relevant to food-borne VOCs yielded 269/273 correct (98.53%), supporting food-volatile monitoring applications. Together, these results provide a high-throughput computational route to ORP recognition and highlight the prom",
+  "authors": [
+   "Shang-Hua Liu",
+   "Rui Li",
+   "Cheng Chen",
+   "Yi-Jie Wei",
+   "Cai-Yi Ma",
+   "Ke-jun Deng",
+   "Huang Cheng-bing"
+  ],
+  "venue": "Food Science and Human Wellness",
+  "pdf": [
+   "https://www.sciopen.com/local/article_pdf/10.26599/FSHW.2026.9251225.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.26599/fshw.2026.9251225"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning",
+   "Protein language models"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/LiuSH0402/OlfClass",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-03-02"
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1002/ece3.74752",
+  "doi": "10.1002/ece3.74752",
+  "arxiv": null,
+  "title": "Sheep Rapidly Learn to Follow a Drone to Food Rewards",
+  "date": "2026-11-29",
+  "abstract": "Animals can learn to associate acoustic or visual cues with rewards, creating opportunities for welfare‐friendly management. Unmanned Aerial Vehicles, or drones, are now commonly used to monitor free‐ranging animals and collect ecological data, although many species respond to them as potential threats. It therefore remains unclear whether animals can learn to use drones as a positive directional cue. We tested whether domestic sheep (Ovis aries), a highly social group‐living species, could associate a drone with a food reward and subsequently follow it. Sheep rapidly learned to approach feeding stations indicated by a small multirotor drone and reliably selected the correct feeding station in a binary‐choice task by following the drone. Sheep also completed a more complex two‐step task where they had to follow the drone from one feeding station to the other to receive a reward. However, performance declined in this phase, and sheep stopped responding to the drone when we tried to guide them into a pen. Our case study provides, to our knowledge, the first evidence that drones can function as a reward‐associated visual cue, guiding collective movement in a social vertebrate. With refinement of training protocols and further consideration of cognitive, motivational and methodological constraints, reward‐based drone guidance could provide a non‐invasive approach for ‘guiding’ animal movement in ecological, conservation, and management contexts.",
+  "authors": [
+   "Lucia Pedrazzi",
+   "Ines Fürtbauer",
+   "David Robert Chadwick",
+   "Phil W. Hopkins",
+   "Andrew J. King"
+  ],
+  "venue": "Ecology and Evolution",
+  "pdf": [
+   "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/ece3.74752"
+  ],
+  "landing": [
+   "https://doi.org/10.1002/ece3.74752"
+  ],
+  "domains": [
+   "Food",
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/luciapedrazzi/Sheep-rapidly-learn-to-follow-a-drone-to-food-rewards",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-08-31"
+   }
+  ],
+  "checked": "2026-12-01",
+  "status": "auto-detected"
  }
 ]

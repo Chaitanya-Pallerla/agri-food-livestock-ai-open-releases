@@ -1,10 +1,13 @@
 # Food: AI studies with open code, data or model weights
 
-65 studies, newest first. Last updated 2026-11-26. [Back to overview](../README.md)
+68 studies, newest first. Last updated 2026-12-01. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Sheep Rapidly Learn to Follow a Drone to Food Rewards](https://doi.org/10.1002/ece3.74752) | Lucia Pedrazzi | Robotics | ✅ |  |  | [GitHub](https://github.com/luciapedrazzi/Sheep-rapidly-learn-to-follow-a-drone-to-food-rewards) | auto |
+| 2026 | [Limited utility of diet quality scores in anthropometric prediabetes and diabetes screening models.](https://doi.org/10.1038/s44482-026-00061-3) | Yoo D | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/udaniel/MEDWACS-HEI) | auto |
 | 2026 | [Interpretable Ensemble Learning for Multiclass Odor Prediction of Food Flavor Compounds: From Molecular Structure to Sensory Evaluation](https://doi.org/10.21203/rs.3.rs-11531512/v1) | Mingxia Zhao | Machine learning and deep learning | ✅ |  |  | [Zenodo](https://zenodo.org/records/22932520) | auto |
+| 2026 | [Food Volatile Organic Compounds Safety Monitoring: Structure-Guided Identification of Olfactory-Related Proteins](https://doi.org/10.26599/fshw.2026.9251225) | Shang-Hua Liu | Machine learning and deep learning, Protein language models | ✅ | ✅ |  | [GitHub](https://github.com/LiuSH0402/OlfClass) | auto |
 | 2026 | [SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health](https://doi.org/10.48550/arxiv.2611.29988) | Chaitanya Kumar Reddy Pallerla | Large language models, Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ |  |  | [GitHub](https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition) | auto |
 | 2026 | [Food Critic: An Agentic Visualization System for Auditable Restaurant-Safety Reasoning](https://doi.org/10.48550/arxiv.2611.15843) | Arleth Salinas | Agents and agentic AI | ✅ |  |  | [GitHub](https://github.com/arlethzuri/Food-Critic) | auto |
 | 2026 | [A physics-regularized recurrent neural network for thermal sterilization of canned solid–liquid foods](https://doi.org/10.1016/j.jfoodeng.2026.113394) | Soumadip Das | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Soumadipdas18/PRNN-LSTM-Thermal-Sterilization-Data) | auto |
