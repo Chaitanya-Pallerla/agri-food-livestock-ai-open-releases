@@ -7438,5 +7438,879 @@
   ],
   "checked": "2026-12-01",
   "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2611.38305",
+  "doi": "10.48550/arxiv.2611.38305",
+  "arxiv": "2611.38305",
+  "title": "Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study",
+  "date": "2026-11-27",
+  "abstract": "Risk negotiations require stakeholders to translate heterogeneous, plain-text arguments into agreements that balance conflicting interests, yet these agreements are not necessarily checked against more formal benchmarks. We present a large language model (LLM)-based pipeline that links natural-language negotiation to benchmarks from game theory. The pipeline (i) derives stakeholder preference profiles from public statements made during public preliminary discussions using structured output extraction with LLMs and constrained Monte Carlo sampling, (ii) identifies the minimal profile adjustment needed to make a Nash Bargaining Solution (NBS) feasible, and (iii) supports negotiations between LLM agents representing real stakeholders using shared Bayesian opponent models. These models translate public statements into quantitative evidence, estimate each negotiation package's acceptability to every party and suggest interactions that maximize information gain. We tested the pipeline in negotiations on a food safety criterion for Campylobacter spp. in broiler meat. In a previous in-person seminar, stakeholders reached consensus on this criterion, although their stated preferences did not admit NBS. The automated pipeline independently captured most participant-provided preferences (75 of 84) and reproduced this infeasibility. Subsequent adaptation analysis identified a narrow deadlock that could be resolved between two stakeholders and in the follow-up simulated negotiations, the ",
+  "authors": [
+   "Iurii Savvateev",
+   "Josef Teichmann",
+   "Matthias Filter",
+   "Sophia Johler",
+   "Alexandra Fetsch"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2611.38305"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2611.38305"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "sources": [
+   "OpenAlex",
+   "arXiv"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/IuriiSavvateev/Nash_equilbirum_with_LLMs",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "GPL-3.0",
+    "updated": "2026-10-17"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41467-026-79234-w",
+  "doi": "10.1038/s41467-026-79234-w",
+  "arxiv": null,
+  "title": "Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages.",
+  "date": "2026-12-01",
+  "abstract": "Excessive alcohol consumption is increasingly recognized as a health risk. In response, new non-alcoholic products are being introduced as alternatives to alcoholic drinks. However, current non-alcoholic alternatives of beverages such as beer, wine and spirits often lack flavor, body and mouthfeel. These defects are caused by the lack of ethanol, a crucial flavor compound that influences taste directly and indirectly. Here, we combine extensive chemical analyses with machine learning to identify natural compounds that mimic the aroma and mouthfeel of ethanol. We established an extensive chemical (224 parameters) and sensory (81 descriptors) dataset of non-alcoholic (n = 38) and alcoholic beers (n = 136). Using machine learning models and mutual information correlation analyses, we identified glycerol and dextrin as important contributors to body and mouthfeel, and 1-propanol, 1-butanol, 2-methyl-1-butanol, isoamyl alcohol, ethyl acetate, and dimethyl sulfide as contributors to the alcoholic aroma, while piperine and nicotinic acid (vitamin B3) mimic the warming effect of ethanol. We show that supplementing a mixture of these compounds enhances the body and alcoholic impression of alcohol-free lagers and ale, and that their effects are generalizable to other alcohol-free beverages such as gin-and-tonic. Together, our results highlight the potential of machine learning approaches for developing healthier, tasteful foods in general, and non-alcoholic alternatives in particular.",
+  "authors": [
+   "Schreurs M",
+   "Piampongsant S",
+   "Theßeling FA",
+   "Mazzotti G",
+   "de Paula Telini B",
+   "Schreurs C",
+   "Cool L",
+   "Herrera-Malaver B",
+   "Vanderaa C",
+   "Wenseleers T",
+   "Verstrepen KJ"
+  ],
+  "venue": "Nature communications",
+  "pdf": [
+   "https://europepmc.org/articles/PMC13823774?pdf=render",
+   "https://www.nature.com/articles/s41467-026-79234-w.pdf"
+  ],
+  "landing": [
+   "https://europepmc.org/articles/PMC13823774",
+   "https://doi.org/10.1038/s41467-026-79234-w",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13823774/",
+   "https://pubmed.ncbi.nlm.nih.gov/43120013"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Europe PMC",
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://doi.org/10.5281/zenodo.19594680",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2612.00853",
+  "doi": "10.48550/arxiv.2612.00853",
+  "arxiv": null,
+  "title": "GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning",
+  "date": "2026-12-01",
+  "abstract": "Agricultural decision making requires workers to combine fine-grained visual observations with specialized cultivation knowledge. Understanding the reasoning behind such decisions is essential for developing intelligent agricultural systems, yet remains largely unexplored in real-world agricultural operations. In this work, we introduce GROW (Grounded Reasoning in Orchard Work), a diagnostic egocentric VideoQA benchmark for understanding agricultural decisions in real-world orchard operations and, to our knowledge, the first agricultural video QA dataset. Our dataset comprises three question types: Reasoning QA, Visual Evidence QA, and Agricultural Knowledge QA, enabling us to identify which aspects of agricultural decision understanding VLMs struggle with. To construct this benchmark, we collect approximately 10 hours of egocentric video covering 8 crops and 17 agricultural operations, totaling 30 crop-operation combinations together with complementary external viewpoints and expert explanations of the decisions made during fieldwork. Experiments with diverse VLMs reveal substantial gaps between agricultural knowledge and decision-level reasoning. Our diagnostic analyses further suggest that visual understanding remains an important bottleneck, highlighting the need to improve the perception of fine-grained visual evidence in real-world agricultural environments. We hope this benchmark will facilitate future research on egocentric understanding and intelligent assistance for",
+  "authors": [
+   "Risa Shinoda",
+   "Wei Guo",
+   "Masashi Hatano",
+   "Kuniaki Saito",
+   "Siyao Chen",
+   "Nakamasa Inoue",
+   "Fumio Okura",
+   "Yoichi Sato"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2612.00853",
+   "https://arxiv.org/pdf/2612.00853"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2612.00853",
+   "https://arxiv.org/abs/2612.00853"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Vision-language models"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://dahlian00.github.io/GROWPage/",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2612.01640",
+  "doi": "10.48550/arxiv.2612.01640",
+  "arxiv": null,
+  "title": "AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video",
+  "date": "2026-12-01",
+  "abstract": "Dense 3D mapping from agricultural UAV video is difficult due to repetitive crop structure, weak texture, thin vegetation, and wind-driven motion, which can make visual constraints ambiguous or temporally inconsistent. We present AgroMap3D, a reliability-aware framework that uses feed-forward 3D geometry as a local provider and reconciles relative constraints through pose-graph optimization. A dual-rate reliability mechanism evaluates stability on keyframe pairs and a denser temporal stream, down-weighting unreliable pose constraints while retaining vegetation geometry. When available, an uncertain global pose cue provides metric and field-scale context, and the refined poses assemble the local geometry into a dense map. We evaluate on our AgroMap3D dataset, comprising 22 agricultural UAV sequences, and on the public GrapeSLAM dataset using synthetically degraded global pose cues derived from trajectory references. Ablations on the AgroMap3D dataset show that local geometry reduces mean aligned trajectory error relative to the degraded cue, while reliability weighting further reduces mean absolute trajectory error relative to provider confidence alone. Qualitative reconstructions illustrate the effect of pose refinement on dense-map assembly. Further project details and resources are available at https://deepplants.github.io/agromap3d/.",
+  "authors": [
+   "Javed Ahmad",
+   "Shafiq Ahmad",
+   "Dario Amiri",
+   "Fiora Pirri"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2612.01640",
+   "https://arxiv.org/pdf/2612.01640"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2612.01640",
+   "https://arxiv.org/abs/2612.01640"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://deepplants.github.io/agromap3d/",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1016/j.atech.2026.102789",
+  "doi": "10.1016/j.atech.2026.102789",
+  "arxiv": null,
+  "title": "A semi-supervised wheat ear detection method based on self-adaptive threshold and pseudo-label filtering",
+  "date": "2026-11-25",
+  "abstract": "Wheat ear counting in wheat production is a key indicator for yield estimation. EfficientCSP-Net was designed in this study based on a Semi-Supervised Learning (SSL) method. This method integrated the DGC-YOLO network with Contextual Attention Fusion (CAF), Self-Adaptive Threshold for Pseudo-Labels (STPL), and Pseudo-Label Filtering (PLF) into the EfficientTeacher framework to achieve accurate wheat ear counting under limited labeled data and complex environmental conditions. To evaluate the model, wheat ear datasets were constructed using UAV-based and ground-based photography. Experimental results demonstrated the effectiveness of EfficientCSP-Net on both datasets. On the UAV-based dataset, the model achieved F1-score of 90.6% with 1% labeled data. When 10% labeled data was used, the model achieved F1-score of 93.7%. On the Ground-Based dataset, the model achieved F1-score of 84.3% with 1% labeled data. When 10% labeled data was used, the model achieved F1-score of 88.0%. These results highlighted the effectiveness of the proposed method under the evaluated conditions for wheat ear counting, especially in the case of limited labeled data. The STPL and PLF mechanisms contributed to model performance by adaptively adjusting pseudo-label thresholds and controlling pseudo-label retention, respectively, improving performance with limited labeled data.",
+  "authors": [
+   "Xiao Ma",
+   "Lei Zhou",
+   "Guangyao Sun",
+   "Shuaipeng Fei",
+   "Lei Li",
+   "Xinyue Zhang",
+   "Xingmei Xu",
+   "Liying Cao",
+   "Helong Yu",
+   "XIAO Yonggui",
+   "Kai Li",
+   "Yuntao Ma"
+  ],
+  "venue": "Smart Agricultural Technology",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.1016/j.atech.2026.102789",
+   "https://doaj.org/article/3e13ab29c72e41718f600382d7ba58cf"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Robotics",
+   "Computer vision"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://zenodo.org/records/24554580",
+    "kinds": [
+     "data"
+    ],
+    "source": "Zenodo (linked to DOI)",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.5281/zenodo.24782151",
+  "doi": "10.5281/zenodo.24782151",
+  "arxiv": null,
+  "title": "Ai Bsed Plant Disease Detection",
+  "date": "2026-12-03",
+  "abstract": "This research paper presents a Plant Disease Detection system using Deep Learning and Convolutional Neural Networks (CNN). The proposed system aims to identify plant leaf diseases by analyzing images of leaves and classifying them into different disease categories. The system uses image processing and a trained deep learning model to detect plant diseases from leaf images. It is designed to support early disease identification and help improve agricultural productivity. This work describes the system architecture, dataset, model methodology, implementation, and experimental results. The project demonstrates the application of Artificial Intelligence and Deep Learning in smart agriculture.",
+  "authors": [
+   "Sahil Sahil Shaikh"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "pdf": [
+   "https://zenodo.org/records/24782152/files/Ai%20based%20plant%20disease%20detection%20research%20paper%200.1.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24782151",
+   "https://doi.org/10.5281/zenodo.24782152"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://www.kaggle.com/datasets",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1007/s44163-026-02810-y",
+  "doi": "10.1007/s44163-026-02810-y",
+  "arxiv": null,
+  "title": "Predicting global cereal and legume crop yields under climate change using ensemble machine learning",
+  "date": "2026-12-01",
+  "abstract": "Climate change threatensfood security through rising temperatures, precipitation variability, and elevated CO₂ levels, directly affecting the yields of wheat, maize, rice, and soybean. This study applied ensemble machine learning to a harmonized dataset of 3,420 simulations from 202 studies across 91 countries, using climate and adaptation variables after removing metadata and leakage-prone variables. Eleven algorithms were evaluated using five-fold cross-validation. Random Forest achieved the highest predictive accuracy (CV R² = 0.871 ± 0.027), substantially outperforming linear baselines (R² ≈ 0.20) and neural network approaches (R² = 0.385). Permutation importance confirmed precipitation and temperature as the dominant climate predictors. Scenario-stratified evaluation revealed a systematic decline in accuracy with increasing emission severity, from R² = 0.974 under the low-emission Representative Concentration Pathway (RCP2.6) to R² = 0.892 under the high-emission pathway (RCP 8.5). Rice demonstrated the greatest yield resilience across scenarios, while soybeans showed the highest vulnerability. Fertilizer applications and optimized planting dates produced statistically significant yield improvements ( p < 0.001). However, group-aware validation (GroupKFold by study and by country) revealed substantially weaker predictive performance for unseen studies and unseen countries than the near-perfect fit implied by the random-split results, indicating that strong performance on",
+  "authors": [
+   "N.N. Pathak",
+   "Shashikant Rai",
+   "Sunil Gupta",
+   "Sonali Vyas",
+   "Adnène Arbi"
+  ],
+  "venue": "Discover Artificial Intelligence",
+  "pdf": [
+   "https://link.springer.com/content/pdf/10.1007/s44163-026-02810-y.pdf",
+   "https://link.springer.com/content/pdf/10.1007/s44163-026-02810-y.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1007/s44163-026-02810-y",
+   "https://doi.org/10.1007/s44163-026-02810-y"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/rsm2023005-coder/Climate-Driven-Crop-Yield-",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-08-03"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.5281/zenodo.24713336",
+  "doi": "10.5281/zenodo.24713336",
+  "arxiv": null,
+  "title": "Optimizing Pesticide Use in Tomato Crops Using Predictive Machine Learning Models",
+  "date": "2026-12-01",
+  "abstract": "Spraying chemicals before the disease has been identified raises production costs, leaves residues behind and encourages resistance in pathogen populations. This paper describes a software-only decision-support prototype that infers which disease is affecting a tomato plant from five values a grower can observe or measure directly, namely temperature, humidity, soil pH, leaf colour and whether spots are present, and then links a pesticide recommendation to that diagnosis. Logistic Regression, a Decision Tree, a Support Vector Machine and a Random Forest were trained on a labelled table of 3,756 records covering ten disease classes, and they were compared on a stratified hold-out set of 752 records and through five-fold cross-validation. Every classifier scored 100 percent on every metric, so the comparison cannot rank them. A 200-tree Random Forest was chosen for deployment because it provides a vote-based confidence figure and feature importances. A Flask dashboard shows the predicted disease, the share of trees voting for it, a rule-based risk score, and a suggested product, dose and target organism, and it says clearly when spraying is unnecessary. Feature importance shows that leaf colour and spot presence carry almost all of the predictive information, and these two fields alone are enough to separate the classes in the data. We therefore read the flawless scores as a result of a clean, highly separable table and not as proof of accuracy in the field. The recommendation ",
+  "authors": [
+   "Bhagyashree",
+   "Ganashree K R",
+   "Saniya C",
+   "Mounisha H S",
+   "Suguna M K"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "pdf": [
+   "https://zenodo.org/records/24713337/files/122129_Formatted.pdf",
+   "https://zenodo.org/records/24713337/files/122129_Formatted.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24713337",
+   "https://doi.org/10.5281/zenodo.24713336",
+   "https://doi.org/10.5281/zenodo.24713337"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://doi.org/10.5281/zenodo.24713337​",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1016/j.future.2026.108948",
+  "doi": "10.1016/j.future.2026.108948",
+  "arxiv": null,
+  "title": "Next-gen crop management: joint estimation of transpiration and stomatal conductance for digital twin-driven irrigation",
+  "date": "2026-11-28",
+  "abstract": "Rising food demand and diminishing freshwater make efficient greenhouse irrigation critical. Conventional soil-based strategies rely on reactive measurements that miss nonlinear plant water needs, causing over-irrigation, nutrient leaching, and delayed stress detection. This work proposes a data-driven Cyber-Physical System architecture featuring a discrete-time, Digital Twin-oriented estimator for predictive, plant-centered irrigation decisions. Rather than a full controller, the estimator acts as a structured module with explicit inputs, physiological outputs, and physical–cyber synchronization. Its lightweight predictive core combines a Transformer processing 96-step meteorological sequences, an autoregressive static-fusion layer, and a Multi-Task Learning head to jointly estimate canopy transpiration ( 𝐸 ⁢ 𝑇 ) and stomatal conductance ( 𝑔 𝑠 ). The architecture is validated on tomato plants ( Solanum lycopersicum ) monitored under four water-deficit levels using a high-throughput gravimetric phenotyping platform. A seven-group ablation study isolates the contribution of each design choice and shows that inter-day physiological memory is the dominant factor, while a comparison against classical regressors indicates that regularised linear models remain competitive in point accuracy on a dataset of this size; the proposed model is put forward for its compactness, differentiability and joint multi-output estimation rather than for absolute regression accuracy. As a single-gre",
+  "authors": [
+   "Ilenia Ficili",
+   "Giuseppe Tricomi",
+   "Maurizio Giacobbe",
+   "Antonio Puliafito"
+  ],
+  "venue": "Future Generation Computer Systems",
+  "pdf": [],
+  "landing": [
+   "https://doi.org/10.1016/j.future.2026.108948",
+   "https://doi.org/10.1016/j.future.2026.108948"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/ileniaficili/AR-Transformer-DT",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-11-11"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-83158-2",
+  "doi": "10.1038/s41598-026-83158-2",
+  "arxiv": null,
+  "title": "Multi-attentive deep learning and bio-inspired optimization for enhanced plant disease identification",
+  "date": "2026-12-02",
+  "abstract": "Plant diseases reduce yield and quality long before losses become visible at harvest, which makes early image-based screening useful in practice. This study formulates leaf screening as a binary Healthy versus Diseased decision on a PlantVillage subset of Pepper, Potato and Tomato images drawn from 15 crop-disease categories. The 15 source labels are kept only as metadata for tracing errors. The Artificial Algae Optimized Multi-Attentive Recurrence Network (AAO-MARN) proceeds in four steps. CLAHE normalises local contrast. SLIC superpixels grouped by K-means isolate a candidate lesion region. VGG16 turns the image into a 7 × 7 grid of 49 spatial tokens. Finally, multi-head attention and a bidirectional recurrent layer read the tokens and produce the decision. A Grasshopper Optimisation Algorithm (GOA) selects feature channels through a thresholded binary mask with an explicit 32–256 cardinality repair, and Artificial Algae Optimisation (AAO) tunes the hyper-parameters. Both use validation data only. All test figures refer to a single locked partition of 3,408 images (1,079 Healthy, 2,329 Diseased). On this partition AAO-MARN reached 97.92% accuracy (95% CI 97.42–98.42), 97.85% balanced accuracy, 98.92% precision, 98.02% recall, 98.47% F1-score, an MCC of 0.9522 and an ROC-AUC of 0.9982 (95% CI 0.9970–0.9994). Across five seeds its mean accuracy was 97.92 ± 0.31%, significantly above the CNN, CNN-RF and MobileNetV2 references (Welch p ≤ 1.7 × 10⁻⁴). The claims are limited to w",
+  "authors": [
+   "D. Mohan",
+   "M. S. Girija"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-83158-2_reference.pdf",
+   "https://www.nature.com/articles/s41598-026-83158-2_reference.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-83158-2",
+   "https://doi.org/10.1038/s41598-026-83158-2"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/dmohan12340-create/AAO-MARN-Reproducibility",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-08-11"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.3389/fpls.2026.1982295",
+  "doi": "10.3389/fpls.2026.1982295",
+  "arxiv": null,
+  "title": "Joint-native adaptation of a generative vision backbone for direct crop-weed segmentation in intelligent phytoprotection",
+  "date": "2026-12-01",
+  "abstract": "Introduction Reliable crop–weed maps provide a perception input for intelligent phytoprotection, but red–green–blue (RGB) mask generation retains image-generation operations after the target classes are fixed. Methods We introduce Joint-Native Dense Adaptation (JNDA), which jointly optimizes a rank-8 task low-rank adaptation (LoRA) and a 99,072-parameter token-local head while keeping the FLUX.2 [klein] 4B Base and variational autoencoder frozen. One encoding and one transformer forward produce direct three-class logits. We evaluated JNDA in a PhenoBench discovery study and a five-seed, recording-session-disjoint CropAndWeed replication. Results On the primary CropAndWeed partition, JNDA achieved a mean intersection over union (mIoU) of 0.8452, compared with 0.5205 for frozen readout and 0.7334 for the RGB-mask route. A matched-origin control supported the contribution of joint adapter–head updating. Additional controls extended this evidence: with the same stronger spatial head, joint updating exceeded frozen-backbone head-only training by 12.52 mIoU percentage points (95% confidence interval [10.28, 15.32]) on the three-seed supplementary comparison. JNDA remained close to SegFormer-B2 in observed five-seed mean mIoU (0.8452 versus 0.8415), although the prespecified superiority criterion was not met. UPerNet–ConvNeXt-Tiny achieved 0.8677, exceeding JNDA by 2.25 percentage points. Detailed evaluation identified weed-boundary and small-region recall trade-offs, and inference ",
+  "authors": [
+   "Dinghao Chen",
+   "Haoji Guo",
+   "Wen Liu",
+   "Li Li"
+  ],
+  "venue": "Frontiers in Plant Science",
+  "pdf": [
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1982295/pdf",
+   "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2026.1982295/pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.3389/fpls.2026.1982295",
+   "https://doi.org/10.3389/fpls.2026.1982295",
+   "https://doaj.org/article/c9cedc98355c4d8696b24480428f9807"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/cropandweed/cropandweed-dataset",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 141,
+    "license": "NOASSERTION",
+    "updated": "2023-04-22"
+   },
+   {
+    "url": "https://github.com/PRBonn/phenobench",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 40,
+    "license": "NOASSERTION",
+    "updated": "2023-07-28"
+   },
+   {
+    "url": "https://github.com/ChenDH9/JNDA",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-10-24"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.3390/eng7120694",
+  "doi": "10.3390/eng7120694",
+  "arxiv": null,
+  "title": "Masked Pooling for Plant Disease Classification: A Laboratory Gain That Disappeared with a Clean Test and Did Not Transfer to the Field",
+  "date": "2026-12-02",
+  "abstract": "Masked Global Average Pooling (Masked GAP) averages features only over a segmented leaf and is expected to stop plant disease classifiers from using the background. In a per-species Mixture-of-Experts system trained with Domain Randomization, our first evaluation showed gains of up to +7.50 percentage points (pp), strongly related to the residual cross-distribution gap Δ. An audit then found that 74.4% of the Masked GAP test files had been used in training. We repeated the comparison with a split by source photograph, one recipe for both models, three seeds and paired confidence intervals. The gain disappeared, at −0.18 pp [−0.28,−0.08] on unseen leaves, helping in none of nine species. The Δ–gain relation vanished in the laboratory (r=−0.23, p=0.50), and in the field, it equals what their arithmetic coupling gives by itself (r=−0.76 against −0.79, p=0.71). On PlantDoc, the mean change was −1.63 pp [−3.55,+0.30]; the two effects that survive correction occur in species with healthy leaves only. End-to-end field accuracy was 20.8% with GAP and 20.1% with Masked GAP. On identical leaves over different backgrounds, Masked GAP reduced background use without stopping it. This laboratory pattern did not transfer to the field.",
+  "authors": [
+   "Erasmo Reyes-Ortiz",
+   "Santiago Villagrana-Barraza",
+   "Germán Díaz-Flórez",
+   "Diana I. Ortíz-Esquivel",
+   "Carlos Alberto Olvera-Olvera",
+   "Ma. Auxiliadora Araiza-Esquivel",
+   "Sodel Vázquez-Reyes",
+   "Perla Velasco-Elizondo",
+   "Héctor A. Guerrero-Osuna",
+   "Ma. del Rosario Martínez-Blanco"
+  ],
+  "venue": "Eng—Advances in Engineering",
+  "pdf": [
+   "https://www.mdpi.com/2673-4117/7/12/694/pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.3390/eng7120694"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Model merging and weight-space editing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://zenodo.org/records/23963703",
+    "kinds": [
+     "data"
+    ],
+    "source": "Zenodo (linked to DOI)",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1016/j.eswa.2026.135234",
+  "doi": "10.1016/j.eswa.2026.135234",
+  "arxiv": null,
+  "title": "BenchSeg: A densely annotated dataset and benchmark for multi-view food video segmentation",
+  "date": "2026-11-26",
+  "abstract": "Food image segmentation is a critical task for dietary analysis, enabling accurate estimation of food volume and nutrients. However, current methods suffer from limited multi-view data and poor generalization to new viewpoints. We introduce BenchSeg, a novel multi-view food video segmentation dataset and benchmark. BenchSeg aggregates 55 dish scenes (from Nutrition5k, Vegetables & Fruits, MetaFood3D, and FoodKit) with 25,284 meticulously annotated frames, capturing each dish under free 360 ∘ camera motion. BenchSeg is large in dense per-frame annotation volume rather than in cuisine or scene-type diversity, and it targets multi-view and free-motion evaluation with cross-dataset and cross-viewpoint comparison within these existing collections, rather than broader food-scene or cuisine-level generalization. We evaluate a diverse set of 35 segmentation configurations (e.g., SAM-based, transformer, CNN, and large multimodal) on the existing FoodSeg103 dataset and evaluate them (alone and combined with video-memory modules) on BenchSeg. Quantitative and qualitative results demonstrate that while standard image segmenters degrade sharply under novel viewpoints, memory-augmented methods maintain temporal consistency across frames. Our best model, the combination SeTR-MLA+SAM3 (SeTM+S3), attains the highest mean mAP across the four partitions (95.44%) and is competitive with the strong FoodMem baseline (95.20%), while matching its best-in-class temporal stability, offering new insigh",
+  "authors": [
+   "Ahmad AlMughrabi",
+   "Guillermo Rivo",
+   "Farid Al-Areqi",
+   "Carlos Jiménez-Farfán",
+   "Umair Haroon",
+   "Hyunjun Jung",
+   "Benjamin Busam",
+   "Ricardo Marques",
+   "Petia I. Radeva"
+  ],
+  "venue": "Expert Systems with Applications",
+  "pdf": [
+   "https://arxiv.org/pdf/2601.07581"
+  ],
+  "landing": [
+   "https://doi.org/10.1016/j.eswa.2026.135234",
+   "https://hdl.handle.net/2445/233409",
+   "http://arxiv.org/abs/2601.07581"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/GCVCG/BenchSeg",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-12-02"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.5281/zenodo.24713986",
+  "doi": "10.5281/zenodo.24713986",
+  "arxiv": null,
+  "title": "Which Nutri-Score? Separating Product Data Revisions from Algorithm Revisions on Open Food Facts, 2017 to 2026. With Implications for Machine Learning on Nutrition Labels",
+  "date": "2026-12-01",
+  "abstract": "The scientific update of the Nutri-Score front-of-pack label was designed in 2022 and 2023, and many studies and machine-learning models rely on grades taken from the open Open Food Facts database. When the grades of the same products differ between two snapshots of this database, the difference can come from a new version of the algorithm or from revised product data, and the two sources are usually confounded. We separate them with a 2 x 2 factorial design that crosses the product data (2017 or 2026 export) with the algorithm (initial or 2023 version) on a cohort of 36,592 products sold in France in 2017, matched by barcode in 2026 and eligible for scoring in both exports. All grades are recomputed with the same harmonised rules, and the protocol, including all contrasts, thresholds and robustness checks, was frozen before any main result was computed. Under these rules, the share of products graded A or B decreases from 30.3% to 21.1% between the two data vintages and algorithm versions. A symmetric decomposition attributes -11.2 percentage points (pp) to the algorithm revision and +2.1 pp to the revision of the product data, with an interaction below 1 pp that is not robust. The algorithm effect is similar on both datasets (-11.6 pp on 2026 data and -10.9 pp on 2017 data). In our specification, neutralising the fibre values that Open Food Facts estimates from ingredient lists lowers the data part by 0.24 pp. Our recomputed grades agree with those computed by Open Food Fac",
+  "authors": [
+   "Khoty Wolie"
+  ],
+  "venue": "Zenodo (CERN European Organization for Nuclear Research)",
+  "pdf": [
+   "https://zenodo.org/records/24713987/files/Wolie_2026_nutriscore_data_algorithm_revisions_preprint.pdf",
+   "https://zenodo.org/records/24713987/files/Wolie_2026_nutriscore_data_algorithm_revisions_preprint.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.5281/zenodo.24713986",
+   "https://doi.org/10.5281/zenodo.24713986",
+   "https://doi.org/10.5281/zenodo.24713987"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/Khoty-WOLIE/nutriscore-data-algorithm-revisions",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-11-30"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.21203/rs.3.rs-11910780/v1",
+  "doi": "10.21203/rs.3.rs-11910780/v1",
+  "arxiv": null,
+  "title": "Towards Scalable Operational Wheat Mapping: A Geo-AI Approach Integrating Sampling Strategies, and Spatial Validation Using Satellite Time Series",
+  "date": "2026-12-01",
+  "abstract": "Applicability for remote sensing analytics as operational crops estimation system remained under question in spite of significant research. It requires representative ground data, and classifiers for reliable early season estimations. With lack publicly available ground information in Pakistan, this study leveraged ground data of the Asian Development Bank (ADB) for Rabi 2022-23 with time series six monthly Sentinel-2 employing five machine-learning (ML) and four deep-learning (DL) classifiers to analyze five relevant modules of sampling strategies, spectral bands combinations, district-level accuracy, seasonal observation windows, and province-scale inference. Results showed minimal accuracy variation among classifiers due to training to testing ratios (0.4–1.1 percentage points (pp)), replicated random point splits (0.22 to 0.98 pp), and spatial-block splitting (0.04 to 0.62 pp). DL networks using only visible bands achieved 96.16–96.40% accuracy, exceeding the 95.77% achieved by random forest (RF) using six bands combination of RGB-NIR, NDVI and NDW. District level accuracy ranged from 89.4–99.8% and was strongly associated with spectral separability (Spearman’s ρ = 0.96), rather than sample size. Incremental seasonal observations substantially improved accuracy for November to February, accuracy increased by 19.0 pp for RF (75.17 to 94.18%) and 18.5 pp for the Transformer (75.96 to 94.48%). Further extending observations to April showed marginal gains. Full-scale inferenc",
+  "authors": [
+   "Obaid-ur Rehman",
+   "Sajid Ghuffar",
+   "Rana Ahmad Faraz Ishaq",
+   "Shabana Ramzan"
+  ],
+  "venue": "Research Square",
+  "pdf": [
+   "https://www.researchsquare.com/article/rs-11910780/latest.pdf",
+   "https://www.researchsquare.com/article/rs-11910780/latest.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.21203/rs.3.rs-11910780/v1",
+   "https://doi.org/10.21203/rs.3.rs-11910780/v1"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/obaidurrehman585/adb_wheat_classifiaction",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-11-29"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2612.01210",
+  "doi": "10.48550/arxiv.2612.01210",
+  "arxiv": null,
+  "title": "Multilingual Bulls & Cows: Large Language Models Play Worse Than a Simple Algorithmic Policy",
+  "date": "2026-12-01",
+  "abstract": "Interactive benchmarks score whether a model finished a task and ignore the quality of the decisions that got it there. We introduce a multilingual Bulls & Cows environment (BaC-77) in which the two can be separated: the set of legal guesses equals the set of possible answers, finite and known, so the move with the highest expected information is computable by enumeration at every turn. Feedback reports only how many letters are correct and how many misplaced, never which. It is played in 77 languages over 305 language-word-length cells, spanning six script types. We score the information a player discards, in bits, against that greedy one-step optimum, as decision quality $η$ and a per-episode near-optimality rate. Across 8 models from 5 vendors, the best reaches $η= 0.641$ and plays within one bit of that optimum in just 9.9% of episodes. No model, at any reasoning setting, has played a single episode without wasting information. Every one falls below a simple algorithmic policy that guesses at random among the words consistent with the feedback ($η= 0.774$), which also wins on the measures that made the environment look solved: 95% of episodes in 6.2 turns, against the best model's 87% in 8.8. The models lose by guessing outside the vocabulary and by contradicting feedback they were given. Among consistent words, they choose better than chance.",
+  "authors": [
+   "Dmitrii Khizbullin",
+   "David R. Pugh"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2612.01210",
+   "https://arxiv.org/pdf/2612.01210"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2612.01210",
+   "https://arxiv.org/abs/2612.01210"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/dmitrii-khizbullin/bulls_and_cows_77",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-12-03"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-82447-0",
+  "doi": "10.1038/s41598-026-82447-0",
+  "arxiv": null,
+  "title": "YOLOv11 with channel-spatial dual-branch attention identifies laboratory consumables in veterinary training rooms",
+  "date": "2026-12-01",
+  "abstract": "Addressing the issues of low manual identification efficiency and high error rates in the livestock and veterinary training room due to the wide variety, similar shapes, and dense stacking of laboratory consumables, this paper designs and builds a YOLOv11-based object detection model. By introducing a dual-branch attention mechanism and designing a Channel-Spatial Dual-Branch Attention (CS-DBA) module, the model enhances feature representation from both channel attention and spatial attention dimensions. Subsequently, a multi-scale feature fusion module is designed to strengthen cross-layer interaction between shallow details and deep semantic information. On this basis, Content-Aware ReAssembly of Features (CARAFE) is constructed to replace traditional nearest neighbor interpolation, aiming to reduce feature loss. Additionally, the CIoU bounding box regression loss function is adopted (replacing the DIoU baseline) to enhance localization accuracy. Experimental verification is conducted on a self-built dataset of livestock and veterinary training consumables (15 categories, 8620 images). The results show that the improved model achieves an mAP@0.5 of 0.792 at 74.8 FPS, which is 9.4% points higher than the YOLOv11s baseline. In a transfer-learning evaluation on the COCO dataset, the mAP@0.5 reaches 0.672, which is 0.7% points higher than the baseline and outperforms mainstream methods such as Faster R-CNN, SSD, and YOLOv5s/v8s/v10s. Ablation experiments verify the independent ",
+  "authors": [
+   "Xing Han",
+   "Hongyan Meng",
+   "Xian Li",
+   "Honggan Wei",
+   "Mingwang Tan"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-82447-0_reference.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-82447-0"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://doi.org/10.5281/zenodo.24385393",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://zenodo.org/records/24385393",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1016/j.imavis.2026.106279",
+  "doi": "10.1016/j.imavis.2026.106279",
+  "arxiv": null,
+  "title": "Beyond humans: Multispecies animal face recognition using transfer learning",
+  "date": "2026-11-30",
+  "abstract": "Individual animal recognition is essential for finding lost pets, tracking endangered species, and managing livestock. Traditional methods (collars, tattoos, ear tags, microchips) are invasive or easy to counterfeit, whereas remote facial recognition offers a safe, non-invasive alternative. The main obstacle to this solution is that the existing datasets of animal face images are not large enough to train modern deep learning architectures from scratch. As a proposed solution, the authors investigated transfer learning using pre-trained models: FaceNet (trained on human faces) and Vision Transformer (ViT, pre-trained on generic ImageNet categories). Tests were conducted on three species sharing a similar facial structure but with decreasing image quality: dogs, cattle, and endangered primates. The results are encouraging. With dogs, the best proposed model achieved the best performance. ViT outperformed the state of the art (SOTA) with a verification accuracy of 96.8% and a Rank-1 identification rate of 84.34%. Also with cattle, ViT results outperformed current SOTA. With primates, the results were acceptable, but variable across animal classes (three subsets of primates) and tasks (verification and identification), and did not consistently outperform SOTA.",
+  "authors": [
+   "Maria Marsico",
+   "Anil K. Jain",
+   "Annalaura Miglino"
+  ],
+  "venue": "Image and Vision Computing",
+  "pdf": [
+   "https://arxiv.org/pdf/2606.09353"
+  ],
+  "landing": [
+   "https://doi.org/10.1016/j.imavis.2026.106279",
+   "https://arxiv.org/abs/2606.09353"
+  ],
+  "domains": [
+   "Livestock and aquaculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/timesler/facenet-pytorch",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 5178,
+    "license": "MIT",
+    "updated": "2025-09-16"
+   }
+  ],
+  "checked": "2026-12-06",
+  "status": "auto-detected"
  }
 ]

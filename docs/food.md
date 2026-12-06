@@ -1,11 +1,15 @@
 # Food: AI studies with open code, data or model weights
 
-68 studies, newest first. Last updated 2026-12-01. [Back to overview](../README.md)
+72 studies, newest first. Last updated 2026-12-06. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Which Nutri-Score? Separating Product Data Revisions from Algorithm Revisions on Open Food Facts, 2017 to 2026. With Implications for Machine Learning on Nutrition Labels](https://doi.org/10.5281/zenodo.24713986) | Khoty Wolie | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Khoty-WOLIE/nutriscore-data-algorithm-revisions) | auto |
+| 2026 | [Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages.](https://doi.org/10.1038/s41467-026-79234-w) | Schreurs M | Machine learning and deep learning | ✅ |  |  | [DOI](https://doi.org/10.5281/zenodo.19594680) | auto |
 | 2026 | [Sheep Rapidly Learn to Follow a Drone to Food Rewards](https://doi.org/10.1002/ece3.74752) | Lucia Pedrazzi | Robotics | ✅ |  |  | [GitHub](https://github.com/luciapedrazzi/Sheep-rapidly-learn-to-follow-a-drone-to-food-rewards) | auto |
 | 2026 | [Limited utility of diet quality scores in anthropometric prediabetes and diabetes screening models.](https://doi.org/10.1038/s44482-026-00061-3) | Yoo D | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/udaniel/MEDWACS-HEI) | auto |
+| 2026 | [Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study](https://doi.org/10.48550/arxiv.2611.38305) | Iurii Savvateev | Large language models | ✅ |  |  | [GitHub](https://github.com/IuriiSavvateev/Nash_equilbirum_with_LLMs) | auto |
+| 2026 | [BenchSeg: A densely annotated dataset and benchmark for multi-view food video segmentation](https://doi.org/10.1016/j.eswa.2026.135234) | Ahmad AlMughrabi | Computer vision, Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/GCVCG/BenchSeg) | auto |
 | 2026 | [Interpretable Ensemble Learning for Multiclass Odor Prediction of Food Flavor Compounds: From Molecular Structure to Sensory Evaluation](https://doi.org/10.21203/rs.3.rs-11531512/v1) | Mingxia Zhao | Machine learning and deep learning | ✅ |  |  | [Zenodo](https://zenodo.org/records/22932520) | auto |
 | 2026 | [Food Volatile Organic Compounds Safety Monitoring: Structure-Guided Identification of Olfactory-Related Proteins](https://doi.org/10.26599/fshw.2026.9251225) | Shang-Hua Liu | Machine learning and deep learning, Protein language models | ✅ | ✅ |  | [GitHub](https://github.com/LiuSH0402/OlfClass) | auto |
 | 2026 | [SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health](https://doi.org/10.48550/arxiv.2611.29988) | Chaitanya Kumar Reddy Pallerla | Large language models, Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ |  |  | [GitHub](https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition) | auto |

@@ -1,11 +1,13 @@
 # Open releases by technology
 
-Last updated 2026-12-01. [Back to overview](../README.md)
+Last updated 2026-12-06. [Back to overview](../README.md)
 
-## Large language models (60)
+## Large language models (62)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Multilingual Bulls & Cows: Large Language Models Play Worse Than a Simple Algorithmic Policy](https://doi.org/10.48550/arxiv.2612.01210) | Dmitrii Khizbullin | Large language models | ✅ |  |  | [GitHub](https://github.com/dmitrii-khizbullin/bulls_and_cows_77) | auto |
+| 2026 | [Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study](https://doi.org/10.48550/arxiv.2611.38305) | Iurii Savvateev | Large language models | ✅ |  |  | [GitHub](https://github.com/IuriiSavvateev/Nash_equilbirum_with_LLMs) | auto |
 | 2026 | [Knowledge compression and knowledge graph-based retrieval-augmented generation for large language models in dairy cow precision feeding](https://doi.org/10.21203/rs.3.rs-11663290/v1) | Bowen Li | Large language models, Retrieval-augmented generation and knowledge graphs | ✅ | ✅ |  | [GitHub](https://github.com/l2933734202-jpg/-) | auto |
 | 2026 | [SHAKTI: Evidence-Grounded Conversational AI for Nutrition and Health](https://doi.org/10.48550/arxiv.2611.29988) | Chaitanya Kumar Reddy Pallerla | Large language models, Retrieval-augmented generation and knowledge graphs, Hallucination detection | ✅ |  |  | [GitHub](https://github.com/Chaitanya-Pallerla/shakti-rag-nutrition) | auto |
 | 2026 | [AgriManager: A Framework and Benchmark for LLM-RL Generalization in Agricultural Management](https://doi.org/10.48550/arxiv.2611.28844) | Chi Gui | Large language models, Machine learning and deep learning | ✅ |  | ✅ | [GitHub](https://github.com/AgriManager-Framework/AgriManager)<br>[agrimanager-framework.github.io](https://agrimanager-framework.github.io/) | auto |
@@ -67,10 +69,11 @@ Last updated 2026-12-01. [Back to overview](../README.md)
 | 2023 | [Large language models as sous chefs: Revising recipes with GPT-3](https://doi.org/10.48550/arXiv.2306.13986) | Hwang | Large language models | ✅ |  |  | [GitHub](https://github.com/manestay/project2-complex-tasks) (not accessible) | ✔ verified |
 | 2023 | [ChatAgri: Exploring potentials of ChatGPT on cross-linguistic agricultural text classification](https://doi.org/10.48550/arXiv.2305.15024) | Zhao | Large language models, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/albert-jin/agricultural_textual_classification_ChatGPT) | ✔ verified |
 
-## Vision-language models (23)
+## Vision-language models (24)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning](https://doi.org/10.48550/arxiv.2612.00853) | Risa Shinoda | Vision-language models |  | ✅ |  | [dahlian00.github.io](https://dahlian00.github.io/GROWPage/) | auto |
 | 2026 | [AgriTriageRS: A VLM-Guided Early-Season Crop Planting Triage from Satellite Time Series](https://doi.org/10.47852/bonviewaia620211095) | Md Tahmid Rashid | Vision-language models |  | ✅ |  | [osf.io](https://osf.io/edka6/?view_only=2ad967336e904a91993a0507353ba90a)<br>[osf.io](https://osf.io/edka6/?view_only=2ad9) | auto |
 | 2026 | [pxGPT: a schema-constrained multimodal large language model framework for plant phenotyping](https://doi.org/10.1093/bioinformatics/btag781) | Po-Xing Zheng | Large language models, Vision-language models, Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/YaoChengLab/pxgpt)<br>[DOI](https://doi.org/10.5281/zenodo.22931745)<br>[DOI](https://doi.org/10.5281/zenodo.22907554) | auto |
 | 2026 | [iPheno: A novel dual-aware vision-language model for multi-task fine-scale crop phenotyping](https://doi.org/10.1016/j.xplc.2026.102096) | Fu | Vision-language models |  | ✅ |  | [Hugging Face](https://huggingface.co/datasets/AI4Bread/iPheno-120K) | ✔ verified |
@@ -130,12 +133,14 @@ Last updated 2026-12-01. [Back to overview](../README.md)
 
 No study with an open release yet.
 
-## Robotics (24)
+## Robotics (26)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video](https://doi.org/10.48550/arxiv.2612.01640) | Javed Ahmad | Robotics | ✅ |  |  | [deepplants.github.io](https://deepplants.github.io/agromap3d/) | auto |
 | 2026 | [Sheep Rapidly Learn to Follow a Drone to Food Rewards](https://doi.org/10.1002/ece3.74752) | Lucia Pedrazzi | Robotics | ✅ |  |  | [GitHub](https://github.com/luciapedrazzi/Sheep-rapidly-learn-to-follow-a-drone-to-food-rewards) | auto |
 | 2026 | [Aerial imagery and deep learning accurately estimate maize foliar disease severity](https://doi.org/10.1002/ppj2.70122) | Cole H Hammett | Robotics, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/gagelab/uav4slb) | auto |
+| 2026 | [A semi-supervised wheat ear detection method based on self-adaptive threshold and pseudo-label filtering](https://doi.org/10.1016/j.atech.2026.102789) | Xiao Ma | Robotics, Computer vision |  | ✅ |  | [Zenodo](https://zenodo.org/records/24554580) | auto |
 | 2026 | [Rail-Guided IoT Imaging System for Leaf-Level Monitoring in Small-Scale Citrus Plots](https://doi.org/10.14445/23488549/ijece-v13i10p101) | José Fabián Huamaní Zegarra | Robotics, Computer vision, Quantization and edge deployment | ✅ | ✅ | ✅ | [GitHub](https://github.com/Jusepepe/citrus-monitoring) | auto |
 | 2026 | [UAV-Based Computer Vision for Cattle Detection and Feed Bunk Spatial Analysis](https://doi.org/10.48550/arxiv.2611.08928) | Pedro Oliveira Torrente | Robotics, Computer vision | ✅ | ✅ |  | [GitHub](https://github.com/EvertonTetila/NelloreBeefCattleDataset) ★2 | auto |
 | 2026 | [Agibot: An Open-Source Modular Swerve-Drive Robot Platform for Agricultural Robotics Research and Education](https://doi.org/10.48550/arxiv.2611.10235) | Moeen Ul Islam | Robotics | ✅ |  | ✅ | [moeen14.github.io](https://moeen14.github.io/agibot-homepage/)<br>[Hugging Face](https://huggingface.co/moeen14/argus-omnimotus-vision-models) | auto |
@@ -159,12 +164,16 @@ No study with an open release yet.
 | 2020 | [An Automated Framework for Plant Detection Based on Deep Simulated Learning from Drone Imagery](https://doi.org/10.3390/rs12213521) | Benyamin Hosseiny | Robotics, Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Benyaminhosseiny/NSDL4EO) ★11 | auto |
 | 2019 | [Transfer learning between crop types for semantic segmentation of crops versus weeds in precision agriculture](https://doi.org/10.1002/rob.21869) | Petra Bosilj | Robotics, Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/pbosilj/veg-seg) | auto |
 
-## Computer vision (46)
+## Computer vision (50)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [YOLOv11 with channel-spatial dual-branch attention identifies laboratory consumables in veterinary training rooms](https://doi.org/10.1038/s41598-026-82447-0) | Xing Han | Computer vision | ✅ | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.24385393)<br>[Zenodo](https://zenodo.org/records/24385393) | auto |
 | 2026 | [Reliable cherry leaf disease classification using hybrid dual-pooling CNN with confidence calibration and statistical validation](https://doi.org/10.3389/fpls.2026.1909741) | Jasbir Singh Saini | Computer vision, Machine learning and deep learning |  | ✅ |  | [kaggle.com](https://www.kaggle.com/datasets/) | auto |
 | 2026 | [Morphology-aware Tomato Leaf Disease Classification Using Differentiable Voronoi Graph Tokenization Framework](https://doi.org/10.22266/ijies2026.1130.64) | Gopalkrishna Mamatha | Computer vision, Machine learning and deep learning |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.22641578) | auto |
+| 2026 | [Beyond humans: Multispecies animal face recognition using transfer learning](https://doi.org/10.1016/j.imavis.2026.106279) | Maria Marsico | Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/timesler/facenet-pytorch) ★5178 | auto |
+| 2026 | [BenchSeg: A densely annotated dataset and benchmark for multi-view food video segmentation](https://doi.org/10.1016/j.eswa.2026.135234) | Ahmad AlMughrabi | Computer vision, Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/GCVCG/BenchSeg) | auto |
+| 2026 | [A semi-supervised wheat ear detection method based on self-adaptive threshold and pseudo-label filtering](https://doi.org/10.1016/j.atech.2026.102789) | Xiao Ma | Robotics, Computer vision |  | ✅ |  | [Zenodo](https://zenodo.org/records/24554580) | auto |
 | 2026 | [Cattle posture recognition in complex farm environments with real-time edge deployment.](https://doi.org/10.1371/journal.pone.0357974) | Ju S | Computer vision, Machine learning and deep learning, Quantization and edge deployment |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.21776172) | auto |
 | 2026 | [Automated detection and classification of morphologically similar weevil species using AI for precision pest monitoring](https://doi.org/10.64898/2026.11.17.767224) | Adama R. Tukuli | Computer vision, Quantization and edge deployment | ✅ |  | ✅ | [Hugging Face](https://huggingface.co/spaces/adamartukuli/RRWIT)<br>[GitHub](https://github.com/adama960/A-Weevil-Identification-Tool-RRWIT-) | auto |
 | 2026 | [Comparison of the Unrest Index with Tracker-Derived Travel Distance and Optical Flow in Broiler Videos](https://doi.org/10.3390/ani16223653) | Igor Cristian Hubner | Computer vision | ✅ |  |  | [GitHub](https://github.com/siriani/unrest-index-hausdorff-percentile) | auto |
@@ -210,16 +219,27 @@ No study with an open release yet.
 | 2020 | [An Automated Framework for Plant Detection Based on Deep Simulated Learning from Drone Imagery](https://doi.org/10.3390/rs12213521) | Benyamin Hosseiny | Robotics, Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Benyaminhosseiny/NSDL4EO) ★11 | auto |
 | 2019 | [Transfer learning between crop types for semantic segmentation of crops versus weeds in precision agriculture](https://doi.org/10.1002/rob.21869) | Petra Bosilj | Robotics, Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/pbosilj/veg-seg) | auto |
 
-## Machine learning and deep learning (76)
+## Machine learning and deep learning (87)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
 | 2026 | [Adaptive generalized regressive deep convolutional reinforcement learning for crop yield prediction in smart precision farming](https://doi.org/10.1038/s41598-026-66501-5) | Preethi Preethi | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Raghudevdas/Crop) | auto |
+| 2026 | [Ai Bsed Plant Disease Detection](https://doi.org/10.5281/zenodo.24782151) | Sahil Sahil Shaikh | Machine learning and deep learning |  | ✅ |  | [kaggle.com](https://www.kaggle.com/datasets) | auto |
+| 2026 | [Multi-attentive deep learning and bio-inspired optimization for enhanced plant disease identification](https://doi.org/10.1038/s41598-026-83158-2) | D. Mohan | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/dmohan12340-create/AAO-MARN-Reproducibility) | auto |
+| 2026 | [Which Nutri-Score? Separating Product Data Revisions from Algorithm Revisions on Open Food Facts, 2017 to 2026. With Implications for Machine Learning on Nutrition Labels](https://doi.org/10.5281/zenodo.24713986) | Khoty Wolie | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Khoty-WOLIE/nutriscore-data-algorithm-revisions) | auto |
+| 2026 | [Towards Scalable Operational Wheat Mapping: A Geo-AI Approach Integrating Sampling Strategies, and Spatial Validation Using Satellite Time Series](https://doi.org/10.21203/rs.3.rs-11910780/v1) | Obaid-ur Rehman | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/obaidurrehman585/adb_wheat_classifiaction) | auto |
+| 2026 | [Predicting global cereal and legume crop yields under climate change using ensemble machine learning](https://doi.org/10.1007/s44163-026-02810-y) | N.N. Pathak | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/rsm2023005-coder/Climate-Driven-Crop-Yield-) | auto |
+| 2026 | [Optimizing Pesticide Use in Tomato Crops Using Predictive Machine Learning Models](https://doi.org/10.5281/zenodo.24713336) | Bhagyashree | Machine learning and deep learning | ✅ |  |  | [DOI](https://doi.org/10.5281/zenodo.24713337​) | auto |
+| 2026 | [Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages.](https://doi.org/10.1038/s41467-026-79234-w) | Schreurs M | Machine learning and deep learning | ✅ |  |  | [DOI](https://doi.org/10.5281/zenodo.19594680) | auto |
+| 2026 | [Joint-native adaptation of a generative vision backbone for direct crop-weed segmentation in intelligent phytoprotection](https://doi.org/10.3389/fpls.2026.1982295) | Dinghao Chen | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/cropandweed/cropandweed-dataset) ★141<br>[GitHub](https://github.com/PRBonn/phenobench) ★40<br>[GitHub](https://github.com/ChenDH9/JNDA) | auto |
 | 2026 | [Reliable cherry leaf disease classification using hybrid dual-pooling CNN with confidence calibration and statistical validation](https://doi.org/10.3389/fpls.2026.1909741) | Jasbir Singh Saini | Computer vision, Machine learning and deep learning |  | ✅ |  | [kaggle.com](https://www.kaggle.com/datasets/) | auto |
 | 2026 | [Morphology-aware Tomato Leaf Disease Classification Using Differentiable Voronoi Graph Tokenization Framework](https://doi.org/10.22266/ijies2026.1130.64) | Gopalkrishna Mamatha | Computer vision, Machine learning and deep learning |  | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.22641578) | auto |
 | 2026 | [Integrating the E3SM Land Model (ELM) and Deep Learning for Drought Forecasting](https://doi.org/10.22541/essoar.15013041/v1) | Andrew Ma | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Pabbaszadeh/Drought-Forecasting) | auto |
+| 2026 | [Beyond humans: Multispecies animal face recognition using transfer learning](https://doi.org/10.1016/j.imavis.2026.106279) | Maria Marsico | Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/timesler/facenet-pytorch) ★5178 | auto |
+| 2026 | [Next-gen crop management: joint estimation of transpiration and stomatal conductance for digital twin-driven irrigation](https://doi.org/10.1016/j.future.2026.108948) | Ilenia Ficili | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/ileniaficili/AR-Transformer-DT) | auto |
 | 2026 | [Limited utility of diet quality scores in anthropometric prediabetes and diabetes screening models.](https://doi.org/10.1038/s44482-026-00061-3) | Yoo D | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/udaniel/MEDWACS-HEI) | auto |
 | 2026 | [Aerial imagery and deep learning accurately estimate maize foliar disease severity](https://doi.org/10.1002/ppj2.70122) | Cole H Hammett | Robotics, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/gagelab/uav4slb) | auto |
+| 2026 | [BenchSeg: A densely annotated dataset and benchmark for multi-view food video segmentation](https://doi.org/10.1016/j.eswa.2026.135234) | Ahmad AlMughrabi | Computer vision, Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/GCVCG/BenchSeg) | auto |
 | 2026 | [Interpretable Ensemble Learning for Multiclass Odor Prediction of Food Flavor Compounds: From Molecular Structure to Sensory Evaluation](https://doi.org/10.21203/rs.3.rs-11531512/v1) | Mingxia Zhao | Machine learning and deep learning | ✅ |  |  | [Zenodo](https://zenodo.org/records/22932520) | auto |
 | 2026 | [Hybrid ensemble learning for precision reproductive and decision support in dairy cattle](https://doi.org/10.1038/s41598-026-79443-9) | Parham Khalifehzadeh | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/Parham-4056/diary-estrus-prediction) ★1 | auto |
 | 2026 | [Food Volatile Organic Compounds Safety Monitoring: Structure-Guided Identification of Olfactory-Related Proteins](https://doi.org/10.26599/fshw.2026.9251225) | Shang-Hua Liu | Machine learning and deep learning, Protein language models | ✅ | ✅ |  | [GitHub](https://github.com/LiuSH0402/OlfClass) | auto |
@@ -419,9 +439,11 @@ No study with an open release yet.
 |---|---|---|---|:-:|:-:|:-:|---|---|
 | 2026 | [Text-to-video multi-moment retrieval via adaptive virtual token alignment for pig behavior analysis in surveillance videos](https://doi.org/10.1016/j.compag.2026.112532) | Yang | Video generation | ✅ |  |  | [GitHub](https://github.com/Kevinyang2/PigBDMR) | ✔ verified |
 
-## Model merging and weight-space editing (0)
+## Model merging and weight-space editing (1)
 
-No study with an open release yet.
+| Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
+|---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Masked Pooling for Plant Disease Classification: A Laboratory Gain That Disappeared with a Clean Test and Did Not Transfer to the Field](https://doi.org/10.3390/eng7120694) | Erasmo Reyes-Ortiz | Model merging and weight-space editing |  | ✅ |  | [Zenodo](https://zenodo.org/records/23963703) | auto |
 
 ## AI scientists and self-driving laboratories (0)
 

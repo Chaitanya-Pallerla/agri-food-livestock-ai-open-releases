@@ -1,9 +1,12 @@
 # Livestock and aquaculture: AI studies with open code, data or model weights
 
-30 studies, newest first. Last updated 2026-12-01. [Back to overview](../README.md)
+33 studies, newest first. Last updated 2026-12-06. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [YOLOv11 with channel-spatial dual-branch attention identifies laboratory consumables in veterinary training rooms](https://doi.org/10.1038/s41598-026-82447-0) | Xing Han | Computer vision | ✅ | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.24385393)<br>[Zenodo](https://zenodo.org/records/24385393) | auto |
+| 2026 | [Multilingual Bulls & Cows: Large Language Models Play Worse Than a Simple Algorithmic Policy](https://doi.org/10.48550/arxiv.2612.01210) | Dmitrii Khizbullin | Large language models | ✅ |  |  | [GitHub](https://github.com/dmitrii-khizbullin/bulls_and_cows_77) | auto |
+| 2026 | [Beyond humans: Multispecies animal face recognition using transfer learning](https://doi.org/10.1016/j.imavis.2026.106279) | Maria Marsico | Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/timesler/facenet-pytorch) ★5178 | auto |
 | 2026 | [Sheep Rapidly Learn to Follow a Drone to Food Rewards](https://doi.org/10.1002/ece3.74752) | Lucia Pedrazzi | Robotics | ✅ |  |  | [GitHub](https://github.com/luciapedrazzi/Sheep-rapidly-learn-to-follow-a-drone-to-food-rewards) | auto |
 | 2026 | [Knowledge compression and knowledge graph-based retrieval-augmented generation for large language models in dairy cow precision feeding](https://doi.org/10.21203/rs.3.rs-11663290/v1) | Bowen Li | Large language models, Retrieval-augmented generation and knowledge graphs | ✅ | ✅ |  | [GitHub](https://github.com/l2933734202-jpg/-) | auto |
 | 2026 | [Hybrid ensemble learning for precision reproductive and decision support in dairy cattle](https://doi.org/10.1038/s41598-026-79443-9) | Parham Khalifehzadeh | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/Parham-4056/diary-estrus-prediction) ★1 | auto |
