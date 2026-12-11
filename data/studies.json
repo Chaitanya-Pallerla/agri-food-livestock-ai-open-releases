@@ -8312,5 +8312,623 @@
   ],
   "checked": "2026-12-06",
   "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-51539-2",
+  "doi": "10.1038/s41598-026-51539-2",
+  "arxiv": null,
+  "title": "A parallel convolutional neural network with background removal and lesion segmentation for field plant disease severity classification",
+  "date": "2026-5-20",
+  "abstract": "",
+  "authors": [
+   "Mounes Astani",
+   "Mohammad Hasheminejad"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-51539-2.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-51539-2"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/m-hasheminejad/BaSPaC",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-04-26"
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41538-026-00909-1",
+  "doi": "10.1038/s41538-026-00909-1",
+  "arxiv": null,
+  "title": "Leveraging large language models to maintain a branded food product database",
+  "date": "2026-6-16",
+  "abstract": "Abstract \n                   Branded food data are essential for assessing contemporary dietary behavior and the global food environment. However, processing such data is challenging due to its vast, rapidly changing nature, variable quality, and numerous sources. To address these limitations, we developed a fully automated, large language model (LLM)-powered pipeline for collecting, standardizing, and enriching branded food data, enabling ingredient-level analyses, and facilitating estimation of ingredient quantities and undeclared nutrient content. Evaluation of LLM performance demonstrated that a fine-tuned model outperformed the human experts in parsing and mapping product data. Non-fine-tuned LLMs showed insufficient performance, whereas even modest amounts of fine-tuning data substantially improved results. Overall, LLMs provide a scalable approach for processing branded food data and supporting more consistent and standardized data curation, with performance exceeding that of an individual human expert. These results highlight the potential of LLMs to transform the management and analysis of complex, large-scale food databases.",
+  "authors": [
+   "Pascal Hauff",
+   "Carolin Krems",
+   "Jan Kohl"
+  ],
+  "venue": "npj Science of Food",
+  "pdf": [
+   "https://www.nature.com/articles/s41538-026-00909-1.pdf",
+   "https://www.nature.com/articles/s41538-026-00909-1.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41538-026-00909-1"
+  ],
+  "domains": [
+   "Food"
+  ],
+  "technologies": [
+   "Large language models"
+  ],
+  "sources": [
+   "Crossref"
+  ],
+  "releases": [
+   {
+    "url": "https://doi.org/10.5281/zenodo.18605234",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://zenodo.org/records/18605234",
+    "kinds": [
+     "data"
+    ],
+    "source": "Zenodo (linked to DOI)",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1186/s13007-026-01591-w",
+  "doi": "10.1186/s13007-026-01591-w",
+  "arxiv": null,
+  "title": "DeepPhenoTree-Apple Edition: a multi-site apple phenology RGB annotated dataset with deep learning baseline models.",
+  "date": "2026-09-15",
+  "abstract": "In machine learning-driven plant phenotyping, well-annotated image datasets are essential for developing robust models capable of capturing phenological variability across environments. Here, we introduce DeepPhenoTree-Apple Edition, a multi-site and multi-variety RGB image dataset dedicated to the detection of key phenological stages in apple trees. The dataset includes 48,320 time-stamped RGB images acquired across four European orchards of the Apple REFPOP consortium under biological, agronomic, and environmental variability, including differences in genotypes, orchard architectures, phenological development, temperature, and humidity conditions. From this large corpus, a carefully curated subset of 808 representative images was manually annotated. It includes 241,600 expert annotations covering developmental stages from dormant bud to fruit maturity. Images were acquired using a standardized tractor-mounted phenotyping platform equipped with active flash illumination. Active flash illumination was used to reduce illumination variability and homogenize exposure, shadows, and sunlight differences across sites. Phenological structures were annotated following the BBCH scale, with bounding boxes adapted to organ visibility and developmental stage. In addition to the dataset, we provide deep-learning baseline experiments to illustrate detection performance and detection performance across locations.",
+  "authors": [
+   "Metuarea H",
+   "Ousseini-Hamza AD",
+   "Guerra W",
+   "Zuffa F",
+   "Panzeri F",
+   "Patocchi A",
+   "Lozano L",
+   "Van Hoye S",
+   "Laurens F",
+   "Labrosse J",
+   "Rasti P",
+   "Rousseau D"
+  ],
+  "venue": "Plant methods",
+  "pdf": [
+   "https://europepmc.org/articles/PMC13843151?pdf=render"
+  ],
+  "landing": [
+   "https://europepmc.org/articles/PMC13843151"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "Europe PMC"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/hereariim/deepphenotree",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 3,
+    "license": "LGPL-3.0",
+    "updated": "2026-04-17"
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-82199-x",
+  "doi": "10.1038/s41598-026-82199-x",
+  "arxiv": null,
+  "title": "Identification and empirical analysis of ethical risks in the application of generative artificial intelligence to agricultural research",
+  "date": "2026-12-05",
+  "abstract": "As generative artificial intelligence (GenAI) becomes increasingly integrated into agricultural research, its ethical risks require systematic assessment. This study examines two representative risks—hallucination and data-related bias—and proposes a four-layer framework integrating dataset assessment, model evaluation, content verification, and feedback. Hallucination risk was evaluated across GPT, Claude, and Gemini through atomic-claim verification, reference auditing, and repeated generations. Data-related bias was examined using PlantVillage and PlantWild and a balanced 1800-image test set covering source datasets, crop classes, and health states. The models differed in factual support, reference accuracy, and generation stability. Representation imbalance was observed in both datasets, while model performance differences across data groups remained after controlling for sample counts. These findings inform the proposed framework, which provides a systematic approach for identifying and assessing ethical risks of GenAI in agricultural research.",
+  "authors": [
+   "Wei Wei",
+   "Xiangbao Meng",
+   "Hong Dai",
+   "Bingcheng Peng",
+   "Linyi Zhong",
+   "Huimin Ma"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-82199-x_reference.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-82199-x"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Large language models",
+   "Hallucination detection"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://tqwei05.github.io/PlantWild/",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1007/s11042-026-22057-0",
+  "doi": "10.1007/s11042-026-22057-0",
+  "arxiv": null,
+  "title": "Bridging the academic–practical gap in plant disease classification: a systematic evaluation of CNNs, vision transformers, and CLIP with prompt design analysis",
+  "date": "2026-12-07",
+  "abstract": "",
+  "authors": [
+   "Wassim Benabbas",
+   "Mohammed Brahimi",
+   "Samir Akhrouf",
+   "Bilal Fortas"
+  ],
+  "venue": "Multimedia Tools and Applications",
+  "pdf": [
+   "https://arxiv.org/pdf/2511.18989"
+  ],
+  "landing": [
+   "http://arxiv.org/abs/2511.18989",
+   "https://doi.org/10.1007/s11042-026-22057-0"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Vision-language models"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://zenodo.org/records/10719742",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "title:foliaavisionlanguagefoundationmodelforplantdiseaseimageanalysis",
+  "doi": "",
+  "arxiv": null,
+  "title": "FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis",
+  "date": "2026-12-10",
+  "abstract": "Plant disease diagnosis from leaf images is limited by visual ambiguity, as distinct pathogens often produce near-identical symptoms that single-task vision models cannot resolve. Multimodal vision-language models offer a path forward, but progress remains constrained by scarce annotated datasets and architectures that treat classification, detection, and reasoning as separate problems. In this study, we developed FOLIA (FOundation model for pLant disease Image Analysis), a vision-language foundation model based on a Multimodal Mixture-of-Experts Transformer with Sigmoid-Based Contrastive Learning, designed to leverage large-scale plant pathological image and text data for plant disease detection and management. FOLIA was pretrained on the LeafMD dataset of 268,759 plant leaf images spanning 39 crops and 195 disease and healthy classes, each paired with a plant-pathology text description, using a soft-target sigmoid loss. With minimal or no further fine-tuning, FOLIA was evaluated in 19 settings across 12 independent benchmark datasets, spanning zero-shot multimodal retrieval, few-shot image classification, visual question answering, and object detection, and achieved the best performance in 16 of them. By effectively combining complementary information from plant leaf images and detailed symptom descriptions, FOLIA offers a promising tool for improving diagnostic accuracy and providing deeper insights into disease pathology to support more effective plant disease management.",
+  "authors": [
+   "Khang Nguyen Quoc",
+   "Trang V Nguyen",
+   "Luyl-Da Quach",
+   "David F. Harwath",
+   "Phuong D. Dao"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2612.15949"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2612.15949"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning",
+   "Foundation models",
+   "Model merging and weight-space editing"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://data.mendeley.com/datasets/jb7w4452pg/1",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.5194/egusphere-2026-6235",
+  "doi": "10.5194/egusphere-2026-6235",
+  "arxiv": null,
+  "title": "pyRZWQM v0.2.0: A python Implementation of the Root Zone Water Quality Model for Agricultural Systems",
+  "date": "2026-12-07",
+  "abstract": "pyRZWQM is a next-gen Python implementation of the Root Zone Water Quality Model 2 (RZWQM2), a prominent crop and water quality simulator with rigorous physics-based algorithms. The original FORTRAN implementation of the RZWQ model lacks support for modern computational workflows essential to contemporary precision agricultural systems research, such as in-season data assimilation and adaptive management, machine learning integration, and parallelization and GPU acceleration. Our purely-Python implementation removes these technical barriers. This opens up pathways for the broader precision agriculture community to develop novel in-season data assimilation and management strategies, integrate heterogeneous data sources and machine-learning-based optimization, and accelerate the transition toward sustainable, data-informed farming. We demonstrate pyRZWQM's enhanced capabilities (over the original RZWQM2) through three applications: (1) a Streamlit interface enabling users to pause, inspect, and modify simulations at runtime, daily intervals; (2) a Gymnasium environment for integrated reinforcement learning agents training towards farm management decisions; and (3) modular component replacement, exemplified by substituting original ODE solvers with optimized SciPy implementations. Validation at a maize field site in Greeley, Colorado, demonstrates numerical fidelity to the FORTRAN version: R2 > 0.99 for daily soil water and nitrogen concentrations and plant growth metrics, and >",
+  "authors": [
+   "Balaji Sesha Srikanth Pokuri",
+   "Sai Ajay Tumu",
+   "Ratnesh Kumar"
+  ],
+  "venue": "",
+  "pdf": [
+   "https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6235/egusphere-2026-6235.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.5194/egusphere-2026-6235"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/balajissp/pyRZWQM",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-10-11"
+   },
+   {
+    "url": "https://doi.org/10.5281/zenodo.23290617",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.1038/s41598-026-82802-1",
+  "doi": "10.1038/s41598-026-82802-1",
+  "arxiv": null,
+  "title": "AgroSense360, a low-cost rover-based IoT and deep learning prototype for crop disease screening and multilingual advisory in smallholder farming",
+  "date": "2026-12-07",
+  "abstract": "Smallholder farmers in sub-Saharan Africa suffer substantial yield losses due to crop diseases, while access to diagnosis and extension advice is limited. We describe AgroSense360, a low-cost proof of concept that integrates a four-wheel-drive ground rover with an ESP32-CAM camera and soil sensing, cloud-based leaf-image classification, a web dashboard and Telegram alerts with machine-translated advice. An EfficientNetB0 classifier was trained on 35 classes of maize, tomato, potato, pepper, cassava, cocoyam, ginger and pumpkin images from five documented public sources, after removing duplicate and conflicting images and assigning each near-duplicate group to a single partition. On a held-out test set of 10,864 images, it reached 85.5% accuracy (95% CI 84.8–86.1%) and a macro-F1 of 0.886, compared with macro-F1 scores of 0.897–0.915 for three baseline architectures. Five-fold cross-validation gave 86.2 ± 0.2%. Performance was lowest for the four minority cassava classes (F1 0.60–0.68) and the taro blight stages (F1 0.65–0.73). Temperature scaling reduced the expected calibration error from 0.105 to 0.012. End-to-end operation of the rover, inference, logging and multilingual alerting was demonstrated, but field diagnostic accuracy, sensor calibration, translation quality and agronomic benefit were not evaluated. The results support technical feasibility, not field-ready diagnosis.",
+  "authors": [
+   "Chika Anyalewechi",
+   "Austin-Chris Chukwudi Iwu",
+   "Kosiso Collins Obidiegwu",
+   "Oluwasegun Chinedu Bankole",
+   "Uchenna Leonard Ibeh",
+   "Kennedy Chinedu Okafor",
+   "Kelvin Anoh",
+   "Omowunmi Mary Longe",
+   "Bamidele Adebisi",
+   "F. K. Opara",
+   "Gloria Ngozi Ezeh"
+  ],
+  "venue": "Scientific Reports",
+  "pdf": [
+   "https://www.nature.com/articles/s41598-026-82802-1_reference.pdf"
+  ],
+  "landing": [
+   "https://doi.org/10.1038/s41598-026-82802-1"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/Mesay-Gemeda/Ginger-disease-detection-using-CNN-and-pertrained-model",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 2,
+    "license": null,
+    "updated": "2023-12-24"
+   },
+   {
+    "url": "https://github.com/AustinChris1/Agrosense360",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true,
+    "stars": 0,
+    "license": null,
+    "updated": "2026-09-07"
+   },
+   {
+    "url": "https://zenodo.org/records/23485298",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://doi.org/10.5281/zenodo.23485298",
+    "kinds": [
+     "data",
+     "weights"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.71252/2177-34912026730028",
+  "doi": "10.71252/2177-34912026730028",
+  "arxiv": null,
+  "title": "A computational package for image-based determination of agricultural spray parameters on water-sensitive papers",
+  "date": "2026-12-08",
+  "abstract": "The evaluation of agricultural spray quality depends on the accurate estimation of parameters obtained through the analysis of water sensitive papers, such as droplet density and droplet diameter. However, conventional software presents limitations related to paper handling, lighting conditions, high relative humidity, and difficulties in detecting small droplets. This study aimed to develop an open-source computational package in the R language for optimized analysis of water-sensitive papers using images acquired under both field and laboratory conditions. The experiment was conducted in a maize field, where 38 water-sensitive papers were uniformly distributed on plants and subjected to manual spraying. Images were acquired directly under field conditions and in a laboratory environment with controlled artificial lighting. The developed package includes automatic detection of water-sensitive papers and different image segmentation methods, including Hue, ExB + Otsu, ExB + Adaptive Threshold, and Artificial Neural Networks. The results demonstrated that the neural network- based method provided estimates closer to those obtained by the commercial reference software, in addition to greater robustness under varying image acquisition conditions. The package also enabled automated extraction of spray quality parameters directly from RGB images captured in the field, demonstrating its potential as a free and reproducible tool for agricultural spray analysis.",
+  "authors": [
+   "Wilhan Valasco dos Santos",
+   "Walter Baida Garcia Coutinho",
+   "M.A.M. Freitas",
+   "A. R. Da Silva"
+  ],
+  "venue": "Revista CERES",
+  "pdf": [
+   "https://ojs.ceres.ufv.br/ceres/article/download/8257/4697",
+   "https://ojs.ceres.ufv.br/ceres/article/download/8257/4697"
+  ],
+  "landing": [
+   "https://doi.org/10.71252/2177-34912026730028",
+   "https://doi.org/10.71252/2177-34912026730028",
+   "https://ojs.ceres.ufv.br/ceres/article/view/8257"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Computer vision",
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://arsilva87.github.io/hydropaper",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   },
+   {
+    "url": "https://arsilva87.github.io/hydropaper/",
+    "kinds": [
+     "code"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.22541/essoar.15013664/v1",
+  "doi": "10.22541/essoar.15013664/v1",
+  "arxiv": null,
+  "title": "Human systems rival climate in shaping where US crops will be grown",
+  "date": "2026-12-09",
+  "abstract": "Where crops grow shapes biodiversity, greenhouse gas emissions and food supply. Most projections of where they will grow in 2050 change the climate and hold the human world still. We combine machine-learning models of crop likelihood for seven crops across 38 US states with farmer focus groups, key-informant interviews, and national and state-scale Delphi expert surveys to project where crops are likely to be grown in 2050. Historical cultivation patterns are better explained by human-controlled predictors — inputs, economics, management, irrigation, demographics and infrastructure — than climate for five of seven crops (about 70% for corn and soybeans). Using models farmers helped revise, we compare two 2050 futures: a climate-only projection with human-controlled predictors held constant and a stakeholder-informed projection that adds Delphi panelists' expected changes in on-farm management, federal farm policy, and farm structure. Compared with the climate-only projection, the stakeholder-informed projection shifts crop likelihood as much as a decade or more of climate change for most crops. State Delphi panels in Georgia, Nebraska and Ohio then replaced the national expectations with regionalized ones, and these place-informed projections move where change occurs within a state, mostly at the edges of current growing areas. Grounding projections in stakeholder expectations—at national and regional scales—offers a transferable way to bring the levers societies can change i",
+  "authors": [
+   "Emily Burchfield",
+   "Andrea Rissing",
+   "Doug Jackson-Smith",
+   "Andrea Basche",
+   "Lokendra Rathore",
+   "Brooke McWherter",
+   "Kaustubh Kumar",
+   "Kanchi Desai"
+  ],
+  "venue": "ESS Open Archive",
+  "pdf": [
+   "https://essopenarchive.org/doi/pdf/10.22541/essoar.15013664/v1",
+   "https://essopenarchive.org/doi/pdf/10.22541/essoar.15013664/v1"
+  ],
+  "landing": [
+   "https://doi.org/10.22541/essoar.15013664/v1",
+   "https://doi.org/10.22541/essoar.15013664/v1"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://github.com/eburchfield/tfc_integrative",
+    "kinds": [
+     "code"
+    ],
+    "source": "GitHub README cites the title",
+    "ok": true,
+    "stars": 0,
+    "license": "MIT",
+    "updated": "2026-11-23"
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.33003/fjs-2026-1024-6452",
+  "doi": "10.33003/fjs-2026-1024-6452",
+  "arxiv": null,
+  "title": "A Lightweight Class-Imbalance-Aware Deep Learning Model for Maize Leaf Disease Classification and Edge Deployment",
+  "date": "2026-12-07",
+  "abstract": "While deep learning provides a path to automated maize leaf disease diagnosis, most classifiers are assessed on curated, class-balanced datasets, and lightweight edge models are typically judged by theoretical metrics, not by deployment-related assessments. This study developed a lightweight, class-imbalance-aware deep learning model for maize leaf disease and pest damage classification on resource-constrained devices. A set of 30,121 African maize leaf images with nine classes (5 disease, 3 insect pest damage and 1 healthy class) was assessed for class imbalance, identifying Maize fall armyworm as a mild minority class (imbalance ratio r ≈ 1.45). Five training strategies (baseline, class-weighted loss, focal loss, oversampling and combined) were compared on accuracy, macro-F1 score and minority-class recall. The final strategy was selected by a pre-specified criterion: maximum minority-class recall with accuracy within a tolerance of baseline. The combined approach achieved this on the validation set with accuracy of 98.05%, macro-F1 of 97.30% and minority-class recall of 98.12%, slightly better than oversampling (97.81%). On the unseen test set, the model achieved 97.31% accuracy and 96.59% macro-F1, and its INT8 TensorFlow Lite version was 2.59 MB. Class-level recall ranged from 93.67% (Maize streak virus) to 98.30% (Maize Lethal Necrosis). The study presents a replicable recall-based procedure for comparing imbalance-handling methods against a documented baseline, and a c",
+  "authors": [
+   "Emmanuel Olufemi Afolayan",
+   "Olafisoye David Olorunfemi",
+   "Oladele Samson Afolayan",
+   "Segun R. Adebayo",
+   "Olubaji Simeon Olawumi"
+  ],
+  "venue": "FUDMA Journal of Sciences",
+  "pdf": [
+   "https://fjs.fudutsinma.org.ng/index.php/fjs/article/download/6452/4451"
+  ],
+  "landing": [
+   "https://doi.org/10.33003/fjs-2026-1024-6452",
+   "https://fjs.fudutsinma.org.ng/index.php/fjs/article/view/6452"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Machine learning and deep learning",
+   "Quantization and edge deployment"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://data.mendeley.com/datasets/6w6gsvghfw",
+    "kinds": [
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
+ },
+ {
+  "key": "10.48550/arxiv.2612.13988",
+  "doi": "10.48550/arxiv.2612.13988",
+  "arxiv": null,
+  "title": "CropCode: Inverse Procedural Modeling of Occluded Row Crop Geometry from Sparse Multimodal Field Observations",
+  "date": "2026-12-08",
+  "abstract": "Recovering thin, heavily occluded structures from sparse sensing remains an open problem in 3D vision, and row crops are an extreme case: leaves are millimeters thick and up to a meter long, neighboring plants occlude one another, and field campaigns capture only a single photograph, a noisy depth map, or a partial point cloud per plant. We introduce CropCode, which recovers the complete, interpretable procedural model of a plant (leaf count, insertion heights, leaf angles, and surface geometry) from any subset of RGB, depth, and point-cloud observations in a single forward pass. A realistic plant procedural generator serves as both the training data and the output space. We pretrain a masked autoencoder on all modalities of 15,000 generated plants per species (maize and sorghum), distill it into single-sensor students, and fine-tune it on simulated crop rows in which neighboring leaves deform on contact. Row fine-tuning removes 85% (sorghum) and 92% (maize) of the error introduced by occluding neighbors. On rows assembled from real plants, fine-tuning on real plants reduces the median height error on held-out maize to 1.6%, at milliseconds per plant. From a single image, CropCode predicts leaf count within one leaf on 91% (sorghum) and 97% (maize) of plants, versus 30% and 7% for a two-stage image-to-point-cloud-to-parameters variant. Training on all modalities improves single-sensor predictions, and distillation reduces cross-modal generation loss by 30% (sorghum) and 44% (",
+  "authors": [
+   "Alloy Das",
+   "Yongyun Song",
+   "Jorge Vazquez",
+   "Talukder Zaki Jubery",
+   "Antriksh Srivastava",
+   "Muhammad Arshad",
+   "Adarsh Krishnamurthy",
+   "Soumik Sarkar",
+   "Bedřich Beneš",
+   "Baskar Ganapathysubramanian"
+  ],
+  "venue": "arXiv",
+  "pdf": [
+   "https://arxiv.org/pdf/2612.13988",
+   "https://arxiv.org/pdf/2612.13988"
+  ],
+  "landing": [
+   "https://arxiv.org/abs/2612.13988",
+   "https://arxiv.org/abs/2612.13988"
+  ],
+  "domains": [
+   "Agriculture"
+  ],
+  "technologies": [
+   "Distillation"
+  ],
+  "sources": [
+   "OpenAlex"
+  ],
+  "releases": [
+   {
+    "url": "https://alloydas.github.io/CropCode/",
+    "kinds": [
+     "code",
+     "data"
+    ],
+    "source": "paper text",
+    "ok": true
+   }
+  ],
+  "checked": "2026-12-11",
+  "status": "auto-detected"
  }
 ]

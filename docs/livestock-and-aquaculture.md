@@ -1,6 +1,6 @@
 # Livestock and aquaculture: AI studies with open code, data or model weights
 
-33 studies, newest first. Last updated 2026-12-06. [Back to overview](../README.md)
+33 studies, newest first. Last updated 2026-12-11. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|

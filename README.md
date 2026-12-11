@@ -4,41 +4,35 @@ A living list of research studies in **agriculture**, **food science** and **liv
 (large language models, vision-language models, agents, embodied and physical AI, robotics, computer vision, machine
 learning and sixteen emerging technologies) **and publicly release their code, data or model weights**, with links.
 
-**213 studies** with at least one open release · 121 checked by hand · 92 found automatically ·
-last updated **2026-12-06** (updated automatically every 5 days).
+**225 studies** with at least one open release · 121 checked by hand · 104 found automatically ·
+last updated **2026-12-11** (updated automatically every 5 days).
 
 | Domain | Studies | Code | Data | Model weights |
 |---|---:|---:|---:|---:|
-| [Agriculture](docs/agriculture.md) | 124 | 99 | 57 | 18 |
-| [Food](docs/food.md) | 72 | 62 | 37 | 11 |
+| [Agriculture](docs/agriculture.md) | 135 | 106 | 64 | 19 |
+| [Food](docs/food.md) | 73 | 63 | 38 | 11 |
 | [Livestock and aquaculture](docs/livestock-and-aquaculture.md) | 33 | 31 | 16 | 3 |
 
 Browse: [by technology](docs/by-technology.md) · download as [CSV](data/studies.csv) or [JSON](data/studies.json)
 
-**Technologies covered:** Machine learning and deep learning (87), Large language models (62), Computer vision (50), Robotics (26), Vision-language models (24), Foundation models (21), Retrieval-augmented generation and knowledge graphs (18), Hallucination detection (15), Protein language models (12), Quantization and edge deployment (9), Genomic language models (6), Reasoning models (6), Reinforcement fine-tuning (GRPO, RLHF) (5), Agents and agentic AI (3), Model Context Protocol and tool protocols (3), Distillation (3), Neuro-symbolic AI (2), Model merging and weight-space editing (1), Speech and voice assistants (1), Video generation (1)
+**Technologies covered:** Machine learning and deep learning (95), Large language models (64), Computer vision (54), Robotics (26), Vision-language models (25), Foundation models (22), Retrieval-augmented generation and knowledge graphs (18), Hallucination detection (16), Protein language models (12), Quantization and edge deployment (10), Genomic language models (6), Reasoning models (6), Reinforcement fine-tuning (GRPO, RLHF) (5), Distillation (4), Agents and agentic AI (3), Model Context Protocol and tool protocols (3), Model merging and weight-space editing (2), Neuro-symbolic AI (2), Speech and voice assistants (1), Video generation (1)
 
 ## Latest additions
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
-| 2026 | [Ai Bsed Plant Disease Detection](https://doi.org/10.5281/zenodo.24782151) | Sahil Sahil Shaikh | Machine learning and deep learning |  | ✅ |  | [kaggle.com](https://www.kaggle.com/datasets) | auto |
-| 2026 | [Multi-attentive deep learning and bio-inspired optimization for enhanced plant disease identification](https://doi.org/10.1038/s41598-026-83158-2) | D. Mohan | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/dmohan12340-create/AAO-MARN-Reproducibility) | auto |
-| 2026 | [Masked Pooling for Plant Disease Classification: A Laboratory Gain That Disappeared with a Clean Test and Did Not Transfer to the Field](https://doi.org/10.3390/eng7120694) | Erasmo Reyes-Ortiz | Model merging and weight-space editing |  | ✅ |  | [Zenodo](https://zenodo.org/records/23963703) | auto |
-| 2026 | [YOLOv11 with channel-spatial dual-branch attention identifies laboratory consumables in veterinary training rooms](https://doi.org/10.1038/s41598-026-82447-0) | Xing Han | Computer vision | ✅ | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.24385393)<br>[Zenodo](https://zenodo.org/records/24385393) | auto |
-| 2026 | [Which Nutri-Score? Separating Product Data Revisions from Algorithm Revisions on Open Food Facts, 2017 to 2026. With Implications for Machine Learning on Nutrition Labels](https://doi.org/10.5281/zenodo.24713986) | Khoty Wolie | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Khoty-WOLIE/nutriscore-data-algorithm-revisions) | auto |
-| 2026 | [Towards Scalable Operational Wheat Mapping: A Geo-AI Approach Integrating Sampling Strategies, and Spatial Validation Using Satellite Time Series](https://doi.org/10.21203/rs.3.rs-11910780/v1) | Obaid-ur Rehman | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/obaidurrehman585/adb_wheat_classifiaction) | auto |
-| 2026 | [Predicting global cereal and legume crop yields under climate change using ensemble machine learning](https://doi.org/10.1007/s44163-026-02810-y) | N.N. Pathak | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/rsm2023005-coder/Climate-Driven-Crop-Yield-) | auto |
-| 2026 | [Optimizing Pesticide Use in Tomato Crops Using Predictive Machine Learning Models](https://doi.org/10.5281/zenodo.24713336) | Bhagyashree | Machine learning and deep learning | ✅ |  |  | [DOI](https://doi.org/10.5281/zenodo.24713337​) | auto |
-| 2026 | [Multilingual Bulls & Cows: Large Language Models Play Worse Than a Simple Algorithmic Policy](https://doi.org/10.48550/arxiv.2612.01210) | Dmitrii Khizbullin | Large language models | ✅ |  |  | [GitHub](https://github.com/dmitrii-khizbullin/bulls_and_cows_77) | auto |
-| 2026 | [Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages.](https://doi.org/10.1038/s41467-026-79234-w) | Schreurs M | Machine learning and deep learning | ✅ |  |  | [DOI](https://doi.org/10.5281/zenodo.19594680) | auto |
-| 2026 | [Joint-native adaptation of a generative vision backbone for direct crop-weed segmentation in intelligent phytoprotection](https://doi.org/10.3389/fpls.2026.1982295) | Dinghao Chen | Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/cropandweed/cropandweed-dataset) ★141<br>[GitHub](https://github.com/PRBonn/phenobench) ★40<br>[GitHub](https://github.com/ChenDH9/JNDA) | auto |
-| 2026 | [GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning](https://doi.org/10.48550/arxiv.2612.00853) | Risa Shinoda | Vision-language models |  | ✅ |  | [dahlian00.github.io](https://dahlian00.github.io/GROWPage/) | auto |
-| 2026 | [AgroMap3D: Reliability-Aware Dense Mapping from Agricultural UAV Video](https://doi.org/10.48550/arxiv.2612.01640) | Javed Ahmad | Robotics | ✅ |  |  | [deepplants.github.io](https://deepplants.github.io/agromap3d/) | auto |
-| 2026 | [Beyond humans: Multispecies animal face recognition using transfer learning](https://doi.org/10.1016/j.imavis.2026.106279) | Maria Marsico | Computer vision, Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/timesler/facenet-pytorch) ★5178 | auto |
-| 2026 | [Next-gen crop management: joint estimation of transpiration and stomatal conductance for digital twin-driven irrigation](https://doi.org/10.1016/j.future.2026.108948) | Ilenia Ficili | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/ileniaficili/AR-Transformer-DT) | auto |
-| 2026 | [Steering Multistakeholder Negotiations Towards a Balanced Solution with LLM Agents: A Food Safety Case Study](https://doi.org/10.48550/arxiv.2611.38305) | Iurii Savvateev | Large language models | ✅ |  |  | [GitHub](https://github.com/IuriiSavvateev/Nash_equilbirum_with_LLMs) | auto |
-| 2026 | [BenchSeg: A densely annotated dataset and benchmark for multi-view food video segmentation](https://doi.org/10.1016/j.eswa.2026.135234) | Ahmad AlMughrabi | Computer vision, Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/GCVCG/BenchSeg) | auto |
-| 2026 | [A semi-supervised wheat ear detection method based on self-adaptive threshold and pseudo-label filtering](https://doi.org/10.1016/j.atech.2026.102789) | Xiao Ma | Robotics, Computer vision |  | ✅ |  | [Zenodo](https://zenodo.org/records/24554580) | auto |
+| 2026 | [Leveraging large language models to maintain a branded food product database](https://doi.org/10.1038/s41538-026-00909-1) | Pascal Hauff | Large language models | ✅ | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.18605234)<br>[Zenodo](https://zenodo.org/records/18605234) | auto |
+| 2026 | [A parallel convolutional neural network with background removal and lesion segmentation for field plant disease severity classification](https://doi.org/10.1038/s41598-026-51539-2) | Mounes Astani | Computer vision, Machine learning and deep learning | ✅ | ✅ |  | [GitHub](https://github.com/m-hasheminejad/BaSPaC) | auto |
+| 2026 | FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis | Khang Nguyen Quoc | Computer vision, Machine learning and deep learning, Foundation models, Model merging and weight-space editing |  | ✅ |  | [data.mendeley.com](https://data.mendeley.com/datasets/jb7w4452pg/1) | auto |
+| 2026 | [Human systems rival climate in shaping where US crops will be grown](https://doi.org/10.22541/essoar.15013664/v1) | Emily Burchfield | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/eburchfield/tfc_integrative) | auto |
+| 2026 | [CropCode: Inverse Procedural Modeling of Occluded Row Crop Geometry from Sparse Multimodal Field Observations](https://doi.org/10.48550/arxiv.2612.13988) | Alloy Das | Distillation | ✅ | ✅ |  | [alloydas.github.io](https://alloydas.github.io/CropCode/) | auto |
+| 2026 | [A computational package for image-based determination of agricultural spray parameters on water-sensitive papers](https://doi.org/10.71252/2177-34912026730028) | Wilhan Valasco dos Santos | Computer vision, Machine learning and deep learning | ✅ |  |  | [arsilva87.github.io](https://arsilva87.github.io/hydropaper)<br>[arsilva87.github.io](https://arsilva87.github.io/hydropaper/) | auto |
+| 2026 | [pyRZWQM v0.2.0: A python Implementation of the Root Zone Water Quality Model for Agricultural Systems](https://doi.org/10.5194/egusphere-2026-6235) | Balaji Sesha Srikanth Pokuri | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/balajissp/pyRZWQM)<br>[DOI](https://doi.org/10.5281/zenodo.23290617) | auto |
+| 2026 | [Bridging the academic–practical gap in plant disease classification: a systematic evaluation of CNNs, vision transformers, and CLIP with prompt design analysis](https://doi.org/10.1007/s11042-026-22057-0) | Wassim Benabbas | Vision-language models |  | ✅ |  | [Zenodo](https://zenodo.org/records/10719742) | auto |
+| 2026 | [AgroSense360, a low-cost rover-based IoT and deep learning prototype for crop disease screening and multilingual advisory in smallholder farming](https://doi.org/10.1038/s41598-026-82802-1) | Chika Anyalewechi | Computer vision, Machine learning and deep learning | ✅ | ✅ | ✅ | [GitHub](https://github.com/Mesay-Gemeda/Ginger-disease-detection-using-CNN-and-pertrained-model) ★2<br>[GitHub](https://github.com/AustinChris1/Agrosense360)<br>[Zenodo](https://zenodo.org/records/23485298)<br>[DOI](https://doi.org/10.5281/zenodo.23485298) | auto |
+| 2026 | [A Lightweight Class-Imbalance-Aware Deep Learning Model for Maize Leaf Disease Classification and Edge Deployment](https://doi.org/10.33003/fjs-2026-1024-6452) | Emmanuel Olufemi Afolayan | Machine learning and deep learning, Quantization and edge deployment |  | ✅ |  | [data.mendeley.com](https://data.mendeley.com/datasets/6w6gsvghfw) | auto |
+| 2026 | [Identification and empirical analysis of ethical risks in the application of generative artificial intelligence to agricultural research](https://doi.org/10.1038/s41598-026-82199-x) | Wei Wei | Large language models, Hallucination detection |  | ✅ |  | [tqwei05.github.io](https://tqwei05.github.io/PlantWild/) | auto |
+| 2026 | [DeepPhenoTree-Apple Edition: a multi-site apple phenology RGB annotated dataset with deep learning baseline models.](https://doi.org/10.1186/s13007-026-01591-w) | Metuarea H | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/hereariim/deepphenotree) ★3 | auto |
 
 ## How the list is built
 
@@ -62,7 +56,7 @@ Every 5 days a GitHub Action runs three scripts, with no manual step:
 
 **Status column.** *verified* entries (the first 121) come from three literature reviews in which every release
 statement was read by hand; *auto* entries were found by the scripts and may occasionally be wrong. Only openly
-accessible full texts are read, so releases mentioned only inside paywalled papers can be missed. 2569 screened
+accessible full texts are read, so releases mentioned only inside paywalled papers can be missed. 2869 screened
 studies have no open release so far and are re-checked over time.
 
 ## Contributing

@@ -1,9 +1,10 @@
 # Food: AI studies with open code, data or model weights
 
-72 studies, newest first. Last updated 2026-12-06. [Back to overview](../README.md)
+73 studies, newest first. Last updated 2026-12-11. [Back to overview](../README.md)
 
 | Year | Study | First author | Technologies | Code | Data | Weights | Links | Status |
 |---|---|---|---|:-:|:-:|:-:|---|---|
+| 2026 | [Leveraging large language models to maintain a branded food product database](https://doi.org/10.1038/s41538-026-00909-1) | Pascal Hauff | Large language models | ✅ | ✅ |  | [DOI](https://doi.org/10.5281/zenodo.18605234)<br>[Zenodo](https://zenodo.org/records/18605234) | auto |
 | 2026 | [Which Nutri-Score? Separating Product Data Revisions from Algorithm Revisions on Open Food Facts, 2017 to 2026. With Implications for Machine Learning on Nutrition Labels](https://doi.org/10.5281/zenodo.24713986) | Khoty Wolie | Machine learning and deep learning | ✅ |  |  | [GitHub](https://github.com/Khoty-WOLIE/nutriscore-data-algorithm-revisions) | auto |
 | 2026 | [Machine learning models identify compounds that mimic alcoholic flavor perception in alcohol-free beverages.](https://doi.org/10.1038/s41467-026-79234-w) | Schreurs M | Machine learning and deep learning | ✅ |  |  | [DOI](https://doi.org/10.5281/zenodo.19594680) | auto |
 | 2026 | [Sheep Rapidly Learn to Follow a Drone to Food Rewards](https://doi.org/10.1002/ece3.74752) | Lucia Pedrazzi | Robotics | ✅ |  |  | [GitHub](https://github.com/luciapedrazzi/Sheep-rapidly-learn-to-follow-a-drone-to-food-rewards) | auto |
